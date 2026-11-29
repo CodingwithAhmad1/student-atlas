@@ -1,0 +1,22 @@
+{
+  "id": "20261129-1420--bdlaws-minlaw-gov-bd-citizenship-order-1972-art-2b",
+  "kind": "change",
+  "sourceId": "bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b",
+  "relatedSourceIds": [],
+  "sourceLabel": "Laws of Bangladesh (Legislative and Parliamentary Affairs Division) — The Bangladesh Citizenship (Temporary Provisions) Order, 1972, Article 2B",
+  "sourceUrl": "https://bdlaws.minlaw.gov.bd/act-423/section-18668.html",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-11-29T14:20:58.722Z",
+  "updatedAt": "2026-11-29T14:20:58.722Z",
+  "oldHash": "3e236fa841fe8cfac7e3eb0f82ba465098b93bfd22dd35d95a8ea8d94f21f055",
+  "newHash": "e695936d187fc3a9f4ad8856234cd0b66b0a351eec37842b330225debe45a052",
+  "diff": "Index: bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b\n===================================================================\n--- bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b\tprevious\n+++ bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b\tcurrent\n@@ -7,7 +7,7 @@\n <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n <title>The Bangladesh Citizenship (Temporary Provisions) Order, 1972 (President's Order) | 2B.</title>\n <meta name=\"Description\" content=\"2B. | WHEREAS it is expedient to make temporary provisions regarding citizenship of Bangladesh; NOW, THEREFORE, in pursuance of the Proclamation of Independence of Bangladesh, read with the Provisional Constitution of Bangladesh Order, 1972, and in exercise of all powers enabling him in that behalf, the President is pleased to make the following Order:-\"/>\n-<meta name=\"Keywords\" content=\"The, Bangladesh, Citizenship, (Temporary, Provisions), Order,, 1972, (President's, Order), , 2B.\"/>\n+<meta name=\"Keywords\" content=\"The, Bangladesh, Citizenship, (Temporary, Provisions), Order,, 1972, (President's, Order) , 2B.\"/>\n <!--for caching start-->\n <meta http-equiv=\"Cache-control\" content=\"public\">\n <meta http-equiv=\"Pragma\" content=\"public\" />\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
