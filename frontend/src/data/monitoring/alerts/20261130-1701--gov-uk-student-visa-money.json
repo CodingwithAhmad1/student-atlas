@@ -1,0 +1,22 @@
+{
+  "id": "20261130-1701--gov-uk-student-visa-money",
+  "kind": "change",
+  "sourceId": "gov.uk/student-visa/money",
+  "relatedSourceIds": [],
+  "sourceLabel": "GOV.UK — Student Visa: Financial Requirements",
+  "sourceUrl": "https://www.gov.uk/student-visa/money",
+  "country": "UK",
+  "category": "student",
+  "detectedAt": "2026-11-30T17:01:42.293Z",
+  "updatedAt": "2026-11-30T17:01:42.293Z",
+  "oldHash": "fed0f2ce1526ffcafcb79412f8b62e319e415193d4280b7aa791247871be8382",
+  "newHash": "53f3e93fcab764e4b0b9edf6d5db8263f15f3679620e12b8affa470a4898b53e",
+  "diff": "Index: gov.uk/student-visa/money\n===================================================================\n--- gov.uk/student-visa/money\tprevious\n+++ gov.uk/student-visa/money\tcurrent\n@@ -9,8 +9,8 @@\n Money to support yourself (‘financial requirement’)\n You’ll need to show you have enough money to support yourself - unless you’ve been in the UK with a valid visa for at least 12 months on the date of your application.\n How much money you need depends on where you will be studying. You’ll need either:\n-£1,529 per month (for up to 9 months) for courses in London\n-£1,171 per month (for up to 9 months) for courses outside London\n+£1,570 per month (for up to 9 months) for courses in London\n+£1,203 per month (for up to 9 months) for courses outside London\n If you’re boarding at a residential independent school, you’ll need to pay boarding fees instead. The amount you need to pay will be on your CAS.\n London means the City of London and the 32 London boroughs.\n You’ll need to prove you have extra money for each family member you bring with you.\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

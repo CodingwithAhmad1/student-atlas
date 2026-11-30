@@ -5,7 +5,7 @@ From:
 UK Visas and Immigration
 Published:
 5 October 2020
-20 March 2026
+25 November 2026
 —
 See all updates
 You can no longer use the ‘UK Immigration: ID Check’ app to complete the identity verification stage of your Ukraine scheme visa application.
@@ -17,7 +17,6 @@ verify that the document belongs to you
 You must use:
 your biometric passport from an EU country, Iceland, Liechtenstein, Norway or Switzerland
 your biometric British national (overseas) (BNO), Hong Kong Special Administrative Region (HKSAR) or European Economic Area (EEA) passport if you’re applying for the BNO visa
-your expired biometric residence permit (BRP) if your application route allows - you can use it for 18 months after the expiry date printed on the card
 The app will only work once you start your application online at GOV.UK. When you get to the identity verification stage you will be told to open or download it.
 This app is only available in English.
 You cannot use this app if you are applying to the EU Settlement Scheme. You must download the ‘EU Exit: ID Document Check’ app instead.
@@ -64,10 +63,6 @@ Try taking the photo of your document at arm’s length if you are having proble
 Video: how to scan a passport biometric chip
 Watch our video on how to scan a passport biometric chip.
 Top tips: scan a passport biometric chip
-Scanning a BRP
-Take a picture of the back of the card using your phone’s camera. The full card must be inside the frame, including the 3 lines of numbers and letters at the bottom of the card.
-The app will prompt you to adjust your phone to make sure you capture your document correctly. These prompts will appear in a text box at the top of your screen.
-You’ll then be asked to take a picture of the front of the card.
 Check your document’s information
 Remove any cases or covers from your document and phone.
 Select the ‘check now’ button in the app when you are ready to start checking your document.
@@ -75,7 +70,6 @@ Place the phone on top of your document when the app tells you to ‘check your 
 Move your phone around the document until the app recognises it. The chip is located in different places in different documents.
 For HKSAR passports you should place the phone on the back of your document.
 'Check your document’s information' screen – move the phone around the document until the app recognises it
-On a BRP the chip is located on the back of the card. Place your card down so that the side with the chip is facing up. On newer BRPs, the chip will not be visible. Place your phone on the card, making sure that the top of the phone covers the card without overlapping it.
 When the app has successfully read the chip in your document, the screen will say ‘information checked’. Do not move the phone until this message appears and the check is complete.
 If the app does not recognise your document, the check will time out and the screen will say ‘information not found’. If this happens, you should slowly move your phone around the document until the app recognises it.
 If you are using a passport and you continue to have problems, place the phone on the reverse cover or the photo page.
@@ -113,8 +107,10 @@ Top tips for using the UK Immigration: ID Check app for EU, EEA and Swiss citize
 Top tips for using the UK Immigration: ID Check app for BNO visa applicants
 Top tips for using the UK Immigration: ID Check app for BNO visa applicants.
 Updates to this page
-20 March 2026
+25 November 2026
 Show all updates
+25 November 2026
+Removed references to biometric residence permits (BRPs).
 20 March 2026
 Added links to videos on how to scan a passport biometric chip and how to take a suitable digital photo.
 26 January 2026

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>The Bangladesh Citizenship (Temporary Provisions) Order, 1972 (President's Order) | 2B.</title>
 <meta name="Description" content="2B. | WHEREAS it is expedient to make temporary provisions regarding citizenship of Bangladesh; NOW, THEREFORE, in pursuance of the Proclamation of Independence of Bangladesh, read with the Provisional Constitution of Bangladesh Order, 1972, and in exercise of all powers enabling him in that behalf, the President is pleased to make the following Order:-"/>
-<meta name="Keywords" content="The, Bangladesh, Citizenship, (Temporary, Provisions), Order,, 1972, (President's, Order), , 2B."/>
+<meta name="Keywords" content="The, Bangladesh, Citizenship, (Temporary, Provisions), Order,, 1972, (President's, Order) , 2B."/>
 <!--for caching start-->
 <meta http-equiv="Cache-control" content="public">
 <meta http-equiv="Pragma" content="public" />

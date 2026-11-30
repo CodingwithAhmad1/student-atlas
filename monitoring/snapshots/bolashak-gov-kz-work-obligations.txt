@@ -1,5 +1,5 @@
-Прием «Болашак»
-Прием «Научные стажировки»
+"Bolashak" Scholarship Program
+Scientific Internships Program
 Queue Reservations
 Contacts
 About
@@ -180,6 +180,6 @@ Useful links
 Anti-corruption section
 Bolashak AI
 Start your career with real experience
-Соглашение
+Agreement
 Applicant's personal account
 Developed by website development in Astana

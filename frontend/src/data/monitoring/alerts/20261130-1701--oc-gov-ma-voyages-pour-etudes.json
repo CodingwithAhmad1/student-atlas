@@ -1,0 +1,22 @@
+{
+  "id": "20261130-1701--oc-gov-ma-voyages-pour-etudes",
+  "kind": "change",
+  "sourceId": "oc.gov.ma/voyages-pour-etudes",
+  "relatedSourceIds": [],
+  "sourceLabel": "Office des Changes — Voyages pour études à l'étranger (in French)",
+  "sourceUrl": "https://www.oc.gov.ma/fr/etudiants-marocains-a-letranger/voyages-pour-etudes-a-l-etranger",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-11-30T17:01:42.293Z",
+  "updatedAt": "2026-11-30T17:01:42.293Z",
+  "oldHash": "f057248d600d2b76d59cce0bf7909959f8f0256c76246f6cf9ab87ca5dd6ed64",
+  "newHash": "851a8f957a1961b77ab9af1b543faf87e4192ceaeaea246e209426256a14e0f3",
+  "diff": "Index: oc.gov.ma/voyages-pour-etudes\n===================================================================\n--- oc.gov.ma/voyages-pour-etudes\tprevious\n+++ oc.gov.ma/voyages-pour-etudes\tcurrent\n@@ -5,12 +5,12 @@\n Voyages pour études à l’étranger\n SOUS-MENUS\n Actualités\n+30 oct 2026\n+Indicateurs des échanges extérieurs à fin Octobre 2026\n 15 oct 2026\n Publication des rapports statistiques annuels sur les échanges extérieurs du Maroc au titre de l’année 2025\n 30 sep 2026\n Indicateurs des échanges extérieurs à fin Septembre 2026\n-31 aoû 2026\n-Indicateurs des échanges extérieurs à fin Août 2026\n S'abonner à Flux RSS Actualités\n Toute l'actualité\n Article 144 - Définition\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

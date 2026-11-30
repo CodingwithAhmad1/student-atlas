@@ -98,9 +98,9 @@ Certificate reissue
 Payment
 Payment must be made prior to the medical examination in Naira at the UN exchange rate.
 Lagos, Nigeria
-Bank: Standard Chartered Bank
-Account name: International Organization for Migration (IOM)
-Account number: 0001855256
+Bank name: Standard Chartered Bank
+Account name: International Organization for Migration
+Account number: 0001847002
 Sort code: 068080017
 Q-Life Family Clinic
 Plot 155a Prince Ade Odedina Street
