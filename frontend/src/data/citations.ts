@@ -696,11 +696,6 @@ export const citations: Record<string, Citation> = {
     url: "https://presidencia.gob.do/sites/default/files/statics/transparencia/base-legal/Constitucion-de-la-Republica-Dominicana-2015-actualizada.pdf",
     label: "Presidencia de la República Dominicana — Constitución de la República Dominicana (2015, actualizada) (in Spanish)",
   },
-  "gacetaoficial.gob.cu/constitucion": {
-    id: "gacetaoficial.gob.cu/constitucion",
-    url: "https://www.gacetaoficial.gob.cu/es/constitucion-de-la-republica-de-cuba",
-    label: "Gaceta Oficial de la República de Cuba — Constitución de la República de Cuba (in Spanish)",
-  },
   "cne.ao/lei-2-16-nacionalidade": {
     id: "cne.ao/lei-2-16-nacionalidade",
     url: "https://cne.ao/storage/legislations/CNE-Legisla%C3%A7%C3%A3o-2627286e0d3e97.pdf",

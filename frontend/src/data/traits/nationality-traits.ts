@@ -716,7 +716,7 @@ export const nationalityTraits: Record<string, NationalityTraits> = {
     auWorkingHoliday: { value: "none", verifiedAt: "2026-09-27" },
     usVisaBulletinBacklog: { value: "none", verifiedAt: "2026-09-27" },
     usDiversityVisaEligible: { value: false, verifiedAt: "2026-09-27" },
-    dualNationalityAtHome: { value: "allowed", verifiedAt: "2026-09-27", citationId: "gacetaoficial.gob.cu/constitucion", note: "In Cuba, Cuban citizens are treated only as Cubans and cannot rely on a foreign citizenship. The cited official page is in Spanish." },
+    dualNationalityAtHome: { value: "unknown", verifiedAt: "2026-11-30" },
     sanctionsRegime: { value: "comprehensive", verifiedAt: "2026-09-27" },
   },
   "czech-republic": {
