@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:10:12.836Z",
+  "generatedAt": "2026-11-30T06:11:31.213Z",
   "sources": {
     "travel.state.gov/B-visa": {
       "sourceId": "travel.state.gov/B-visa",
@@ -2709,9 +2709,9 @@
       "country": "INTL",
       "category": "general",
       "label": "全國法規資料庫 — 大學辦理國外學歷採認辦法 (in Chinese)",
-      "lastCheckedAt": "2026-11-29T23:15:11.973Z",
+      "lastCheckedAt": "2026-11-30T06:11:31.213Z",
       "lastChangedAt": "2026-11-29T23:15:11.973Z",
-      "lastHash": "c45b3cd9bf8268718a19e205a4b258207c3fff4190be6d740917faf0ca13eb1c",
+      "lastHash": "b47d8b5435e54438a4b46fd4ef06fb294aaa4509e829262c9609c6cea630497e",
       "lastHttpStatus": 200,
       "consecutiveFailures": 0,
       "lastError": null,
