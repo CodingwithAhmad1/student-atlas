@@ -13,10 +13,13 @@
   "newHash": "f8ca376b796579117b8b26bf43f5ef6f9045f7f8f84ddfde70e341cb7753a233",
   "diff": "Index: gov.uk/tb-clinics-nigeria\n===================================================================\n--- gov.uk/tb-clinics-nigeria\tprevious\n+++ gov.uk/tb-clinics-nigeria\tcurrent\n@@ -98,9 +98,9 @@\n Payment\n Payment must be made prior to the medical examination in Naira at the UN exchange rate.\n Lagos, Nigeria\n-Bank: Standard Chartered Bank\n-Account name: International Organization for Migration (IOM)\n-Account number: 0001855256\n+Bank name: Standard Chartered Bank\n+Account name: International Organization for Migration\n+Account number: 0001847002\n Sort code: 068080017\n Q-Life Family Clinic\n Plot 155a Prince Ade Odedina Street\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "minor",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "A clinic's bank payment details changed; the list of approved clinics the guide describes is unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-11-30T06:04:21.842Z",
   "error": null
 }
