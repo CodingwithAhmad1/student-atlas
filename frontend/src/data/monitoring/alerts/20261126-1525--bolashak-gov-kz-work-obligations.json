@@ -13,10 +13,13 @@
   "newHash": "da7c672611a60003c6fee35683c8d934225b50a38ab9142326f6647cdd9d7db0",
   "diff": "Index: bolashak.gov.kz/work-obligations\n===================================================================\n--- bolashak.gov.kz/work-obligations\tprevious\n+++ bolashak.gov.kz/work-obligations\tcurrent\n@@ -1,5 +1,5 @@\n-Прием «Болашак»\n-Прием «Научные стажировки»\n+\"Bolashak\" Scholarship Program\n+Scientific Internships Program\n Queue Reservations\n Contacts\n About\n@@ -180,6 +180,6 @@\n Anti-corruption section\n Bolashak AI\n Start your career with real experience\n-Соглашение\n+Agreement\n Applicant's personal account\n Developed by website development in Astana\n\\ No newline at end of file\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "noise",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only the site's menu labels changed language; the work obligation rules are unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-11-30T06:04:21.296Z",
   "error": null
 }

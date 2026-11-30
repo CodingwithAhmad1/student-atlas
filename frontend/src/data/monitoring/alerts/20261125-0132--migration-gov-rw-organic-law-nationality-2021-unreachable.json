@@ -13,10 +13,34 @@
   "newHash": "unreachable-2026-11-25",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://www.migration.gov.rw/fileadmin/user_upload/pdf_files/og_special_of_28.07.2021_ubwenegihugu_nyarwanda.pdf: fetch failed). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "The Rwandan immigration site's copy of the nationality law is offline, so Rwanda's dual nationality entry now cites the Constitution, which states that dual nationality is permitted.",
+    "edits": [
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "",
+        "newText": "\"minijust.gov.rw/constitution-2023\": {\n    id: \"minijust.gov.rw/constitution-2023\",\n    url: \"https://www.minijust.gov.rw/index.php?eID=dumpFile&t=f&f=72469&token=01fca04edeca0b7cdd5102deb0566f7c36ba1d28\",\n    label: \"Ministry of Justice (Rwanda) — Official Gazette n° Special of 04/08/2023: Constitution of the Republic of Rwanda\",\n  },"
+      },
+      {
+        "file": "frontend/src/data/traits/nationality-traits.ts",
+        "oldText": "dualNationalityAtHome: { value: \"allowed\", verifiedAt: \"2026-09-28\", citationId: \"migration.gov.rw/organic-law-nationality-2021\", note: \"Rwandans who take another nationality must declare it to the immigration authority within three months.\" },",
+        "newText": "dualNationalityAtHome: { value: \"allowed\", verifiedAt: \"2026-11-30\", citationId: \"minijust.gov.rw/constitution-2023\", note: \"The Constitution of Rwanda states that dual nationality is permitted.\" },"
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "\"migration.gov.rw/organic-law-nationality-2021\": {\n    id: \"migration.gov.rw/organic-law-nationality-2021\",\n    url: \"https://www.migration.gov.rw/fileadmin/user_upload/pdf_files/og_special_of_28.07.2021_ubwenegihugu_nyarwanda.pdf\",\n    label: \"Directorate General of Immigration and Emigration (Rwanda) — Official Gazette n° Special of 28/07/2021: Organic Law n° 002/2021.OL governing Rwandan Nationality\",\n  },",
+        "newText": ""
+      },
+      {
+        "file": "frontend/src/data/source-overrides.ts",
+        "oldText": "\"migration.gov.rw/organic-law-nationality-2021\": { country: \"INTL\", category: \"citizenship\" },",
+        "newText": ""
+      }
+    ]
+  },
+  "resolvedAt": "2026-11-30T06:20:10.611Z",
   "error": "Network error fetching https://www.migration.gov.rw/fileadmin/user_upload/pdf_files/og_special_of_28.07.2021_ubwenegihugu_nyarwanda.pdf: fetch failed"
 }

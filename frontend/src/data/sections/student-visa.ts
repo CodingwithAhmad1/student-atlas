@@ -21,7 +21,7 @@ export const studentVisa: Section = {
             {
               block: {
                 type: "paragraph",
-                text: 'The F-1 visa does not have a fixed expiry date in the way a tourist visa does. It is issued with [TERM: d-s|"D/S" (Duration of Status)] notation, meaning it remains valid for as long as the student is enrolled full-time in an approved program and complying with the conditions of their status. The physical visa stamp in the passport may expire, but the student can remain in the US as long as their [TERM: sevis|SEVIS] record and [TERM: i-20] are valid. A DHS final rule published in July 2026 would replace D/S with a fixed admission period (the program length on the I-20, capped at four years, plus 30 days to arrive and 30 days to depart), but a federal court blocked it the day before it was due to take effect on 15 September 2026. For now D/S still applies — check Study in the States for the latest position before you travel.',
+                text: 'The F-1 visa does not have a fixed expiry date in the way a tourist visa does. It is issued with [TERM: d-s|"D/S" (Duration of Status)] notation, meaning it remains valid for as long as the student is enrolled full-time in an approved program and complying with the conditions of their status. The physical visa stamp in the passport may expire, but the student can remain in the US as long as their [TERM: sevis|SEVIS] record and [TERM: i-20] are valid. A DHS final rule published in July 2026 would have replaced D/S with a fixed time period of admission, but on 16 November 2026 a federal court issued an order vacating that rule. For now D/S still applies — check Study in the States for the latest position before you travel.',
               },
             },
             {
@@ -115,7 +115,7 @@ export const studentVisa: Section = {
             {
               block: {
                 type: "paragraph",
-                text: "The visa for international students in Australia is the [TERM: subclass-500|Student visa \u2014 Subclass 500]. It is issued by the Australian Department of Home Affairs. From 2 October 2026, most applicants must apply from outside Australia: a Student visa holder can apply for a further Student visa in Australia only if they meet an exemption. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]",
+                text: "The visa for international students in Australia is the [TERM: subclass-500|Student visa \u2014 Subclass 500]. It is issued by the Australian Department of Home Affairs. From 2 October 2026, most applicants must apply from outside Australia: a Student visa holder can apply for a further Student visa in Australia only if they meet an exemption. From 28 November 2026, applicants who meet an exemption to apply in Australia may also have to pay a new per-person Onshore Application Charge on top of the visa fee; it does not apply to Pacific Island, Timor-Leste and ASEAN citizens, or to applicants seeking to study an ELICOS or Non-Award course. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]",
               },
             },
             {
@@ -559,8 +559,8 @@ export const studentVisa: Section = {
               block: {
                 type: "step",
                 number: 6,
-                title: "Collect the BRP",
-                body: "Within 10 days of arriving in the UK, the student must collect their [TERM: brp|Biometric Residence Permit (BRP)] from the post office specified in their visa decision letter. The BRP is the document that serves as proof of immigration status in the UK for the duration of the course. [CITE: gov.uk/biometric-residence-permits]",
+                title: "Use your eVisa",
+                body: "Students no longer collect a [TERM: brp|Biometric Residence Permit (BRP)]: all BRPs have now expired and have been replaced by eVisas. An eVisa is a digital record of your identity and immigration status, and you use it to prove your immigration status. [CITE: gov.uk/biometric-residence-permits]",
               },
             },
           ],
@@ -733,13 +733,13 @@ export const studentVisa: Section = {
               block: {
                 type: "heading",
                 level: 3,
-                text: "Collect the BRP",
+                text: "Your eVisa",
               },
             },
             {
               block: {
                 type: "paragraph",
-                text: "As noted in the application process, the [TERM: brp|BRP] must be collected from the designated post office within 10 days of arrival. The BRP is the student's primary proof of right to study and work in the UK. Without it, the student cannot open a bank account, register with a GP, or provide proof of status to an employer. [CITE: gov.uk/biometric-residence-permits]",
+                text: "As noted in the application process, the [TERM: brp|BRP] is no longer used: all BRPs have now expired and have been replaced by eVisas. The eVisa is a digital record of your identity and immigration status, and you can use it to prove your immigration status. [CITE: gov.uk/biometric-residence-permits]",
               },
             },
             {
@@ -817,7 +817,7 @@ export const studentVisa: Section = {
             {
               block: {
                 type: "paragraph",
-                text: "The BRP expiry date is the leave expiry date. If the student needs to remain in the UK beyond this date (for a dissertation extension, resits, or a further qualification), they must apply for a visa extension before the current visa expires. Applications made after expiry are overstay applications and are treated differently. [CITE: gov.uk/student-visa/extend-your-visa]",
+                text: "If the student needs to remain in the UK beyond the date their visa expires (for a dissertation extension, resits, or a further qualification), they must apply for a visa extension before the current visa expires. Applications made after expiry are overstay applications and are treated differently. [CITE: gov.uk/student-visa/extend-your-visa]",
               },
             },
           ],

@@ -1,0 +1,27 @@
+{
+  "id": "20261130-0623--immi-homeaffairs-gov-au-visas-getting-a-visa-visa-listing-electronic-travel-authority-601",
+  "kind": "change",
+  "sourceId": "immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+  "relatedSourceIds": [
+    "immi.homeaffairs.gov.au/eta"
+  ],
+  "sourceLabel": "Australian Department of Home Affairs — Electronic Travel Authority (Subclass 601)",
+  "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+  "country": "AU",
+  "category": "visitor",
+  "detectedAt": "2026-11-30T06:23:38.653Z",
+  "updatedAt": "2026-11-30T06:23:38.653Z",
+  "oldHash": "3b8a5f093b3c29082c2b1ac1c34188b38f6510ead66c551c4da32581d622cbb8",
+  "newHash": "2e3c5af2724587eea33b1411569c772ed0f1143a6e1320bf42de4b92f11aab3c",
+  "diff": "Index: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601\n===================================================================\n--- immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601\tprevious\n+++ immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601\tcurrent\n@@ -1,6 +1,6 @@\n Description: Visit Australia as often as you wish in a 12-month period. Stay up to 3 months each time you enter Australia.\n Alert: ETA-app\n-New ‘No Further Stay’ condition for visitor visasNew rules affect people who want to apply for another visa while in Australia.From 28 November 2026, new visitor visas include a No Further Stay condition (condition 8503). This means people cannot apply for most visas while they are in Australia on a visitor visa.Check how the new rules affect you before making travel or visa plans, visit Subclass 601 Electronic Travel Authority – Stay longer.\n+New ‘No Further Stay’ condition for visitor visasNew rules affect people who want to apply for another visa while in Australia.From 28 November 2026, new visitor visas include a No Further Stay condition (condition 8503). This means people cannot apply for most visas while they are in Australia on a visitor visa.Check how the new rules affect you before making travel or visa plans, visit the 'About this visa' tab – 'Stay longer'.\n Electronic Travel Authority\n Visit Australia as often as you wish in a 12-month period. Stay up to 3 months each time you enter Australia.\n When you have this visa\n",
+  "diffTruncated": false,
+  "significance": "noise",
+  "summary": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only the link wording in the page's banner changed; the No Further Stay rule the guide describes is unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-11-30T06:23:47.928Z",
+  "error": null
+}

@@ -1,6 +1,6 @@
 # Student Atlas — Handbook
 
-_Last updated 2026-11-24. This is the single reference for how the project is
+_Last updated 2026-11-30. This is the single reference for how the project is
 built, how it stays accurate, what needs a person, and what to do before
 launch. Detailed references it points to: `frontend/src/data/CONTENT-GUIDE.md`
 (content model and editing tools) and `monitoring/README.md` (the watcher)._
@@ -253,7 +253,7 @@ The weekly review routine keeps this list current. Only alerts its policy
 allows it to carry over are listed (a manual trait column with no newer
 evidence anywhere).
 
-None (the 23 November 2026 review closed all 28 open alerts).
+None (the 30 November 2026 review closed all 25 alerts, including two raised during the run).
 
 ### Follow-ups
 Improvements a code change could add, noted by the review routine. None of
@@ -272,7 +272,7 @@ them blocks anything.
   The routine now checks at setup whether snapshots load, skips step 4 when
   they do not, and flags each source it retired without an archive check.
   Still HTTP 403 from the cloud on 2026-10-05, 2026-10-12, 2026-10-19,
-  2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16 and 2026-11-23.
+  2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23 and 2026-11-30.
 - 2026-10-04: `immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news`
   extracts only its title and description, although the HTML carries the
   news text (e.g. the planned ballot for Indonesian Work and Holiday visa
@@ -285,7 +285,9 @@ them blocks anything.
   installs mcp 2.x, where `mcp.server.fastmcp` no longer exists, so
   `atlas_cli.py` fails to import. Pinning `mcp>=1.26.0,<2` fixes it (the run
   used a venv with that pin). Still the case on 2026-10-19, 2026-10-26,
-  2026-11-02, 2026-11-09, 2026-11-16 and 2026-11-23.
+  2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23 and 2026-11-30 (that run
+  also needed `pip install --ignore-installed PyJWT`, because the image's
+  Debian PyJWT cannot be uninstalled).
 - 2026-10-12: a real `run.ts --source` that finds an `unreachable` source
   reachable again auto-closes the alert as `dismissed` with no edits, even
   when `fix_source` had just recorded a URL change on it (Cameroon's
@@ -304,7 +306,7 @@ them blocks anything.
   such error pages as fetch failures would avoid the alert. Happened again
   on 2026-10-31 (closed the same way on 2026-11-02) and on 2026-11-08
   (closed the same way on 2026-11-09) and on 2026-11-15 (closed the same
-  way on 2026-11-16).
+  way on 2026-11-16) and on 2026-11-29 (closed the same way on 2026-11-30).
 - 2026-10-26: Senegal (dri.gouv.sn law PDF 404) and DR Congo (presidence.cd
   connection reset) were retired to "unknown" with no archive check. Restored
   on 2026-11-16 from Internet Archive copies read from a local machine:
@@ -361,9 +363,30 @@ them blocks anything.
 - 2026-11-23: `fmino.gov.ng/ess-online-verification` rotates its "RELATED
   ARTICLES" list on every load, so it re-alerts after each review. A
   `stripSelectors` entry for that block in `source-overrides.ts` would stop
-  it (the cited facts are stable). The Turkish embassy host
+  it (the cited facts are stable); it re-alerted again on 2026-11-29. The Turkish embassy host
   vasington-be.mfa.gov.tr stopped answering; the deferral callouts now cite
   the Education Counsellor's FAQ on vasington.meb.gov.tr.
+- 2026-11-30: Cuba's dual-nationality row was retired to "unknown" with no
+  archive check: gacetaoficial.gob.cu, parlamentocubano.gob.cu (Constitution
+  PDF), minrex.gob.cu and misiones.cubaminrex.cu all answered HTTP 503 /
+  connection resets from the cloud. Restore it from the 2019 Constitution,
+  Art. 36, on any of those hosts (or an archived copy) once one answers.
+- 2026-11-30: Rwanda's dual-nationality row now cites the 2023 Constitution
+  (Official Gazette of 04/08/2023 on minijust.gov.rw, Art. 25(3)) because
+  migration.gov.rw is down and the Ministry of Justice copy of the 2021
+  nationality law gazette returns 404. The note no longer mentions the
+  three-month declaration duty (Organic Law 002/2021.OL), which the
+  Constitution does not state; add it back with a citation to the law if a
+  readable official copy is found. The new citation
+  `minijust.gov.rw/constitution-2023` has no `source-overrides.ts` entry
+  (see the 2026-10-04 line): add `country: "INTL", category: "citizenship"`.
+- 2026-11-30: the F-1 overview paragraph on the July 2026 Duration of
+  Status rule (now vacated by a court order of 16 November 2026, per the
+  ICE SEVIS pages) has no `[CITE]`, and `apply_edits` cannot add one. A
+  deliberate content edit could cite `ice.gov/sevis-i901-faq` there.
+- 2026-11-30: immi.homeaffairs.gov.au answers HTTP 403 to roughly every
+  other request from the cloud; retries succeed. If the watcher starts
+  raising `unreachable` alerts for it, a retry in the fetcher would help.
 
 ### Done in the 2 October review (for the record)
 - **Australia, Student visa from 2 October 2026**: most applicants cannot

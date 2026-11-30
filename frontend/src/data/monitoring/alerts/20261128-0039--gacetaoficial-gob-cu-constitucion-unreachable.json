@@ -13,10 +13,29 @@
   "newHash": "unreachable-2026-11-28",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (HTTP 403 from https://www.gacetaoficial.gob.cu/es/constitucion-de-la-republica-de-cuba). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "Cuba's official gazette page is no longer available, so the guide no longer states Cuba's position on dual nationality.",
+    "edits": [
+      {
+        "file": "frontend/src/data/traits/nationality-traits.ts",
+        "oldText": "dualNationalityAtHome: { value: \"allowed\", verifiedAt: \"2026-09-27\", citationId: \"gacetaoficial.gob.cu/constitucion\", note: \"In Cuba, Cuban citizens are treated only as Cubans and cannot rely on a foreign citizenship. The cited official page is in Spanish.\" },",
+        "newText": "dualNationalityAtHome: { value: \"unknown\", verifiedAt: \"2026-11-30\" },"
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "},\n  \"gacetaoficial.gob.cu/constitucion\": {\n    id: \"gacetaoficial.gob.cu/constitucion\",\n    url: \"https://www.gacetaoficial.gob.cu/es/constitucion-de-la-republica-de-cuba\",\n    label: \"Gaceta Oficial de la República de Cuba — Constitución de la República de Cuba (in Spanish)\",",
+        "newText": ""
+      },
+      {
+        "file": "frontend/src/data/source-overrides.ts",
+        "oldText": "\"gacetaoficial.gob.cu/constitucion\": { country: \"INTL\", category: \"citizenship\" },",
+        "newText": ""
+      }
+    ]
+  },
+  "resolvedAt": "2026-11-30T06:21:57.270Z",
   "error": "HTTP 403 from https://www.gacetaoficial.gob.cu/es/constitucion-de-la-republica-de-cuba"
 }

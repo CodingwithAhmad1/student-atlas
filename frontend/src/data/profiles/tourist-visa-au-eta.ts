@@ -6,7 +6,7 @@ export const touristVisaAuEta: Profile = {
       id: "au-eta-intro",
       block: {
         type: "paragraph",
-        text: "The [TERM: eta|Electronic Travel Authority (ETA)] \u2014 Subclass 601 \u2014 allows eligible nationals to visit Australia without a full visitor visa. The ETA is a pre-travel authorisation applied for electronically and linked to your passport. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601]",
+        text: "The [TERM: eta|Electronic Travel Authority (ETA)] \u2014 Subclass 601 \u2014 allows eligible nationals to visit Australia without a full visitor visa. The ETA is a pre-travel authorisation applied for electronically and linked to your passport. From 28 November 2026, new visitor visas include a 'No Further Stay' condition (condition 8503): you cannot extend an ETA, and you cannot apply for most visas while you are in Australia, except where the condition is waived in limited circumstances. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601]",
       },
     },
     {

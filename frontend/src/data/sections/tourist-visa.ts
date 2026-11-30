@@ -123,7 +123,7 @@ export const touristVisa: Section = {
               id: "au-600-intro",
               block: {
                 type: "paragraph",
-                text: "To visit Australia, most nationalities require a **Visitor visa (Subclass 600)**. Some nationalities are eligible for the [TERM: eta|Electronic Travel Authority (ETA)], Subclass 601, a simpler electronic process \u2014 if your nationality is ETA-eligible, you will see ETA-specific guidance instead. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600]",
+                text: "To visit Australia, most nationalities require a **Visitor visa (Subclass 600)**. Some nationalities are eligible for the [TERM: eta|Electronic Travel Authority (ETA)], Subclass 601, a simpler electronic process \u2014 if your nationality is ETA-eligible, you will see ETA-specific guidance instead. From 28 November 2026, new visitor visas include a 'No Further Stay' condition (condition 8503), which means you cannot apply for most visas while you are in Australia on a visitor visa. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600]",
               },
             },
             {
