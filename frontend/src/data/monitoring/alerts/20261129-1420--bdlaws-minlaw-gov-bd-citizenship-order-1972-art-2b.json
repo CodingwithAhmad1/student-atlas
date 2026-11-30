@@ -13,10 +13,13 @@
   "newHash": "e695936d187fc3a9f4ad8856234cd0b66b0a351eec37842b330225debe45a052",
   "diff": "Index: bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b\n===================================================================\n--- bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b\tprevious\n+++ bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b\tcurrent\n@@ -7,7 +7,7 @@\n <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n <title>The Bangladesh Citizenship (Temporary Provisions) Order, 1972 (President's Order) | 2B.</title>\n <meta name=\"Description\" content=\"2B. | WHEREAS it is expedient to make temporary provisions regarding citizenship of Bangladesh; NOW, THEREFORE, in pursuance of the Proclamation of Independence of Bangladesh, read with the Provisional Constitution of Bangladesh Order, 1972, and in exercise of all powers enabling him in that behalf, the President is pleased to make the following Order:-\"/>\n-<meta name=\"Keywords\" content=\"The, Bangladesh, Citizenship, (Temporary, Provisions), Order,, 1972, (President's, Order), , 2B.\"/>\n+<meta name=\"Keywords\" content=\"The, Bangladesh, Citizenship, (Temporary, Provisions), Order,, 1972, (President's, Order) , 2B.\"/>\n <!--for caching start-->\n <meta http-equiv=\"Cache-control\" content=\"public\">\n <meta http-equiv=\"Pragma\" content=\"public\" />\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "noise",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only hidden page metadata changed; the law text is unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-11-30T06:04:22.391Z",
   "error": null
 }
