@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:11:31.213Z",
+  "generatedAt": "2026-11-30T06:23:38.653Z",
   "sources": {
     "travel.state.gov/B-visa": {
       "sourceId": "travel.state.gov/B-visa",
@@ -63,9 +63,9 @@
       "country": "AU",
       "category": "visitor",
       "label": "Australian Department of Home Affairs — Electronic Travel Authority (Subclass 601)",
-      "lastCheckedAt": "2026-11-29T23:15:11.973Z",
-      "lastChangedAt": "2026-11-28T14:21:22.035Z",
-      "lastHash": "3b8a5f093b3c29082c2b1ac1c34188b38f6510ead66c551c4da32581d622cbb8",
+      "lastCheckedAt": "2026-11-30T06:23:38.653Z",
+      "lastChangedAt": "2026-11-30T06:23:38.653Z",
+      "lastHash": "2e3c5af2724587eea33b1411569c772ed0f1143a6e1320bf42de4b92f11aab3c",
       "lastHttpStatus": 200,
       "consecutiveFailures": 0,
       "lastError": null,
