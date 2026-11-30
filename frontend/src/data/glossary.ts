@@ -62,7 +62,7 @@ export const glossary: Record<string, GlossaryTerm> = {
   brp: {
     label: "BRP",
     definition:
-      "Biometric Residence Permit — a card issued in the UK as proof of your immigration status. Must be collected within 10 days of arrival.",
+      "Biometric Residence Permit — a card that was used to prove UK immigration status. All BRPs have now expired and have been replaced by eVisas.",
   },
   ihs: {
     label: "IHS",
