@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:15:11.973Z",
+  "generatedAt": "2026-11-30T06:10:12.836Z",
   "sources": {
     "travel.state.gov/B-visa": {
       "sourceId": "travel.state.gov/B-visa",
@@ -119,7 +119,7 @@
       "country": "AU",
       "category": "visitor",
       "label": "Australian Department of Home Affairs — Visitor Visa (Subclass 600)",
-      "lastCheckedAt": "2026-11-29T23:15:11.973Z",
+      "lastCheckedAt": "2026-11-30T06:06:37.910Z",
       "lastChangedAt": "2026-11-28T14:21:22.035Z",
       "lastHash": "7ed0d1e31e2c0f39d9a9f89a1bc73f7143c951badd8b341d4e45f4398e3549bc",
       "lastHttpStatus": 200,
@@ -959,9 +959,9 @@
       "country": "AU",
       "category": "visitor",
       "label": "Australian Department of Home Affairs — eVisitor (subclass 651)",
-      "lastCheckedAt": "2026-11-29T23:15:11.973Z",
-      "lastChangedAt": "2026-11-28T14:21:22.035Z",
-      "lastHash": "c8c504561de5e62a0b5cf120beb63ca131f8067462532165e4705e2692f3f7d0",
+      "lastCheckedAt": "2026-11-30T06:10:12.836Z",
+      "lastChangedAt": "2026-11-30T06:10:12.836Z",
+      "lastHash": "c03de8f270231b80774216452342cfddcdad723cdee63ea361cb42e5121dea11",
       "lastHttpStatus": 200,
       "consecutiveFailures": 0,
       "lastError": null,

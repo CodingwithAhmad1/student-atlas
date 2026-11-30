@@ -1,0 +1,25 @@
+{
+  "id": "20261130-0610--immi-homeaffairs-gov-au-visas-getting-a-visa-visa-listing-evisitor-651",
+  "kind": "change",
+  "sourceId": "immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+  "relatedSourceIds": [],
+  "sourceLabel": "Australian Department of Home Affairs — eVisitor (subclass 651)",
+  "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+  "country": "AU",
+  "category": "visitor",
+  "detectedAt": "2026-11-30T06:10:12.836Z",
+  "updatedAt": "2026-11-30T06:10:12.836Z",
+  "oldHash": "c8c504561de5e62a0b5cf120beb63ca131f8067462532165e4705e2692f3f7d0",
+  "newHash": "c03de8f270231b80774216452342cfddcdad723cdee63ea361cb42e5121dea11",
+  "diff": "Index: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651\n===================================================================\n--- immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651\tprevious\n+++ immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651\tcurrent\n@@ -1,6 +1,6 @@\n Description: With this visa you can visit Australia as often as you wish in a 12-month period. Stay up to 3 months each time you enter Australia. Apply here for free.\n Alert: Visitor visa - process app faster\n-New ‘No Further Stay’ condition for visitor visasNew rules affect people who want to apply for another visa while in Australia.From 28 November 2026, new visitor visas include a No Further Stay condition (condition 8503). This means people cannot apply for most visas while they are in Australia on a visitor visa.Check how the new rules affect you before making travel or visa plans, visit Subclass 651 eVisitor– Stay longer.\n+New ‘No Further Stay’ condition for visitor visas New rules affect people who want to apply for another visa while in Australia.From 28 November 2026, new visitor visas include a No Further Stay condition (condition 8503). This means people cannot apply for most visas while they are in Australia on a visitor visa. Check how the new rules affect you before making travel or visa plans, visit the 'About this visa' tab – 'Stay longer'.\n Visit Australia as often as you wish in a 12-month period. Stay up to 3 months each time you enter Australia.\n When you have this visa\n apply from outside Australia hold a passport from a particular country Apply\n",
+  "diffTruncated": false,
+  "significance": "noise",
+  "summary": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only the link wording in the page's banner changed; the No Further Stay rule the guide describes is unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-11-30T06:10:21.934Z",
+  "error": null
+}
