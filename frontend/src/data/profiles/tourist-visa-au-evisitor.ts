@@ -10,7 +10,7 @@ export const touristVisaAuEvisitor: Profile = {
       id: "au-evisitor-intro",
       block: {
         type: "paragraph",
-        text: `As a holder of an eligible European passport you can visit Australia on an **eVisitor (subclass 651)** instead of a full visitor visa. It is a free, online authorisation linked to your passport. ${CITE}`,
+        text: `As a holder of an eligible European passport you can visit Australia on an **eVisitor (subclass 651)** instead of a full visitor visa. It is a free, online authorisation linked to your passport. From 28 November 2026, new visitor visas include a 'No Further Stay' condition (condition 8503): you cannot extend an eVisitor, and you cannot apply for most visas while you are in Australia, except where the condition is waived in limited circumstances. ${CITE}`,
       },
     },
     {
