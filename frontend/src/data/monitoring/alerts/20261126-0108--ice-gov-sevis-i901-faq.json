@@ -13,10 +13,19 @@
   "newHash": "1c4d86f4cd811146d955f3736e9b6d3c95e77fc1ac33f2e903a01ffeda7e10d6",
   "diff": "Index: ice.gov/sevis-i901-faq\n===================================================================\n--- ice.gov/sevis-i901-faq\tprevious\n+++ ice.gov/sevis-i901-faq\tcurrent\n@@ -1,4 +1,4 @@\n-On July 17, 2026, DHS published a final rule establishing a fixed time period of admission and an extension of stay procedure for F nonimmigrant academic students, J exchange visitors and representatives of foreign information media.\n+On November 16, 2026, the U.S. District Court for the District of Massachusetts issued an order vacating the final rule, Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media, 91 Fed. Reg. 44976 (July 17, 2026), in Presidents’ All. On Higher Educ. & Immigr. v. DHS, No. 26-13799 (D. Mass. filed Aug. 18, 2026).\n The Broadcast Messages dated August 12, 2026 (BCM No. 2608-01), and August 24, 2026 (BCM No. 2608-02), are enjoined and stayed and should not be relied on or followed at this time due to the Court’s ruling in Ass’n. of American Univs. v. U.S. Dep’t. of Homeland Sec., No. 26-CV-14520 (D. Mass. filed Oct. 5, 2026).\n I-901 SEVIS Fee Frequently Asked Questions\n In 2004, Congress mandated all international students and exchange visitors must pay the I-901 SEVIS Fee, which funds the Student and Exchange Visitor Program (SEVP) and SEVIS. This fee is separate from visa fees and school SEVIS administration fees.\n",
   "diffTruncated": false,
-  "significance": null,
-  "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "significance": "meaningful",
+  "summary": "Court order of 16 Nov 2026 vacating the fixed-admission-period rule",
+  "status": "approved",
+  "resolution": {
+    "note": "A US court vacated the July 2026 rule that would have replaced Duration of Status, so the guide now says the rule was vacated and D/S still applies.",
+    "edits": [
+      {
+        "file": "frontend/src/data/sections/student-visa.ts",
+        "oldText": "A DHS final rule published in July 2026 would replace D/S with a fixed admission period (the program length on the I-20, capped at four years, plus 30 days to arrive and 30 days to depart), but a federal court blocked it the day before it was due to take effect on 15 September 2026. For now D/S still applies",
+        "newText": "A DHS final rule published in July 2026 would have replaced D/S with a fixed time period of admission, but on 16 November 2026 a federal court issued an order vacating that rule. For now D/S still applies"
+      }
+    ]
+  },
+  "resolvedAt": "2026-11-30T06:03:40.709Z",
   "error": null
 }
