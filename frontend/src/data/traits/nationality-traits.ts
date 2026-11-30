@@ -1684,7 +1684,7 @@ export const nationalityTraits: Record<string, NationalityTraits> = {
     auWorkingHoliday: { value: "none", verifiedAt: "2026-09-27" },
     usVisaBulletinBacklog: { value: "none", verifiedAt: "2026-09-27" },
     usDiversityVisaEligible: { value: true, verifiedAt: "2026-09-27" },
-    dualNationalityAtHome: { value: "allowed", verifiedAt: "2026-09-28", citationId: "migration.gov.rw/organic-law-nationality-2021", note: "Rwandans who take another nationality must declare it to the immigration authority within three months." },
+    dualNationalityAtHome: { value: "allowed", verifiedAt: "2026-11-30", citationId: "minijust.gov.rw/constitution-2023", note: "The Constitution of Rwanda states that dual nationality is permitted." },
     sanctionsRegime: { value: "none", verifiedAt: "2026-09-27" },
   },
   tunisia: {

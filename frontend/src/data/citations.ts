@@ -1311,11 +1311,6 @@ export const citations: Record<string, Citation> = {
     url: "https://www.gob.mx/sep/acciones-y-programas/revalidacion-de-estudios-del-tipo-superior-sep-18-019",
     label: "Secretaría de Educación Pública — Revalidación de Estudios del Tipo Superior (SEP-18-019) (in Spanish)",
   },
-  "migration.gov.rw/organic-law-nationality-2021": {
-    id: "migration.gov.rw/organic-law-nationality-2021",
-    url: "https://www.migration.gov.rw/fileadmin/user_upload/pdf_files/og_special_of_28.07.2021_ubwenegihugu_nyarwanda.pdf",
-    label: "Directorate General of Immigration and Emigration (Rwanda) — Official Gazette n° Special of 28/07/2021: Organic Law n° 002/2021.OL governing Rwandan Nationality",
-  },
   "justice.gov.tn/code-nationalite": {
     id: "justice.gov.tn/code-nationalite",
     url: "https://www.justice.gov.tn/fileadmin/medias/references_juridiques/codes_juridiques/NationaliteArabe.pdf",
@@ -1555,5 +1550,10 @@ export const citations: Record<string, Citation> = {
     id: "asambleanacional.gob.ve/constitucion",
     url: "https://web.archive.org/web/20261020191722id_/https://www.asambleanacional.gob.ve/storage/documentos/botones/constitucion-nacional-20191205135853.PDF",
     label: "Asamblea Nacional de Venezuela — Constitución de la República Bolivariana de Venezuela (in Spanish) (archived copy)*",
+  },
+  "minijust.gov.rw/constitution-2023": {
+    id: "minijust.gov.rw/constitution-2023",
+    url: "https://www.minijust.gov.rw/index.php?eID=dumpFile&t=f&f=72469&token=01fca04edeca0b7cdd5102deb0566f7c36ba1d28",
+    label: "Ministry of Justice (Rwanda) — Official Gazette n° Special of 04/08/2023: Constitution of the Republic of Rwanda",
   },
 };
