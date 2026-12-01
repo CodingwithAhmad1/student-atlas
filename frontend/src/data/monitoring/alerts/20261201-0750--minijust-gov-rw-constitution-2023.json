@@ -1,0 +1,22 @@
+{
+  "id": "20261201-0750--minijust-gov-rw-constitution-2023",
+  "kind": "change",
+  "sourceId": "minijust.gov.rw/constitution-2023",
+  "relatedSourceIds": [],
+  "sourceLabel": "Ministry of Justice (Rwanda) — Official Gazette n° Special of 04/08/2023: Constitution of the Republic of Rwanda",
+  "sourceUrl": "https://www.minijust.gov.rw/index.php?eID=dumpFile&t=f&f=72469&token=01fca04edeca0b7cdd5102deb0566f7c36ba1d28",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-01T07:50:46.157Z",
+  "updatedAt": "2026-12-01T07:50:46.157Z",
+  "oldHash": "66a2e0c60d81ed6b3416943743e83a5056f4afa9bd45171dd75f61397d2d00a6",
+  "newHash": "95cd0ebf51ceecd3a6a17075875f964915c99648264ac4e53d2cd0f84e9f9ef6",
+  "diff": "Index: minijust.gov.rw/constitution-2023\n===================================================================\n--- minijust.gov.rw/constitution-2023\tprevious\n+++ minijust.gov.rw/constitution-2023\tcurrent\n@@ -6303,6 +6303,5 @@\n (4) If the President of the Republic is\n convicted of offences mentioned in\n Paragraph (1) of this Article, or if he or\n-she resigns, is\n-\n+she resigns, is \n … text truncated …\n\\ No newline at end of file\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
