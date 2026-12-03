@@ -227,6 +227,12 @@ Nothing else stays open.
 - Keep every `[CITE: …]` and `[TERM: …]` marker, except where the source
   ladder removes or replaces one (`--drop_citation` / `--cite_as`). Keep
   edits small and inside the existing string.
+- **Every fact you add or change is cited.** If the sentence you edit has
+  no `[CITE]` for the page the fact comes from, add one with
+  `apply_edits --alert_id <id> --add_citation <citation id>`, using one of
+  the alert's own citation ids (`get_alert` lists them). A fact from any
+  other page cannot go in through a review edit: **Narrow** instead, and
+  never leave a new fact uncited.
 - Hand-written callouts carry a `[CITE]`, or `practical: true` and no
   digits. Consulate wait times and refusal-rate commentary never go in.
 - A fact that is a list membership belongs in the trait column, never in prose.

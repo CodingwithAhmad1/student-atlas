@@ -1,6 +1,6 @@
 # Student Atlas — Handbook
 
-_Last updated 2026-11-30. This is the single reference for how the project is
+_Last updated 2026-12-03. This is the single reference for how the project is
 built, how it stays accurate, what needs a person, and what to do before
 launch. Detailed references it points to: `frontend/src/data/CONTENT-GUIDE.md`
 (content model and editing tools) and `monitoring/README.md` (the watcher)._
@@ -281,13 +281,6 @@ them blocks anything.
   retired because the whole hec.gov.pk site returned 503 / connection resets
   and the archive step was unavailable. Restore them (citing
   `.../DES/Pages/Procedure/Procedure-foreign.aspx`) once hec.gov.pk answers.
-- 2026-10-12: `mcp-content-server/requirements.txt` (`mcp>=1.26.0`) now
-  installs mcp 2.x, where `mcp.server.fastmcp` no longer exists, so
-  `atlas_cli.py` fails to import. Pinning `mcp>=1.26.0,<2` fixes it (the run
-  used a venv with that pin). Still the case on 2026-10-19, 2026-10-26,
-  2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23 and 2026-11-30 (that run
-  also needed `pip install --ignore-installed PyJWT`, because the image's
-  Debian PyJWT cannot be uninstalled).
 - 2026-10-12: a real `run.ts --source` that finds an `unreachable` source
   reachable again auto-closes the alert as `dismissed` with no edits, even
   when `fix_source` had just recorded a URL change on it (Cameroon's
@@ -299,14 +292,6 @@ them blocks anything.
   returned HTTP 503 and the archive step was unavailable. Restore them
   (citing the SCU "General Administration for Degree Equivalence" FAQ page)
   once scu.eg answers.
-- 2026-10-19: dismissing a change alert whose candidate is an error page
-  (law.moj.gov.tw briefly served "Unreachable Server") makes that error
-  text the reviewed baseline, and the next check re-alerts. The run used
-  `refresh_alert` instead, which auto-closed it. A watcher check that treats
-  such error pages as fetch failures would avoid the alert. Happened again
-  on 2026-10-31 (closed the same way on 2026-11-02) and on 2026-11-08
-  (closed the same way on 2026-11-09) and on 2026-11-15 (closed the same
-  way on 2026-11-16) and on 2026-11-29 (closed the same way on 2026-11-30).
 - 2026-10-26: Senegal (dri.gouv.sn law PDF 404) and DR Congo (presidence.cd
   connection reset) were retired to "unknown" with no archive check. Restored
   on 2026-11-16 from Internet Archive copies read from a local machine:
@@ -315,12 +300,6 @@ them blocks anything.
   not art. 18; other amendments unread), and DR Congo's 2011 Constitution,
   art. 10. Somalia was retired the same way and restored on 2026-11-05 when
   icric.gov.so answered again (Article 8(3)).
-- 2026-10-26: the watcher saved a bot-check page ("Please wait while your
-  request is being verified...") as the baseline of four sources
-  (avkd.tj, coursupreme.org.gn, dri.gouv.sn, icric.gov.so), so the real text later showed
-  up as a change alert. Happened again with snovmr.gov.ua (Ukraine), dismissed
-  on 2026-11-23. Treating such interstitials as fetch failures would
-  avoid both the bad baseline and the alert.
 - 2026-11-02: the Algerian consulate page in Paris
   (`cgparis.mfa.gov.dz/fr/consular-services/request-or-renewal-of-deferment`)
   is back and still lists the school certificate and residence-permit copy

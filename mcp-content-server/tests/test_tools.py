@@ -350,6 +350,9 @@ class SourceRepairTests(ScratchFrontend):
         server._review_edits.clear()
 
     def test_fix_source_archive_copy_and_back(self):
+        # Start from no skipReason, whatever the live data says today.
+        server.fix_source(self.CID, CTX, clear_skip_reason=True)
+        baseline = self.read("source-overrides.ts")
         archived = "https://web.archive.org/web/2026/https://dgip.gov.pk/immigration/dual_nationality.php"
         out = server.fix_source(
             self.CID, CTX, url=archived, label="DGIP — Dual Nationality (archived copy)*",
@@ -363,16 +366,18 @@ class SourceRepairTests(ScratchFrontend):
         self.assertEqual(files, {"frontend/src/data/citations.ts", "frontend/src/data/source-overrides.ts"})
 
         self.assertIn("skipReason cleared", server.fix_source(self.CID, CTX, clear_skip_reason=True))
-        self.assertEqual(self.read("source-overrides.ts"), self.saved["source-overrides.ts"])
+        self.assertEqual(self.read("source-overrides.ts"), baseline)
 
     def test_fix_source_keeps_trailing_comment_outside_the_comma(self):
         cid = "mofa.gov.iq/washington/passport-issuance"
+        server.fix_source(cid, CTX, clear_skip_reason=True)
+        baseline = self.read("source-overrides.ts")
         server.fix_source(cid, CTX, skip_reason="Blocks automated clients.")
         src = self.read("source-overrides.ts")
         self.assertIn('stripSelectors: [".postbox__meta"], // page-view counter\n    skipReason: "Blocks automated clients.",', src)
         self.assertNotIn("counter,", src)
         server.fix_source(cid, CTX, clear_skip_reason=True)
-        self.assertEqual(self.read("source-overrides.ts"), self.saved["source-overrides.ts"])
+        self.assertEqual(self.read("source-overrides.ts"), baseline)
         self.assertEqual(server.with_separator("  a: 1 // note"), "  a: 1, // note")
         self.assertEqual(server.with_separator('  url: "https://x"'), '  url: "https://x",')
         self.assertEqual(server.with_separator("  b: [1], // c"), "  b: [1], // c")
@@ -430,6 +435,28 @@ class SourceRepairTests(ScratchFrontend):
         self.assertIn("gov.uk/uk-eta", review.plan_edit(f, seg, swapped, drop_citation=cid, cite_as="gov.uk/uk-eta").new)
         with self.assertRaises(review.ReviewError):  # one replacement per dropped marker
             review.plan_edit(f, seg, swapped + " [CITE: gov.uk/uk-eta]", drop_citation=cid, cite_as="gov.uk/uk-eta")
+
+    def test_add_citation_only_adds_that_marker(self):
+        import re
+        f, seg, cid = None, "", ""
+        for path in sorted((self.data / "sections").glob("*.ts")):
+            text = path.read_text()
+            m = re.search(r"[^\[\]\"\n]{20}\[CITE: ([^\]]+)\]", text)
+            if m and text.count(m.group(0)) == 1:
+                f, seg, cid = f"sections/{path.name}", m.group(0), m.group(1)
+                break
+        self.assertIsNotNone(f)
+        added = seg + " New fact. [CITE: gov.uk/uk-eta]"
+        with self.assertRaises(review.ReviewError):  # not without add_citation
+            review.plan_edit(f, seg, added)
+        with self.assertRaises(review.ReviewError):  # only the named citation
+            review.plan_edit(f, seg, added, add_citation="some/other-id")
+        self.assertIn("[CITE: gov.uk/uk-eta]", review.plan_edit(f, seg, added, add_citation="gov.uk/uk-eta").new)
+        stripped = seg.split(" [CITE:")[0].split("[CITE:")[0]
+        with self.assertRaises(review.ReviewError):  # may not remove its markers
+            review.plan_edit(f, seg, stripped, add_citation=cid)
+        # The server only accepts the alert's own citation ids, and needs alert_id.
+        self.assertIn("needs alert_id", server.apply_edits([], CTX, add_citation="gov.uk/uk-eta"))
 
 
 if __name__ == "__main__":

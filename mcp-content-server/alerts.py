@@ -269,7 +269,7 @@ def _cite_id(marker: str) -> str | None:
 
 def plan_edit(
     file: str, old_text: str, new_text: str, current: str | None = None,
-    drop_citation: str = "", cite_as: str = "",
+    drop_citation: str = "", cite_as: str = "", add_citation: str = "",
 ) -> PlannedEdit:
     path = resolve_editable(file)
     rel = path.relative_to(DATA_DIR.resolve()).as_posix()
@@ -309,11 +309,21 @@ def plan_edit(
             if len(added) > len(dropped_old) - len(dropped_new):
                 raise ReviewError(f"{rel}: each [CITE: {cite_as}] must replace a removed [CITE: {drop_citation}]")
             new_markers = [m for m in new_markers if m not in added]
+    if add_citation:
+        # A new or changed fact from the alert's own page may carry that
+        # page's marker, even in a sentence that had none. Only adds.
+        kept_old = [m for m in old_markers if _cite_id(m) == add_citation]
+        kept_new = [m for m in new_markers if _cite_id(m) == add_citation]
+        if len(kept_new) < len(kept_old):
+            raise ReviewError(f"{rel}: add_citation may only add [CITE: {add_citation}] markers, not remove them")
+        old_markers = [m for m in old_markers if m not in kept_old]
+        new_markers = [m for m in new_markers if m not in kept_new]
     if sorted(old_markers) != sorted(new_markers):
         raise ReviewError(
             f"{rel}: [CITE]/[TERM] markers were added, removed or changed — "
             "citation changes need a deliberate content edit, not a review edit"
             + (f" (only [CITE: {drop_citation}] may be removed or replaced)" if drop_citation else "")
+            + (f" (only [CITE: {add_citation}] may be added)" if add_citation else "")
         )
     if _unescaped_quotes(old) != _unescaped_quotes(new):
         raise ReviewError(
@@ -339,11 +349,13 @@ def run_typecheck() -> tuple[bool, str]:
 
 
 def apply_edits(
-    edits: list[dict], check: bool = True, drop_citation: str = "", cite_as: str = ""
+    edits: list[dict], check: bool = True, drop_citation: str = "", cite_as: str = "",
+    add_citation: str = "",
 ) -> tuple[list[PlannedEdit], str]:
     """Validate every edit, apply them together, type-check, roll back on failure.
     With `drop_citation`, edits may also remove that citation's [CITE] markers,
-    or (with `cite_as`) replace them with markers of another existing citation."""
+    or (with `cite_as`) replace them with markers of another existing citation.
+    With `add_citation`, edits may add markers of that citation."""
     if not edits:
         raise ReviewError("No edits given.")
     originals: dict[Path, str] = {}
@@ -357,7 +369,7 @@ def apply_edits(
         path = resolve_editable(file)
         originals.setdefault(path, path.read_text())
         current = working.get(path, originals[path])
-        p = plan_edit(file, old, new, current, drop_citation, cite_as)
+        p = plan_edit(file, old, new, current, drop_citation, cite_as, add_citation)
         working[path] = current.replace(p.old, p.new, 1)
         planned.append(p)
 
