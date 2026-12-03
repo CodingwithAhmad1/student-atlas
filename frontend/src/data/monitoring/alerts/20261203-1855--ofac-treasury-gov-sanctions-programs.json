@@ -1,0 +1,22 @@
+{
+  "id": "20261203-1855--ofac-treasury-gov-sanctions-programs",
+  "kind": "change",
+  "sourceId": "ofac.treasury.gov/sanctions-programs",
+  "relatedSourceIds": [],
+  "sourceLabel": "U.S. Treasury OFAC — Sanctions Programs and Country Information",
+  "sourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
+  "country": "INTL",
+  "category": "eligibility",
+  "detectedAt": "2026-12-03T18:55:15.577Z",
+  "updatedAt": "2026-12-03T18:55:15.577Z",
+  "oldHash": "c88e50b1231911472f8903f2ca1ef32e8a3ec7a1740f10fcbc8e1c624fb53208",
+  "newHash": "4d3b1ab36c017e6fba60711085b25c45f72c56fcdb5bbc7b5b6eb2bc916d40b0",
+  "diff": "Index: ofac.treasury.gov/sanctions-programs\n===================================================================\n--- ofac.treasury.gov/sanctions-programs\tprevious\n+++ ofac.treasury.gov/sanctions-programs\tcurrent\n@@ -53,7 +53,7 @@\n International Criminal Court-Related Sanctions\n Oct 09, 2026\n Iran Sanctions\n-Nov 23, 2026\n+Dec 02, 2026\n Iraq-Related Sanctions\n Oct 05, 2026\n Lebanon-Related Sanctions\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
