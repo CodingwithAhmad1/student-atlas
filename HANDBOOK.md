@@ -230,7 +230,8 @@ Show the generated content for one nationality:
 |---|---|---|
 | Every 12 h (automatic) | ~270 monitored pages | Review open alerts on the Activity tab |
 | Daily (automatic, only when there is feedback) | Visitor feedback | Digest email: paste each prompt into Claude Code, merge the PR it opens |
-| Weekly (Monday, automatic) | Open alerts | Review routine closes them and emails you its PR: check the decisions, merge |
+| Weekly (Monday, automatic) | Open alerts | Review routine closes them and emails you its PR: check the decisions, comment `OK to merge` |
+| Weekly (Tuesday, automatic) | Approved PRs | Merge routine merges every PR you OK'd (re-checked, rebuilt) and tells you what still waits |
 | Every 90 days | Visa Bulletin backlog column | travel.state.gov in a browser → `set_trait_column` |
 | Every 180 days | E-2 treaty list; Working Holiday 417/462 lists | Browser; stale-check alert reminds you |
 | Every 365 days | DV eligibility (new instructions ~October); dual-nationality rows; the 38 unmonitorable sources (§8) | Browser / home-government pages |
