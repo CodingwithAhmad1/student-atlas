@@ -1380,7 +1380,8 @@ def refresh_alert(alert_id: str, ctx: Context) -> str:
 
 @mcp.tool()
 def apply_edits(
-    edits: list[dict[str, str]], ctx: Context, alert_id: str = "", drop_citation: str = "", cite_as: str = ""
+    edits: list[dict[str, str]], ctx: Context, alert_id: str = "", drop_citation: str = "", cite_as: str = "",
+    add_citation: str = "",
 ) -> str:
     """Apply exact-string content edits atomically, then type-check (all rolled back on failure).
 
@@ -1398,15 +1399,28 @@ def apply_edits(
             must still be unchanged.
         cite_as: With drop_citation, an existing citation id whose markers may take
             the dropped ones' place (the same fact, now cited to a replacement page).
+        add_citation: One of the alert's own citation ids (get_alert lists them):
+            edits may add its [CITE] markers, so a new or changed fact from the
+            alert's page is cited even where the sentence had no marker. Needs
+            alert_id; other markers must still be unchanged.
     """
     require_auth(ctx)
+    add_citation = add_citation.strip()
+    if add_citation and not alert_id:
+        return "Error: add_citation needs alert_id (it may only add the alert's own citation)."
     if alert_id:
         try:
-            review.load_alert(alert_id)
+            alert = review.load_alert(alert_id)
         except review.ReviewError as e:
             return f"Error: {e}"
+        if add_citation:
+            own = [alert["sourceId"], *alert.get("relatedSourceIds", [])]
+            if add_citation not in own:
+                return f"Error: add_citation must be one of this alert's citation ids: {', '.join(own)}."
     try:
-        planned, status = review.apply_edits(edits, drop_citation=drop_citation.strip(), cite_as=cite_as.strip())
+        planned, status = review.apply_edits(
+            edits, drop_citation=drop_citation.strip(), cite_as=cite_as.strip(), add_citation=add_citation
+        )
     except (review.ReviewError, ScanError) as e:
         return f"Error: {e}"
     if alert_id:

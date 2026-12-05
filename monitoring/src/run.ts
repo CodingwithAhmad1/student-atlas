@@ -141,6 +141,15 @@ const INTERSTITIAL_PATTERNS: RegExp[] = [
   /\bunable to redirect you\b/i,
   /\bservice unavailable\b/i,
   /\baccess denied\b/i,
+  // Error pages served with HTTP 200 (law.moj.gov.tw: "This page can't be
+  // displayed ... Unreachable Server.").
+  /\bthis page can['’]?t be displayed\b/i,
+  /\bunreachable server\b/i,
+  // Bot-check pages (icric.gov.so, avkd.tj, snovmr.gov.ua ...): "Please wait
+  // while your request is being verified...".
+  /\bplease wait while your request is being verified\b/i,
+  /\bchecking (if the site connection is secure|your browser)\b/i,
+  /\bverify(ing)? (that )?you are (a )?human\b/i,
 ];
 
 function unmonitorableReason(text: string): string | null {
