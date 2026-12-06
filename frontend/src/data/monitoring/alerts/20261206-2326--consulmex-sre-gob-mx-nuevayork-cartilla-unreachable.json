@@ -1,0 +1,22 @@
+{
+  "id": "20261206-2326--consulmex-sre-gob-mx-nuevayork-cartilla-unreachable",
+  "kind": "unreachable",
+  "sourceId": "consulmex.sre.gob.mx/nuevayork-cartilla",
+  "relatedSourceIds": [],
+  "sourceLabel": "Consulado General de México en Nueva York — Cartilla del Servicio Militar Nacional (in Spanish)",
+  "sourceUrl": "https://consulmex.sre.gob.mx/nuevayork/index.php/espanol/servicios-consulares/cartilla-militar",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-06T23:26:32.684Z",
+  "updatedAt": "2026-12-06T23:26:32.684Z",
+  "oldHash": "f507d4e5d8bf2d70c4dc3fcdaf8d8b6f5c679e6ed1a61d8d096d446151471090",
+  "newHash": "unreachable-2026-12-06",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (HTTP 404 from https://consulmex.sre.gob.mx/nuevayork/index.php/espanol/servicios-consulares/cartilla-militar). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "HTTP 404 from https://consulmex.sre.gob.mx/nuevayork/index.php/espanol/servicios-consulares/cartilla-militar"
+}
