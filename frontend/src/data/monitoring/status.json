@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:26:32.684Z",
+  "generatedAt": "2026-12-07T06:02:22.101Z",
   "sources": {
     "travel.state.gov/B-visa": {
       "sourceId": "travel.state.gov/B-visa",
@@ -203,7 +203,7 @@
       "country": "AU",
       "category": "student",
       "label": "Australian Department of Home Affairs — Student Visa (Subclass 500)",
-      "lastCheckedAt": "2026-12-06T23:26:32.684Z",
+      "lastCheckedAt": "2026-12-07T06:02:22.101Z",
       "lastChangedAt": "2026-12-04T14:03:42.693Z",
       "lastHash": "3fd4c2d7e672d4ab240d8d6fb1b958a08bd99c99ad0d3557be938f1617eaba64",
       "lastHttpStatus": 200,

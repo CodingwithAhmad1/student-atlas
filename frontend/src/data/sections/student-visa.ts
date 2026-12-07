@@ -115,7 +115,7 @@ export const studentVisa: Section = {
             {
               block: {
                 type: "paragraph",
-                text: "The visa for international students in Australia is the [TERM: subclass-500|Student visa \u2014 Subclass 500]. It is issued by the Australian Department of Home Affairs. From 2 October 2026, most applicants must apply from outside Australia: a Student visa holder can apply for a further Student visa in Australia only if they meet an exemption. From 28 November 2026, applicants who meet an exemption to apply in Australia may also have to pay a new per-person Onshore Application Charge on top of the visa fee; it does not apply to Pacific Island, Timor-Leste and ASEAN citizens, or to applicants seeking to study an ELICOS or Non-Award course. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]",
+                text: "The visa for international students in Australia is the [TERM: subclass-500|Student visa \u2014 Subclass 500]. It is issued by the Australian Department of Home Affairs. From 2 October 2026, most applicants must apply from outside Australia: a Student visa holder can apply for a further Student visa in Australia only if they meet an exemption. From 28 November 2026, applicants who meet an exemption to apply in Australia may also have to pay a new per-person Onshore Application Charge on top of the visa fee; it does not apply to Pacific Island and ASEAN citizens, to applicants seeking to study an ELICOS or Non-Award course, or to applicants who do not have to pay a visa application charge. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]",
               },
             },
             {
