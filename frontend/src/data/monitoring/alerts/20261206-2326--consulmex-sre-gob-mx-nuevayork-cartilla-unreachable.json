@@ -15,8 +15,11 @@
   "diffTruncated": false,
   "significance": null,
   "summary": "This source has been unreachable for 3 consecutive checks (HTTP 404 from https://consulmex.sre.gob.mx/nuevayork/index.php/espanol/servicios-consulares/cartilla-militar). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "The source is reachable again.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-07T17:08:57.644Z",
   "error": "HTTP 404 from https://consulmex.sre.gob.mx/nuevayork/index.php/espanol/servicios-consulares/cartilla-militar"
 }
