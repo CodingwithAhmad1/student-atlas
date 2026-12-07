@@ -13,10 +13,13 @@
   "newHash": "95cd0ebf51ceecd3a6a17075875f964915c99648264ac4e53d2cd0f84e9f9ef6",
   "diff": "Index: minijust.gov.rw/constitution-2023\n===================================================================\n--- minijust.gov.rw/constitution-2023\tprevious\n+++ minijust.gov.rw/constitution-2023\tcurrent\n@@ -6303,6 +6303,5 @@\n (4) If the President of the Republic is\n convicted of offences mentioned in\n Paragraph (1) of this Article, or if he or\n-she resigns, is\n-\n+she resigns, is \n … text truncated …\n\\ No newline at end of file\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "noise",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only spacing changed in the text of Rwanda's Constitution; the guide's dual-nationality entry for Rwanda is unaffected.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-07T06:07:08.871Z",
   "error": null
 }
