@@ -285,8 +285,8 @@ export const studentVisa: Section = {
               block: {
                 type: "bullet-list",
                 items: [
-                  "For courses in London: \u00A31,529 per month for up to 9 months (i.e. \u00A313,761 if 9 months of funds must be shown)",
-                  "For courses outside London: \u00A31,171 per month for up to 9 months (i.e. \u00A310,539)",
+                  "For courses in London: \u00A31,570 per month for up to 9 months",
+                  "For courses outside London: \u00A31,203 per month for up to 9 months",
                   "Additionally, the first year's tuition fees must be shown if not already paid",
                 ],
               },

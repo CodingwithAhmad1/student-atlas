@@ -13,10 +13,29 @@
   "newHash": "53f3e93fcab764e4b0b9edf6d5db8263f15f3679620e12b8affa470a4898b53e",
   "diff": "Index: gov.uk/student-visa/money\n===================================================================\n--- gov.uk/student-visa/money\tprevious\n+++ gov.uk/student-visa/money\tcurrent\n@@ -9,8 +9,8 @@\n Money to support yourself (‘financial requirement’)\n You’ll need to show you have enough money to support yourself - unless you’ve been in the UK with a valid visa for at least 12 months on the date of your application.\n How much money you need depends on where you will be studying. You’ll need either:\n-£1,529 per month (for up to 9 months) for courses in London\n-£1,171 per month (for up to 9 months) for courses outside London\n+£1,570 per month (for up to 9 months) for courses in London\n+£1,203 per month (for up to 9 months) for courses outside London\n If you’re boarding at a residential independent school, you’ll need to pay boarding fees instead. The amount you need to pay will be on your CAS.\n London means the City of London and the 32 London boroughs.\n You’ll need to prove you have extra money for each family member you bring with you.\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "Updated the UK Student visa living-cost amounts to £1,570 a month in London and £1,203 a month elsewhere, as GOV.UK now states.",
+    "edits": [
+      {
+        "file": "frontend/src/data/sections/student-visa.ts",
+        "oldText": "For courses in London: \\u00A31,529 per month for up to 9 months (i.e. \\u00A313,761 if 9 months of funds must be shown)",
+        "newText": "For courses in London: \\u00A31,570 per month for up to 9 months"
+      },
+      {
+        "file": "frontend/src/data/sections/student-visa.ts",
+        "oldText": "For courses outside London: \\u00A31,171 per month for up to 9 months (i.e. \\u00A310,539)",
+        "newText": "For courses outside London: \\u00A31,203 per month for up to 9 months"
+      },
+      {
+        "file": "frontend/src/data/visa-facts.ts",
+        "oldText": "£1,529/month London, £1,171 elsewhere",
+        "newText": "£1,570/month London, £1,203 elsewhere"
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-07T06:01:36.796Z",
   "error": null
 }
