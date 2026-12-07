@@ -13,10 +13,13 @@
   "newHash": "c591055cba906e6ed94b630126c39e1497543da79b9354ef825d066e054c6b1f",
   "diff": "Index: gov.uk/find-a-visa-application-centre\n===================================================================\n--- gov.uk/find-a-visa-application-centre\tprevious\n+++ gov.uk/find-a-visa-application-centre\tcurrent\n@@ -21,7 +21,7 @@\n Austria\n Azerbaijan\n B\n-Bahamas\n+The Bahamas\n Bahrain\n Bangladesh\n Barbados\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "noise",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "GOV.UK renamed one country in its list of visa application centres; nothing the guide states is affected.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-07T06:07:04.730Z",
   "error": null
 }
