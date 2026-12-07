@@ -566,11 +566,6 @@ export const citations: Record<string, Citation> = {
     url: "https://washington.mfa.gov.hu/en/about-hungarian-citizenship",
     label: "Embassy of Hungary in Washington, D.C. — About Hungarian Citizenship",
   },
-  "giwmscdnone.gov.np/nepal-citizenship-act-2063": {
-    id: "giwmscdnone.gov.np/nepal-citizenship-act-2063",
-    url: "https://giwmscdnone.gov.np/media/app/public/275/posts/1721032585_65.pdf",
-    label: "Government of Nepal, Nepal Law Commission — Nepal Citizenship Act 2063 (2006)",
-  },
   "minjustice.cm/justitia-13-nationalite": {
     id: "minjustice.cm/justitia-13-nationalite",
     url: "https://www.minjustice.cm/bibliotheque/277/pdf",
@@ -1550,5 +1545,10 @@ export const citations: Record<string, Citation> = {
     id: "gob.mx/defensa-cartilla-smn",
     url: "https://www.gob.mx/defensa/documentos/tramita-tu-cartilla-del-s-m-n-alistamiento",
     label: "Secretaría de la Defensa Nacional — Alistamiento para obtener la Cartilla de Identidad del Servicio Militar Nacional (in Spanish)",
+  },
+  "daomyagdi.moha.gov.np/nepal-citizenship-act-2063": {
+    id: "daomyagdi.moha.gov.np/nepal-citizenship-act-2063",
+    url: "https://daomyagdi.moha.gov.np/upload/a43c7aa10c7881553287f19e0bc076b3/files/नेपाल_नागरिकता_ऐन_२०६३.pdf",
+    label: "Ministry of Home Affairs, District Administration Office Myagdi — Nepal Citizenship Act 2063 (2006), Nepal Law Commission text (in Nepali)",
   },
 };

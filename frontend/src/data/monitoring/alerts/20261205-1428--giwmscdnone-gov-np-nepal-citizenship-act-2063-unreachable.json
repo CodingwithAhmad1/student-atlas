@@ -13,10 +13,34 @@
   "newHash": "unreachable-2026-12-05",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://giwmscdnone.gov.np/media/app/public/275/posts/1721032585_65.pdf: fetch failed). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "The Nepal Law Commission's copy of the Citizenship Act is offline, so the guide now cites the same Act published by Nepal's Ministry of Home Affairs; Nepal's dual-nationality entry is unchanged.",
+    "edits": [
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "",
+        "newText": "\"daomyagdi.moha.gov.np/nepal-citizenship-act-2063\": {\n    id: \"daomyagdi.moha.gov.np/nepal-citizenship-act-2063\",\n    url: \"https://daomyagdi.moha.gov.np/upload/a43c7aa10c7881553287f19e0bc076b3/files/नेपाल_नागरिकता_ऐन_२०६३.pdf\",\n    label: \"Ministry of Home Affairs, District Administration Office Myagdi — Nepal Citizenship Act 2063 (2006), Nepal Law Commission text (in Nepali)\",\n  },"
+      },
+      {
+        "file": "frontend/src/data/traits/nationality-traits.ts",
+        "oldText": "dualNationalityAtHome: { value: \"prohibited\", verifiedAt: \"2026-09-27\", citationId: \"giwmscdnone.gov.np/nepal-citizenship-act-2063\", note: \"Section 11 of the Act lets a former citizen who returns to live in Nepal regain Nepali citizenship after renouncing the foreign one.\" },",
+        "newText": "dualNationalityAtHome: { value: \"prohibited\", verifiedAt: \"2026-12-07\", citationId: \"daomyagdi.moha.gov.np/nepal-citizenship-act-2063\", note: \"Section 11 of the Act lets a former citizen who returns to live in Nepal regain Nepali citizenship after renouncing the foreign one.\" },"
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "},\n  \"giwmscdnone.gov.np/nepal-citizenship-act-2063\": {\n    id: \"giwmscdnone.gov.np/nepal-citizenship-act-2063\",\n    url: \"https://giwmscdnone.gov.np/media/app/public/275/posts/1721032585_65.pdf\",\n    label: \"Government of Nepal, Nepal Law Commission — Nepal Citizenship Act 2063 (2006)\",",
+        "newText": ""
+      },
+      {
+        "file": "frontend/src/data/source-overrides.ts",
+        "oldText": "\"giwmscdnone.gov.np/nepal-citizenship-act-2063\": { country: \"INTL\", category: \"citizenship\" },",
+        "newText": ""
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-07T06:14:01.851Z",
   "error": "Network error fetching https://giwmscdnone.gov.np/media/app/public/275/posts/1721032585_65.pdf: fetch failed"
 }
