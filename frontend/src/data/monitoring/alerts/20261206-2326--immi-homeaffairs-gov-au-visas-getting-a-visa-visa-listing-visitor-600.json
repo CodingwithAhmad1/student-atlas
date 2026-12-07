@@ -13,10 +13,19 @@
   "newHash": "c364befbdeb9411f438a14b1348973876dda5f6d34df65b93fbc7d1a30eaaa7a",
   "diff": "Index: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600\n===================================================================\n--- immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600\tprevious\n+++ immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600\tcurrent\n@@ -1,6 +1,4 @@\n Title: Visitor visa (subclass 600)\n Description: For tourists, business visitors or to visit family for 3, 6 or 12 months.\n-Alert: Visitor 600\n-New ‘No Further Stay’ condition for visitor visasNew rules affect people who want to apply for another visa while in Australia.From 28 November 2026, new visitor visas include a No Further Stay condition (condition 8503). This means people cannot apply for most visas while they are in Australia on a visitor visa.Check how the new rules affect you before making travel or visa plans, visit Visitor visa (subclass 600) Tourist stream (apply outside Australia) - Stay longer.\n For tourists, business visitors or to visit family for 3, 6 or 12 months\n be a genuine visitor have enough funds to support your stay and leave\n\\ No newline at end of file\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "The Visitor visa (subclass 600) page no longer describes the 'No Further Stay' condition, so the guide no longer states it there.",
+    "edits": [
+      {
+        "file": "frontend/src/data/sections/tourist-visa.ts",
+        "oldText": " From 28 November 2026, new visitor visas include a 'No Further Stay' condition (condition 8503), which means you cannot apply for most visas while you are in Australia on a visitor visa. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600]",
+        "newText": " [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600]"
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-07T06:04:22.095Z",
   "error": null
 }
