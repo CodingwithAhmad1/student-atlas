@@ -13,10 +13,13 @@
   "newHash": "661266478cbfc2950482a0e0304574a7a76b999e17fa5c168ac187fcc37d5adf",
   "diff": "Index: gov.uk/appendix-student\n===================================================================\n--- gov.uk/appendix-student\tprevious\n+++ gov.uk/appendix-student\tcurrent\n@@ -135,16 +135,16 @@\n Residential Independent School\n Sufficient funds to pay outstanding fees (course fees and boarding fees) for one academic year\n All other cases\n-Sufficient funds to pay any outstanding course fees as stated on the Confirmation of Acceptance for Studies, and £1529 for each month of the course (up to a maximum of 9 months)\n+Sufficient funds to pay any outstanding course fees as stated on the Confirmation of Acceptance for Studies, and £1570 for each month of the course (up to a maximum of 9 months)\n (b) Studying outside London\n Type of Study\n Funds required\n Residential Independent School\n Sufficient funds to pay outstanding fees (course fees and boarding fees) for one academic year\n All other cases\n-Sufficient funds to pay any outstanding course fees as stated on the Confirmation of Acceptance for Studies, and £1171 for each month of the course (up to a maximum of 9 months)\n+Sufficient funds to pay any outstanding course fees as stated on the Confirmation of Acceptance for Studies, and £1203 for each month of the course (up to a maximum of 9 months)\n If the length of the applicant’s course includes a part of a month, the time period will be rounded up to the next full month.\n-ST 12.4. If the applicant has paid a deposit to the student sponsor for accommodation arranged by the sponsor, this deposit (up to a maximum of £1529) can be offset against the funds required in ST 12.3.\n+ST 12.4. If the applicant has paid a deposit to the student sponsor for accommodation arranged by the sponsor, this deposit (up to a maximum of £1570) can be offset against the funds required in ST 12.3.\n ST 12.5. If the applicant has paid all or part of their course fees to their student sponsor this must be confirmed on the Confirmation of Acceptance for Studies, or the applicant must provide a receipt issued by the student sponsor confirming the amount of fees paid.\n ST 12.6. The applicant must show that they have held the required level of funds for a 28-day period and as specified in Appendix Finance unless the applicant is relying on a student loan or official financial sponsorship which meets the requirements of FIN 8.3. in Appendix Finance\n ST.12.7. If the funds held in the applicant’s account on the date of decision fall substantially below the level of funds required at ST.12.3, the decision maker must be satisfied that the spent funds have been used to pay outstanding course fees, a deposit for accommodation or other costs associated with the proposed course of study in the UK\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "minor",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "The Immigration Rules raised the Student visa living-cost amounts, which the guide already shows from GOV.UK's Student visa page; the list of countries with simpler evidence is unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-07T06:01:52.487Z",
   "error": null
 }
