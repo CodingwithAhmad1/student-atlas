@@ -13,10 +13,13 @@
   "newHash": "4d3b1ab36c017e6fba60711085b25c45f72c56fcdb5bbc7b5b6eb2bc916d40b0",
   "diff": "Index: ofac.treasury.gov/sanctions-programs\n===================================================================\n--- ofac.treasury.gov/sanctions-programs\tprevious\n+++ ofac.treasury.gov/sanctions-programs\tcurrent\n@@ -53,7 +53,7 @@\n International Criminal Court-Related Sanctions\n Oct 09, 2026\n Iran Sanctions\n-Nov 23, 2026\n+Dec 02, 2026\n Iraq-Related Sanctions\n Oct 05, 2026\n Lebanon-Related Sanctions\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "noise",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only the last-updated date of the Iran entry changed on OFAC's sanctions programs list.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-07T06:07:17.246Z",
   "error": null
 }
