@@ -733,8 +733,8 @@ export const citations: Record<string, Citation> = {
   },
   "yemennic.net/nationality-law": {
     id: "yemennic.net/nationality-law",
-    url: "https://yemennic.net/archives/151",
-    label: "National Information Center (المركز الوطني للمعلومات) — قانون رقم (6) لسنة 1990م بشأن الجنسية اليمنية (in Arabic)",
+    url: "https://web.archive.org/web/20260720214929/https://yemennic.net/archives/151",
+    label: "National Information Center (المركز الوطني للمعلومات) — قانون رقم (6) لسنة 1990م بشأن الجنسية اليمنية (in Arabic) (archived copy)*",
   },
   "gov.uk/visa-brake": {
     id: "gov.uk/visa-brake",

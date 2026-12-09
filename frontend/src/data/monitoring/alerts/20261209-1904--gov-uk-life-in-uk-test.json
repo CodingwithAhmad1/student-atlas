@@ -13,10 +13,13 @@
   "newHash": "cd9b3ee4cc06764db6c7e7d344ef82aecb220a93564c212049a98c754f47859e",
   "diff": "Index: gov.uk/life-in-uk-test\n===================================================================\n--- gov.uk/life-in-uk-test\tprevious\n+++ gov.uk/life-in-uk-test\tcurrent\n@@ -19,11 +19,10 @@\n Start now\n Accepted forms of ID\n If you have an eVisa (a digital record of your identity and immigration status), you should use a share code to book the test. You’ll need to sign in to your UK Visas and Immigration (UKVI) account to view your eVisa and get a share code.\n-If you do not have an eVisa (or cannot access it), you can use one of the following forms of ID to book the test:\n+If you do not have an eVisa or cannot access it, you can use one of the following forms of ID to book the test:\n valid passport\n valid ID card from the EU, Switzerland, Iceland, Liechtenstein or Norway\n valid travel document with a photo (you cannot use an emergency travel document)\n-biometric residence permit (BRP) or biometric residence card (BRC) - your test must be no later than 24 months after the expiry date printed on the card or before 31 December 2026, whichever comes first\n You must use ID with a photo that looks like you.\n If you do not have any of these documents, contact UKVI for help.\n If you have changed gender (including a different name)\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "minor",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "GOV.UK no longer lists an expired biometric residence permit as ID for booking the Life in the UK test; the guide's details of the test (24 questions, £50, approved test centres) are unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-09T20:59:13.254Z",
   "error": null
 }

@@ -181,7 +181,7 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "sgg-mali.ml/cpf-2011-art-249": { country: "INTL", category: "citizenship" },
   "joradp.dz/ordonnance-05-01-nationalite": { country: "INTL", category: "citizenship" },
   "cspd.gov.jo/nationality-law": { country: "INTL", category: "citizenship" },
-  "yemennic.net/nationality-law": { country: "INTL", category: "citizenship" },
+  "yemennic.net/nationality-law": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   // Tier A (2026-09-28)
   "portal.cscse.edu.cn/degree-authentication": { country: "INTL", skipReason: "The host refuses automated clients from outside China (network error); verify this page manually." },
   "u.ae/armed-forces": { country: "INTL", skipReason: "u.ae renders its content with JavaScript, so automated fetches see no text; verify this page manually." },
@@ -218,5 +218,5 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "knesset.gov.il/nationality-law-1952": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   "icric.gov.so/constitution-chapters-1-4": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   "asambleanacional.gob.ve/constitucion": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
-  "law.moj.gov.tw/conscript-exit-regulations": { skipReason: "law.moj.gov.tw does not answer the watcher's automated checks reliably; verified by hand on 2026-12-07 (answered 1 hand check in a row)." },
+  "law.moj.gov.tw/conscript-exit-regulations": { skipReason: "law.moj.gov.tw does not answer the watcher's automated checks reliably; verified by hand on 2026-12-10 (answered 2 hand checks in a row)." },
 };

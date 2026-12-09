@@ -1,6 +1,6 @@
 # Student Atlas — Handbook
 
-_Last updated 2026-12-07. This is the single reference for how the project is
+_Last updated 2026-12-10. This is the single reference for how the project is
 built, how it stays accurate, what needs a person, and what to do before
 launch. Detailed references it points to: `frontend/src/data/CONTENT-GUIDE.md`
 (content model and editing tools) and `monitoring/README.md` (the watcher)._
@@ -254,7 +254,7 @@ The weekly review routine keeps this list current. Only alerts its policy
 allows it to carry over are listed (a manual trait column with no newer
 evidence anywhere).
 
-None (the 7 December 2026 review closed all 21 alerts, plus two raised during the run).
+None (the 10 December 2026 review closed all 7 alerts).
 
 ### Follow-ups
 Improvements a code change could add, noted by the review routine. None of
@@ -439,11 +439,11 @@ law as enacted, later amendments to ss. 10–11 unread), Myanmar (Washington
 embassy guidance for former citizens; the 1982 law itself has no reachable
 official copy) and Vietnam.
 
-**Cited from archived copies (16)**: Brazil (since 2026-11-16: the Câmara page
+**Cited from archived copies (17)**: Brazil (since 2026-11-16: the Câmara page
 returns 404 and planalto.gov.br redirects automated clients), Burundi,
 Cambodia, DR Congo, Guatemala, Iran, Israel, Ivory Coast, Morocco, Senegal
 and Zimbabwe (these five and Brazil since 2026-11-16), Somalia and Venezuela
-(since 2026-11-24), South Sudan, Sudan, Syria. Once a year, check whether the official page
+(since 2026-11-24), South Sudan, Sudan, Syria, Yemen (since 2026-12-10: yemennic.net answers automated clients with HTTP 436). Once a year, check whether the official page
 is back and cite it instead. Ivory Coast is the 1961 text (later amendments
 unread; none reported to change art. 48).
 
@@ -458,7 +458,7 @@ leaving; ask Bituach Leumi about insurance rights abroad.
 and appear as "not monitorable" on the Activity tab: travel.state.gov,
 *.usembassy.gov and state.gov (bot checks), u.ae and adilet.zan.kz
 (JavaScript only), cne.ao and consulado.pe (broken TLS chains), kdmid.ru
-(times out), legifrance and pravo.by (403), the 16 archived copies, and a few
+(times out), legifrance and pravo.by (403), the 17 archived copies, and a few
 others. Check them by hand once a year. Local quirk: some hosts
 (privatehealth.gov.au, dol.gov) fail from a home connection but work in CI.
 

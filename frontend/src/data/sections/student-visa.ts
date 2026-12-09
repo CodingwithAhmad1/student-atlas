@@ -560,7 +560,7 @@ export const studentVisa: Section = {
                 type: "step",
                 number: 6,
                 title: "Use your eVisa",
-                body: "Students no longer collect a [TERM: brp|Biometric Residence Permit (BRP)]: all BRPs have now expired and have been replaced by eVisas. An eVisa is a digital record of your identity and immigration status, and you use it to prove your immigration status. [CITE: gov.uk/biometric-residence-permits]",
+                body: "Students no longer collect a [TERM: brp|Biometric Residence Permit (BRP)]: all BRPs have now expired and have been replaced by eVisas. An eVisa is a digital record of your identity and immigration status. You use it to prove your right to rent and work in the UK and to apply to extend your permission to stay, and you need a UKVI account to access it. [CITE: gov.uk/biometric-residence-permits]",
               },
             },
           ],
@@ -739,7 +739,7 @@ export const studentVisa: Section = {
             {
               block: {
                 type: "paragraph",
-                text: "As noted in the application process, the [TERM: brp|BRP] is no longer used: all BRPs have now expired and have been replaced by eVisas. The eVisa is a digital record of your identity and immigration status, and you can use it to prove your immigration status. [CITE: gov.uk/biometric-residence-permits]",
+                text: "As noted in the application process, the [TERM: brp|BRP] is no longer used: all BRPs have now expired and have been replaced by eVisas. The eVisa is a digital record of your identity and immigration status, and you can use it to prove your right to rent and work in the UK and to apply to extend your permission to stay. [CITE: gov.uk/biometric-residence-permits]",
               },
             },
             {
