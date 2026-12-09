@@ -181,7 +181,7 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "sgg-mali.ml/cpf-2011-art-249": { country: "INTL", category: "citizenship" },
   "joradp.dz/ordonnance-05-01-nationalite": { country: "INTL", category: "citizenship" },
   "cspd.gov.jo/nationality-law": { country: "INTL", category: "citizenship" },
-  "yemennic.net/nationality-law": { country: "INTL", category: "citizenship" },
+  "yemennic.net/nationality-law": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   // Tier A (2026-09-28)
   "portal.cscse.edu.cn/degree-authentication": { country: "INTL", skipReason: "The host refuses automated clients from outside China (network error); verify this page manually." },
   "u.ae/armed-forces": { country: "INTL", skipReason: "u.ae renders its content with JavaScript, so automated fetches see no text; verify this page manually." },

@@ -13,10 +13,24 @@
   "newHash": "unreachable-2026-12-09",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (page rendered no monitorable text (likely a JavaScript-only page)). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "Yemen's National Information Center no longer lets automated checks read its copy of the Nationality Law, so the guide now cites an archived copy of the same page; Yemen's dual-nationality entry is unchanged.",
+    "edits": [
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "url: \"https://yemennic.net/archives/151\",\n    label: \"National Information Center (المركز الوطني للمعلومات) — قانون رقم (6) لسنة 1990م بشأن الجنسية اليمنية (in Arabic)\",",
+        "newText": "url: \"https://web.archive.org/web/20260720214929/https://yemennic.net/archives/151\",\n    label: \"National Information Center (المركز الوطني للمعلومات) — قانون رقم (6) لسنة 1990م بشأن الجنسية اليمنية (in Arabic) (archived copy)*\","
+      },
+      {
+        "file": "frontend/src/data/source-overrides.ts",
+        "oldText": "\"yemennic.net/nationality-law\": { country: \"INTL\", category: \"citizenship\" },",
+        "newText": "\"yemennic.net/nationality-law\": { country: \"INTL\", category: \"citizenship\", skipReason: \"Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead.\" },"
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-09T21:02:29.013Z",
   "error": "page rendered no monitorable text (likely a JavaScript-only page)"
 }
