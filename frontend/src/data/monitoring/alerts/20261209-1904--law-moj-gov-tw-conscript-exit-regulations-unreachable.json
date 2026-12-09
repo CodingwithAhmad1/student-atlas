@@ -1,0 +1,22 @@
+{
+  "id": "20261209-1904--law-moj-gov-tw-conscript-exit-regulations-unreachable",
+  "kind": "unreachable",
+  "sourceId": "law.moj.gov.tw/conscript-exit-regulations",
+  "relatedSourceIds": [],
+  "sourceLabel": "全國法規資料庫 — 役男出境處理辦法 (in Chinese)",
+  "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0040006",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-09T19:04:10.328Z",
+  "updatedAt": "2026-12-09T19:04:10.328Z",
+  "oldHash": "6b5b7dd9caad266fac66ccddd29532f897f97c860cfee128c392d7075bea8aa4",
+  "newHash": "unreachable-2026-12-09",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (page served a maintenance or error notice instead of content: \"Error\nError\nThis page can't be displayed. Contact MOJ support for additional information.\nThe incident ID is: N/A.\nThe E\"). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "page served a maintenance or error notice instead of content: \"Error\nError\nThis page can't be displayed. Contact MOJ support for additional information.\nThe incident ID is: N/A.\nThe E\""
+}

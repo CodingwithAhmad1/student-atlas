@@ -1,0 +1,22 @@
+{
+  "id": "20261207-1708--ircc-canada-ca-dual-citizenship",
+  "kind": "change",
+  "sourceId": "ircc.canada.ca/dual-citizenship",
+  "relatedSourceIds": [],
+  "sourceLabel": "Immigration, Refugees and Citizenship Canada (IRCC) — What is dual citizenship?",
+  "sourceUrl": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=356&top=5",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-07T17:08:57.644Z",
+  "updatedAt": "2026-12-07T17:08:57.644Z",
+  "oldHash": "84ae401df317b8af3c2835ce7ea21f251206b5310974254c3c794310c623261c",
+  "newHash": "b911ad020aacd10b73aa3076ffc1449bb556bec498b54f82c30c8096de80a953",
+  "diff": "Index: ircc.canada.ca/dual-citizenship\n===================================================================\n--- ircc.canada.ca/dual-citizenship\tprevious\n+++ ircc.canada.ca/dual-citizenship\tcurrent\n@@ -6,4 +6,4 @@\n Travelling as a dual citizen\n Page details\n Date modified:\n-2026-11-03\n\\ No newline at end of file\n+2026-11-30\n\\ No newline at end of file\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

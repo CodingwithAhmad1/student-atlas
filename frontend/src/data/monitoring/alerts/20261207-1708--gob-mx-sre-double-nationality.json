@@ -1,0 +1,22 @@
+{
+  "id": "20261207-1708--gob-mx-sre-double-nationality",
+  "kind": "change",
+  "sourceId": "gob.mx/sre-double-nationality",
+  "relatedSourceIds": [],
+  "sourceLabel": "Secretaría de Relaciones Exteriores (Government of Mexico) — Double Nationality",
+  "sourceUrl": "https://www.gob.mx/sre/documentos/double-nationality",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-07T17:08:57.644Z",
+  "updatedAt": "2026-12-09T19:04:10.328Z",
+  "oldHash": "9889fd4a6f4a085161bed201ce28005ac60a81cb5d15e629443d1927797120de",
+  "newHash": "451067d280ecb8e5ef7b808d8f3e443640a8898baca0a9a8ee3c78c33fdec782",
+  "diff": "Index: gob.mx/sre-double-nationality\n===================================================================\n--- gob.mx/sre-double-nationality\tprevious\n+++ gob.mx/sre-double-nationality\tcurrent\n@@ -2,16 +2,16 @@\n Secretaría de Relaciones Exteriores\n Documentos\n Publicaciones Recientes\n-2026-11-25 08:45:00 -0600\n-Foreign Secretary Velasco Leads Event Marking International Day for the Elimination of Violence against Women\n-2026-11-25 08:37:00 -0600\n-El secretario Roberto Velasco encabeza acto por el Día Internacional de la Eliminación de la Violencia contra las Mujeres\n-2026-11-24 12:31:00 -0600\n-Foreign Secretary Roberto Velasco Inaugurates Second Forum on Feminist Cities and Communities\n-2026-11-24 12:23:00 -0600\n-El canciller Roberto Velasco inaugura el II Foro de Ciudades y Comunidades Feministas\n-2026-11-14 17:41:00 -0600\n-El secretario Roberto Velasco concluye visita de trabajo a Tokio\n+2026-12-07 21:43:00 -0600\n+El secretario Roberto Velasco y el embajador Ronald D. Johnson inauguran la segunda sesión del Grupo de Implementación Bilateral\n+2026-12-07 19:32:00 -0600\n+Secretary Roberto Velasco and U.S. Ambassador Ronald D. Johnson inaugurate the second session of the Bilateral Implementation Group\n+2026-12-04 16:17:00 -0600\n+Canciller Roberto Velasco participa en la Ceremonia de Traspaso de la Presidencia Pro Tempore de la Alianza del Pacífico al Perú\n+2026-12-04 15:36:00 -0600\n+Foreign Secretary Roberto Velasco Participates in Handover of Pacific Alliance Pro Tempore Presidency to Peru\n+2026-11-25 11:36:00 -0600\n+El secretario Velasco y el viceprimer ministro luxemburgués Bettel se reúnen en la Cancillería y acuerdan fortalecer la relación bilateral\n Double Nationality\n If you have another nationality in addition to Mexican nationality, this information is for you.\n Secretaría de Relaciones Exteriores |\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
