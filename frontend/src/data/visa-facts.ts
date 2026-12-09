@@ -58,7 +58,7 @@ export const visaFacts: Record<
         processing_time: "3 weeks standard after biometrics",
         post_study_work: "Graduate Route: 2 yrs (18 months from 2027; 3 for PhD)",
         language_requirement: "IELTS Academic 6.0+ (UKVI version)",
-        financial_proof_required: "£1,529/month London, £1,171 elsewhere (up to 9 months, held 28 days)",
+        financial_proof_required: "£1,570/month London, £1,203 elsewhere (up to 9 months, held 28 days)",
       },
       AU: {
         visa_name: "Student visa — Subclass 500",

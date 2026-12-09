@@ -13,10 +13,19 @@
   "newHash": "8d8001c547e4d22ac1fc6985f10df8800f4b2603f634d09aee9168b044e0b3cb",
   "diff": "Index: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651\n===================================================================\n--- immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651\tprevious\n+++ immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651\tcurrent\n@@ -1,6 +1,6 @@\n Description: With this visa you can visit Australia as often as you wish in a 12-month period. Stay up to 3 months each time you enter Australia. Apply here for free.\n Alert: Visitor visa - process app faster\n-New ‘No Further Stay’ condition for visitor visas New rules affect people who want to apply for another visa while in Australia.From 28 November 2026, new visitor visas include a No Further Stay condition (condition 8503). This means people cannot apply for most visas while they are in Australia on a visitor visa. Check how the new rules affect you before making travel or visa plans, visit the 'About this visa' tab – 'Stay longer'.\n+Find out what you can do to help us process your application faster. Australian permanent residents should see Overseas travel as a permanent resident.Australian citizens are ineligible to apply for an eVisitor visa. For more information, see Entering Australia.\n Visit Australia as often as you wish in a 12-month period. Stay up to 3 months each time you enter Australia.\n When you have this visa\n apply from outside Australia hold a passport from a particular country Apply\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "Reworded the eVisitor's 'No Further Stay' condition to match the Department of Home Affairs page, which no longer gives a start date.",
+    "edits": [
+      {
+        "file": "frontend/src/data/profiles/tourist-visa-au-evisitor.ts",
+        "oldText": "From 28 November 2026, new visitor visas include a 'No Further Stay' condition (condition 8503): you cannot extend an eVisitor, and you cannot apply for most visas while you are in Australia, except where the condition is waived in limited circumstances.",
+        "newText": "You cannot extend an eVisitor, and an eVisitor carries a 'No Further Stay' condition (condition 8503): you cannot apply for most visas while you are in Australia, except where the condition is waived in limited circumstances."
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-07T06:04:52.016Z",
   "error": null
 }

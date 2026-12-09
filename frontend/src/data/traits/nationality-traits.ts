@@ -2168,7 +2168,7 @@ export const nationalityTraits: Record<string, NationalityTraits> = {
     auWorkingHoliday: { value: "none", verifiedAt: "2026-09-27" },
     usVisaBulletinBacklog: { value: "none", verifiedAt: "2026-09-27" },
     usDiversityVisaEligible: { value: true, verifiedAt: "2026-09-27" },
-    dualNationalityAtHome: { value: "prohibited", verifiedAt: "2026-09-27", citationId: "giwmscdnone.gov.np/nepal-citizenship-act-2063", note: "Section 11 of the Act lets a former citizen who returns to live in Nepal regain Nepali citizenship after renouncing the foreign one." },
+    dualNationalityAtHome: { value: "prohibited", verifiedAt: "2026-12-07", citationId: "daomyagdi.moha.gov.np/nepal-citizenship-act-2063", note: "Section 11 of the Act lets a former citizen who returns to live in Nepal regain Nepali citizenship after renouncing the foreign one." },
     sanctionsRegime: { value: "none", verifiedAt: "2026-09-27" },
   },
   taiwan: {

@@ -566,11 +566,6 @@ export const citations: Record<string, Citation> = {
     url: "https://washington.mfa.gov.hu/en/about-hungarian-citizenship",
     label: "Embassy of Hungary in Washington, D.C. — About Hungarian Citizenship",
   },
-  "giwmscdnone.gov.np/nepal-citizenship-act-2063": {
-    id: "giwmscdnone.gov.np/nepal-citizenship-act-2063",
-    url: "https://giwmscdnone.gov.np/media/app/public/275/posts/1721032585_65.pdf",
-    label: "Government of Nepal, Nepal Law Commission — Nepal Citizenship Act 2063 (2006)",
-  },
   "minjustice.cm/justitia-13-nationalite": {
     id: "minjustice.cm/justitia-13-nationalite",
     url: "https://www.minjustice.cm/bibliotheque/277/pdf",
@@ -1296,11 +1291,6 @@ export const citations: Record<string, Citation> = {
     url: "https://secihti.mx/wp-content/uploads/2026/03/Convocatoria_BEXT_CYH_2026-20260311T004308.pdf",
     label: "SECIHTI — Convocatoria 2026 Becas de Posgrado en Ciencia y Humanidades en el Extranjero (in Spanish)",
   },
-  "consulmex.sre.gob.mx/nuevayork-cartilla": {
-    id: "consulmex.sre.gob.mx/nuevayork-cartilla",
-    url: "https://consulmex.sre.gob.mx/nuevayork/index.php/espanol/servicios-consulares/cartilla-militar",
-    label: "Consulado General de México en Nueva York — Cartilla del Servicio Militar Nacional (in Spanish)",
-  },
   "gob.mx/sep-revalidacion-superior": {
     id: "gob.mx/sep-revalidacion-superior",
     url: "https://www.gob.mx/sep/acciones-y-programas/revalidacion-de-estudios-del-tipo-superior-sep-18-019",
@@ -1550,5 +1540,15 @@ export const citations: Record<string, Citation> = {
     id: "minijust.gov.rw/constitution-2023",
     url: "https://www.minijust.gov.rw/index.php?eID=dumpFile&t=f&f=72469&token=01fca04edeca0b7cdd5102deb0566f7c36ba1d28",
     label: "Ministry of Justice (Rwanda) — Official Gazette n° Special of 04/08/2023: Constitution of the Republic of Rwanda",
+  },
+  "gob.mx/defensa-cartilla-smn": {
+    id: "gob.mx/defensa-cartilla-smn",
+    url: "https://www.gob.mx/defensa/documentos/tramita-tu-cartilla-del-s-m-n-alistamiento",
+    label: "Secretaría de la Defensa Nacional — Alistamiento para obtener la Cartilla de Identidad del Servicio Militar Nacional (in Spanish)",
+  },
+  "daomyagdi.moha.gov.np/nepal-citizenship-act-2063": {
+    id: "daomyagdi.moha.gov.np/nepal-citizenship-act-2063",
+    url: "https://daomyagdi.moha.gov.np/upload/a43c7aa10c7881553287f19e0bc076b3/files/नेपाल_नागरिकता_ऐन_२०६३.pdf",
+    label: "Ministry of Home Affairs, District Administration Office Myagdi — Nepal Citizenship Act 2063 (2006), Nepal Law Commission text (in Nepali)",
   },
 };

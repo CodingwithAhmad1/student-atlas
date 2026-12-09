@@ -64,7 +64,7 @@ const overlay: NationalityOverlay = {
         callouts: [
           {
             afterBlockId: "us-arrival-travel",
-            blocks: [{ type: "paragraph", text: "Mexican men aged 18 to 40 who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at a Mexican consulate, showing documents such as a study certificate that prove they will stay abroad for at least a year. [CITE: consulmex.sre.gob.mx/nuevayork-cartilla]" }],
+            blocks: [{ type: "paragraph", text: "Mexican men who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at the Mexican consulate nearest their home, bringing documents including a certified birth certificate and proof of their highest level of studies. [CITE: gob.mx/defensa-cartilla-smn]" }],
           },
         ],
       },
@@ -72,7 +72,7 @@ const overlay: NationalityOverlay = {
         callouts: [
           {
             afterBlockId: "uk-arrival-intro",
-            blocks: [{ type: "paragraph", text: "Mexican men aged 18 to 40 who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at a Mexican consulate, showing documents such as a study certificate that prove they will stay abroad for at least a year. [CITE: consulmex.sre.gob.mx/nuevayork-cartilla]" }],
+            blocks: [{ type: "paragraph", text: "Mexican men who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at the Mexican consulate nearest their home, bringing documents including a certified birth certificate and proof of their highest level of studies. [CITE: gob.mx/defensa-cartilla-smn]" }],
           },
         ],
       },
@@ -80,7 +80,7 @@ const overlay: NationalityOverlay = {
         callouts: [
           {
             afterBlockId: "au-arrival-work",
-            blocks: [{ type: "paragraph", text: "Mexican men aged 18 to 40 who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at a Mexican consulate, showing documents such as a study certificate that prove they will stay abroad for at least a year. [CITE: consulmex.sre.gob.mx/nuevayork-cartilla]" }],
+            blocks: [{ type: "paragraph", text: "Mexican men who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at the Mexican consulate nearest their home, bringing documents including a certified birth certificate and proof of their highest level of studies. [CITE: gob.mx/defensa-cartilla-smn]" }],
           },
         ],
       },

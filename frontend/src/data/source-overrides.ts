@@ -140,7 +140,6 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "migrationsverket.se/what-swedish-citizenship-means": { country: "INTL", category: "citizenship" },
   "ica.gov.pg/citizenship-and-dual-citizenship": { country: "INTL", category: "citizenship", skipReason: "ica.gov.pg does not answer the watcher's automated checks reliably; verified by hand on 2026-10-04." },
   "washington.mfa.gov.hu/about-hungarian-citizenship": { country: "INTL", category: "citizenship" },
-  "giwmscdnone.gov.np/nepal-citizenship-act-2063": { country: "INTL", category: "citizenship" },
   "minjustice.cm/justitia-13-nationalite": { country: "INTL", category: "citizenship" },
   "service-public.gouv.tg/code-nationalite-1978": { country: "INTL", category: "citizenship" },
   "hcc.gov.mg/arret-04-hcc-ar-2023": { country: "INTL", category: "citizenship" },
@@ -219,4 +218,5 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "knesset.gov.il/nationality-law-1952": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   "icric.gov.so/constitution-chapters-1-4": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   "asambleanacional.gob.ve/constitucion": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
+  "law.moj.gov.tw/conscript-exit-regulations": { skipReason: "law.moj.gov.tw does not answer the watcher's automated checks reliably; verified by hand on 2026-12-07 (answered 1 hand check in a row)." },
 };

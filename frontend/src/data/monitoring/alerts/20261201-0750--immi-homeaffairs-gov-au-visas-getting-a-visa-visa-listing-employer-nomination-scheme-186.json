@@ -13,10 +13,13 @@
   "newHash": "2679bcc0899ad04a5df22d44ec5b21e4bac895e239ed61006dfd73adebee087a",
   "diff": "Index: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186\n===================================================================\n--- immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186\tprevious\n+++ immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186\tcurrent\n@@ -1,7 +1,7 @@\n Title: Employer Nomination Scheme (subclass 186) visa\n Description: For skilled workers who are nominated by an employer to live and work in Australia.\n Alert: Subclass 186\n-We prioritise visa applications for the Employer Nomination Scheme (subclass 186) visa under Ministerial Direction 122. We are currently processing visa applications that were lodged in:November 2025 – Construction, Healthcare, Teaching, Agriculture, Aquaculture, Fishing, and Resources sectors, or Australia's law enforcement and defence interests.March 2025 – Visa applications from applicants who were in Australia at the time they lodged their application.November 2024 – Visa applications where the primary applicant was outside of Australia at the time they lodged their application and whose application is not combined with another person’s application at anytime.July 2024 – All other visa applications from applicants who were outside Australia at the time they lodged their application.Please note: While the Department transitions to the new processing priorities under Ministerial Direction 122, published allocation dates and processing timeframes may fluctuate. Some timeframes may temporarily increase as applications are reprioritised.\n+We prioritise visa applications for the Employer Nomination Scheme (subclass 186) visa under Ministerial Direction 122. We are currently processing visa applications that were lodged in:January 2026 – Construction, Healthcare, Teaching, Agriculture, Aquaculture, Fishing, and Resources sectors, or Australia's law enforcement and defence interests.March 2025 – Visa applications from applicants who were in Australia at the time they lodged their application.December 2024 – Visa applications where the primary applicant was outside of Australia at the time they lodged their application and whose application is not combined with another person’s application at anytime.November 2024 – All other visa applications from applicants who were outside Australia at the time they lodged their application.\n Employer Nomination Scheme visa\n This visa lets skilled workers, who are nominated by their employer, live and work in Australia permanently.\n You must have the necessary skills for the job You must be nominated by an Australian employer You must meet our health and character requirements\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "minor",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "The Employer Nomination Scheme (subclass 186) visa page updated which application dates are being processed; the guide does not state processing dates.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-07T06:05:04.027Z",
   "error": null
 }

@@ -13,13 +13,39 @@
   "newHash": "unreachable-2026-12-06",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (HTTP 404 from https://consulmex.sre.gob.mx/nuevayork/index.php/espanol/servicios-consulares/cartilla-militar). The page may have moved — the citation URL needs a manual review.",
-  "status": "dismissed",
+  "status": "approved",
   "resolution": {
-    "note": "The source is reachable again.",
-    "edits": []
+    "note": "The Mexican consulate's page on the military service card is no longer online, so the guide now cites the Defence Ministry's own page and no longer states the age range or the one-year stay rule it does not give.",
+    "edits": [
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "",
+        "newText": "\"gob.mx/defensa-cartilla-smn\": {\n    id: \"gob.mx/defensa-cartilla-smn\",\n    url: \"https://www.gob.mx/defensa/documentos/tramita-tu-cartilla-del-s-m-n-alistamiento\",\n    label: \"Secretaría de la Defensa Nacional — Alistamiento para obtener la Cartilla de Identidad del Servicio Militar Nacional (in Spanish)\",\n  },"
+      },
+      {
+        "file": "frontend/src/data/nationalities/mexico.ts",
+        "oldText": "afterBlockId: \"us-arrival-travel\",\n            blocks: [{ type: \"paragraph\", text: \"Mexican men aged 18 to 40 who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at a Mexican consulate, showing documents such as a study certificate that prove they will stay abroad for at least a year. [CITE: consulmex.sre.gob.mx/nuevayork-cartilla]",
+        "newText": "afterBlockId: \"us-arrival-travel\",\n            blocks: [{ type: \"paragraph\", text: \"Mexican men who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at the Mexican consulate nearest their home, bringing documents including a certified birth certificate and proof of their highest level of studies. [CITE: gob.mx/defensa-cartilla-smn]"
+      },
+      {
+        "file": "frontend/src/data/nationalities/mexico.ts",
+        "oldText": "afterBlockId: \"uk-arrival-intro\",\n            blocks: [{ type: \"paragraph\", text: \"Mexican men aged 18 to 40 who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at a Mexican consulate, showing documents such as a study certificate that prove they will stay abroad for at least a year. [CITE: consulmex.sre.gob.mx/nuevayork-cartilla]",
+        "newText": "afterBlockId: \"uk-arrival-intro\",\n            blocks: [{ type: \"paragraph\", text: \"Mexican men who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at the Mexican consulate nearest their home, bringing documents including a certified birth certificate and proof of their highest level of studies. [CITE: gob.mx/defensa-cartilla-smn]"
+      },
+      {
+        "file": "frontend/src/data/nationalities/mexico.ts",
+        "oldText": "afterBlockId: \"au-arrival-work\",\n            blocks: [{ type: \"paragraph\", text: \"Mexican men aged 18 to 40 who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at a Mexican consulate, showing documents such as a study certificate that prove they will stay abroad for at least a year. [CITE: consulmex.sre.gob.mx/nuevayork-cartilla]",
+        "newText": "afterBlockId: \"au-arrival-work\",\n            blocks: [{ type: \"paragraph\", text: \"Mexican men who live abroad can obtain their military service card (Cartilla del Servicio Militar Nacional) free at the Mexican consulate nearest their home, bringing documents including a certified birth certificate and proof of their highest level of studies. [CITE: gob.mx/defensa-cartilla-smn]"
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "\"consulmex.sre.gob.mx/nuevayork-cartilla\": {\n    id: \"consulmex.sre.gob.mx/nuevayork-cartilla\",\n    url: \"https://consulmex.sre.gob.mx/nuevayork/index.php/espanol/servicios-consulares/cartilla-militar\",\n    label: \"Consulado General de México en Nueva York — Cartilla del Servicio Militar Nacional (in Spanish)\",\n  },",
+        "newText": ""
+      }
+    ]
   },
-  "resolvedAt": "2026-12-07T17:08:57.644Z",
+  "resolvedAt": "2026-12-07T06:11:12.022Z",
   "error": "HTTP 404 from https://consulmex.sre.gob.mx/nuevayork/index.php/espanol/servicios-consulares/cartilla-militar"
 }

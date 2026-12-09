@@ -13,13 +13,19 @@
   "newHash": "unreachable-2026-12-06",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (page served a maintenance or error notice instead of content: \"Error\nError\nThis page can't be displayed. Contact MOJ support for additional information.\nThe incident ID is: N/A.\nThe E\"). The page may have moved — the citation URL needs a manual review.",
-  "status": "dismissed",
+  "status": "approved",
   "resolution": {
-    "note": "The source is reachable again.",
-    "edits": []
+    "note": "Taiwan's law database often shows an error page to automated checks, so the conscript exit regulations are now checked by hand; every fact the guide cites from them was confirmed today.",
+    "edits": [
+      {
+        "file": "frontend/src/data/source-overrides.ts",
+        "oldText": "",
+        "newText": "\"law.moj.gov.tw/conscript-exit-regulations\": { skipReason: \"law.moj.gov.tw does not answer the watcher's automated checks reliably; verified by hand on 2026-12-07 (answered 1 hand check in a row).\" },"
+      }
+    ]
   },
-  "resolvedAt": "2026-12-07T17:08:57.644Z",
+  "resolvedAt": "2026-12-07T06:08:05.713Z",
   "error": "page served a maintenance or error notice instead of content: \"Error\nError\nThis page can't be displayed. Contact MOJ support for additional information.\nThe incident ID is: N/A.\nThe E\""
 }
