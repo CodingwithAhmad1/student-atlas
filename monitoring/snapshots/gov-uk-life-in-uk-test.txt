@@ -19,11 +19,10 @@ The name you give on your test booking must be an exact match with the name on t
 Start now
 Accepted forms of ID
 If you have an eVisa (a digital record of your identity and immigration status), you should use a share code to book the test. You’ll need to sign in to your UK Visas and Immigration (UKVI) account to view your eVisa and get a share code.
-If you do not have an eVisa (or cannot access it), you can use one of the following forms of ID to book the test:
+If you do not have an eVisa or cannot access it, you can use one of the following forms of ID to book the test:
 valid passport
 valid ID card from the EU, Switzerland, Iceland, Liechtenstein or Norway
 valid travel document with a photo (you cannot use an emergency travel document)
-biometric residence permit (BRP) or biometric residence card (BRC) - your test must be no later than 24 months after the expiry date printed on the card or before 31 December 2026, whichever comes first
 You must use ID with a photo that looks like you.
 If you do not have any of these documents, contact UKVI for help.
 If you have changed gender (including a different name)

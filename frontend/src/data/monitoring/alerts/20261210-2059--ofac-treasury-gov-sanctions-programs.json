@@ -1,0 +1,22 @@
+{
+  "id": "20261210-2059--ofac-treasury-gov-sanctions-programs",
+  "kind": "change",
+  "sourceId": "ofac.treasury.gov/sanctions-programs",
+  "relatedSourceIds": [],
+  "sourceLabel": "U.S. Treasury OFAC — Sanctions Programs and Country Information",
+  "sourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
+  "country": "INTL",
+  "category": "eligibility",
+  "detectedAt": "2026-12-10T20:59:41.768Z",
+  "updatedAt": "2026-12-10T20:59:41.768Z",
+  "oldHash": "927fd7447e03d1338a115e639206174b937a58e5a2baec098b97461c7e02449d",
+  "newHash": "15430181b55562dfdd43d4f2ffec18dfe4b78ff5db08205b82931e6e251f4999",
+  "diff": "Index: ofac.treasury.gov/sanctions-programs\n===================================================================\n--- ofac.treasury.gov/sanctions-programs\tprevious\n+++ ofac.treasury.gov/sanctions-programs\tcurrent\n@@ -33,7 +33,7 @@\n Counter Narcotics Trafficking Sanctions\n Dec 09, 2026\n Counter Terrorism Sanctions\n-Dec 09, 2026\n+Dec 10, 2026\n Countering America's Adversaries Through Sanctions Act-Related Sanctions\n Feb 24, 2026\n Cuba Sanctions\n@@ -87,7 +87,7 @@\n Ukraine-/Russia-related Sanctions\n Oct 09, 2026\n Venezuela-Related Sanctions\n-Nov 04, 2026\n+Dec 10, 2026\n Yemen-related Sanctions\n Nov 18, 2021\n Information on OFAC sanctions lists program tags and their definitions.\n\\ No newline at end of file\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
