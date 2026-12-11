@@ -1,0 +1,22 @@
+{
+  "id": "20261211-2204--cspd-gov-jo-nationality-law-unreachable",
+  "kind": "unreachable",
+  "sourceId": "cspd.gov.jo/nationality-law",
+  "relatedSourceIds": [],
+  "sourceLabel": "Civil Status and Passports Department — قانون الجنسية رقم (6) لسنة 1954 وتعديلاته (in Arabic)",
+  "sourceUrl": "https://www.cspd.gov.jo/EBV4.0/Root_Storage/Root_Storage/AR/EB_Info_Page/2_%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9.pdf",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-11T22:04:23.843Z",
+  "updatedAt": "2026-12-11T22:04:23.843Z",
+  "oldHash": "105f3d4768c7fd7325a1553d73e5a3296d489b45bd204d3e12f77418a29c965a",
+  "newHash": "unreachable-2026-12-11",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://www.cspd.gov.jo/EBV4.0/Root_Storage/Root_Storage/AR/EB_Info_Page/2_%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9.pdf: fetch failed). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "Network error fetching https://www.cspd.gov.jo/EBV4.0/Root_Storage/Root_Storage/AR/EB_Info_Page/2_%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9.pdf: fetch failed"
+}

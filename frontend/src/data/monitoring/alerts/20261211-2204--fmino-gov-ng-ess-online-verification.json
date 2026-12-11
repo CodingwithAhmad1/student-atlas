@@ -1,0 +1,22 @@
+{
+  "id": "20261211-2204--fmino-gov-ng-ess-online-verification",
+  "kind": "change",
+  "sourceId": "fmino.gov.ng/ess-online-verification",
+  "relatedSourceIds": [],
+  "sourceLabel": "Federal Ministry of Information and National Orientation — FG Digitises Authentication and Evaluation of Academic Credentials",
+  "sourceUrl": "https://fmino.gov.ng/fg-digitises-authentication-and-evaluation-of-academic-credentials/",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-11T22:04:23.843Z",
+  "updatedAt": "2026-12-11T22:04:23.843Z",
+  "oldHash": "8d689ed2628dffb122eed5decc429b3e0c38b314936bc9e976493627199baf1f",
+  "newHash": "1c0d13464ce3a16e201925acec20e21f0d298b60edfc5b84f0a59cd9c8419820",
+  "diff": "Index: fmino.gov.ng/ess-online-verification\n===================================================================\n--- fmino.gov.ng/ess-online-verification\tprevious\n+++ fmino.gov.ng/ess-online-verification\tcurrent\n@@ -21,6 +21,6 @@\n Mrs. Folasade Boriowo\n Director, Press and Public Relations\n RELATED ARTICLESMORE FROM AUTHOR\n-President Tinubu Signs Into Law The State Police Bill\n-Build resilient food system to withstand climate pressures, protect natural resources – AUDA-NEPAD Nigeria Boss urges Stakeholders in the Agric Value Chain\n-2027: Nigeria Reaffirms Commitment To Free, Fair And Inclusive Elections, Rejects Claim Of Plot To Bar Atiku From 2027 Presidential Race\n\\ No newline at end of file\n+Plateau Attacks: President Tinubu Orders Immediate Rebuilding Of Razed Homes\n+Tinubu Calls On Religious Leaders To Promote Peace, Unity, National Solidarity\n+FMHAPR Hosts Stakeholder Inception Meeting On The Development Of Sub-Sector Nutrition Strategic Plans For Human Health, Social Protection, Information And Communication, Water Supply, Waste,...\n\\ No newline at end of file\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

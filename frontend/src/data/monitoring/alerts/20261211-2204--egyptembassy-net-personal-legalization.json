@@ -1,0 +1,22 @@
+{
+  "id": "20261211-2204--egyptembassy-net-personal-legalization",
+  "kind": "change",
+  "sourceId": "egyptembassy.net/personal-legalization",
+  "relatedSourceIds": [],
+  "sourceLabel": "Embassy of Egypt in Washington — Authentication of Personal Documents",
+  "sourceUrl": "https://egyptembassy.net/consular-services/legalization/personal-legalization-procedure/",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-11T22:04:23.843Z",
+  "updatedAt": "2026-12-11T22:04:23.843Z",
+  "oldHash": "50cb8e9f29bf73ee9423865a8749728b2a6ed9d2c06eb2e1c97bb63b497b19a1",
+  "newHash": "33b5af3a9ffd879bec3ba70ab12731d87ccbb00e06fc83ccf1e9e36104cf4d76",
+  "diff": "Index: egyptembassy.net/personal-legalization\n===================================================================\n--- egyptembassy.net/personal-legalization\tprevious\n+++ egyptembassy.net/personal-legalization\tcurrent\n@@ -61,7 +61,13 @@\n We only accept mailers from the United States Postal Service (USPS). FedEx, UPS, and other carriers are not accepted.\n Please ensure your documents are sent in a USPS Priority Mail envelope (approximately 11″ x 8.5″).\n Submissions received in unapproved packaging will remain pending and unprocessed until the correct envelope is provided.\n-Update Your Bank Account Information in Egypt (NBE / Banque Misr)\n+Update Your Bank Account Information in Egypt/open new account (NBE / Banque Misr)\n+If you wish to open a bank account with the National Bank of Egypt or Banque Misr, you may begin the process through the Consular Section (in-person application only).\n+Required Documents:\n+Original valid Egyptian National ID Card, or a valid Egyptian passport\n+One copy of the submitted document (preferably a clear color copy)\n+Fee:\n+US$47 (cash only)\n To update your bank account information with National Bank of Egypt (NBE) or Banque Misr, please follow these simple steps:\n Complete the Data Update Form and bring it with you (Download file below).\n Visit the Consular Section in person.\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
