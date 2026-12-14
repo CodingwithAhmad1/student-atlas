@@ -591,11 +591,6 @@ export const citations: Record<string, Citation> = {
     url: "https://portal.ahu.go.id/uploads/_uploads/dl/PP_UU/Dit.Tatanegara/UU%20No.%2012%20Th%202006.pdf",
     label: "Direktorat Jenderal Administrasi Hukum Umum (Kementerian Hukum) — UU No. 12 Tahun 2006 tentang Kewarganegaraan Republik Indonesia (in Indonesian)",
   },
-  "report.dopa.go.th/nationality-act-2508": {
-    id: "report.dopa.go.th/nationality-act-2508",
-    url: "https://report.dopa.go.th/laws/document/2/226.pdf",
-    label: "Department of Provincial Administration — Nationality Act, B.E. 2508 (1965) (unofficial translation)",
-  },
   "bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b": {
     id: "bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b",
     url: "https://bdlaws.minlaw.gov.bd/act-423/section-18668.html",
@@ -725,11 +720,6 @@ export const citations: Record<string, Citation> = {
     id: "joradp.dz/ordonnance-05-01-nationalite",
     url: "https://www.joradp.dz/FTP/jo-francais/2005/F2005015.pdf",
     label: "Journal officiel de la République algérienne — JO n° 15 du 27 février 2005 (ordonnance 05-01 modifiant le Code de la nationalité) (in French)",
-  },
-  "cspd.gov.jo/nationality-law": {
-    id: "cspd.gov.jo/nationality-law",
-    url: "https://www.cspd.gov.jo/EBV4.0/Root_Storage/Root_Storage/AR/EB_Info_Page/2_%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9.pdf",
-    label: "Civil Status and Passports Department — قانون الجنسية رقم (6) لسنة 1954 وتعديلاته (in Arabic)",
   },
   "yemennic.net/nationality-law": {
     id: "yemennic.net/nationality-law",
@@ -1550,5 +1540,10 @@ export const citations: Record<string, Citation> = {
     id: "daomyagdi.moha.gov.np/nepal-citizenship-act-2063",
     url: "https://daomyagdi.moha.gov.np/upload/a43c7aa10c7881553287f19e0bc076b3/files/नेपाल_नागरिकता_ऐन_२०६३.pdf",
     label: "Ministry of Home Affairs, District Administration Office Myagdi — Nepal Citizenship Act 2063 (2006), Nepal Law Commission text (in Nepali)",
+  },
+  "mfa.gov.jo/renounce-nationality": {
+    id: "mfa.gov.jo/renounce-nationality",
+    url: "https://mfa.gov.jo/documents/070722Renounce%20Jordanian%20Nationality722.pdf",
+    label: "Embassy of Jordan in Washington — تعليمات التخلي عن الجنسية الأردنية (Instructions for renouncing Jordanian nationality) (in Arabic)",
   },
 };

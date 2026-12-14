@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:01:24.541Z",
+  "generatedAt": "2026-12-14T06:05:19.675Z",
   "sources": {
     "travel.state.gov/B-visa": {
       "sourceId": "travel.state.gov/B-visa",
@@ -2681,12 +2681,12 @@
       "country": "INTL",
       "category": "general",
       "label": "全國法規資料庫 — 大學辦理國外學歷採認辦法 (in Chinese)",
-      "lastCheckedAt": "2026-12-13T20:01:24.541Z",
+      "lastCheckedAt": "2026-12-14T06:05:19.675Z",
       "lastChangedAt": "2026-11-29T23:15:11.973Z",
       "lastHash": "b47d8b5435e54438a4b46fd4ef06fb294aaa4509e829262c9609c6cea630497e",
       "lastHttpStatus": 200,
-      "consecutiveFailures": 4,
-      "lastError": "page served a maintenance or error notice instead of content: \"Error\nError\nThis page can't be displayed. Contact MOJ support for additional information.\nThe incident ID is: N/A.\nThe E\"",
+      "consecutiveFailures": 0,
+      "lastError": null,
       "skipReason": null
     },
     "gov.uk/tb-clinics-south-korea": {

@@ -145,7 +145,6 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "hcc.gov.mg/arret-04-hcc-ar-2023": { country: "INTL", category: "citizenship" },
   "omrh.gouv.ht/constitution-amendee-2012": { country: "INTL", category: "citizenship" },
   "portal.ahu.go.id/uu-12-2006-kewarganegaraan": { country: "INTL", category: "citizenship" },
-  "report.dopa.go.th/nationality-act-2508": { country: "INTL", category: "citizenship" },
   "bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b": { country: "INTL", category: "citizenship" },
   "justice.gov.et/nationality-proclamation-378-2003": { country: "INTL", category: "citizenship" },
   "gov.za/home-affairs-citizenship-portal-2025": { country: "INTL", category: "citizenship" },
@@ -180,7 +179,6 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "coursupreme.org.gn/code-civil-2019": { country: "INTL", category: "citizenship" },
   "sgg-mali.ml/cpf-2011-art-249": { country: "INTL", category: "citizenship" },
   "joradp.dz/ordonnance-05-01-nationalite": { country: "INTL", category: "citizenship" },
-  "cspd.gov.jo/nationality-law": { country: "INTL", category: "citizenship" },
   "yemennic.net/nationality-law": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   // Tier A (2026-09-28)
   "portal.cscse.edu.cn/degree-authentication": { country: "INTL", skipReason: "The host refuses automated clients from outside China (network error); verify this page manually." },

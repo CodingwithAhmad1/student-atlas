@@ -13,10 +13,13 @@
   "newHash": "33b5af3a9ffd879bec3ba70ab12731d87ccbb00e06fc83ccf1e9e36104cf4d76",
   "diff": "Index: egyptembassy.net/personal-legalization\n===================================================================\n--- egyptembassy.net/personal-legalization\tprevious\n+++ egyptembassy.net/personal-legalization\tcurrent\n@@ -61,7 +61,13 @@\n We only accept mailers from the United States Postal Service (USPS). FedEx, UPS, and other carriers are not accepted.\n Please ensure your documents are sent in a USPS Priority Mail envelope (approximately 11″ x 8.5″).\n Submissions received in unapproved packaging will remain pending and unprocessed until the correct envelope is provided.\n-Update Your Bank Account Information in Egypt (NBE / Banque Misr)\n+Update Your Bank Account Information in Egypt/open new account (NBE / Banque Misr)\n+If you wish to open a bank account with the National Bank of Egypt or Banque Misr, you may begin the process through the Consular Section (in-person application only).\n+Required Documents:\n+Original valid Egyptian National ID Card, or a valid Egyptian passport\n+One copy of the submitted document (preferably a clear color copy)\n+Fee:\n+US$47 (cash only)\n To update your bank account information with National Bank of Egypt (NBE) or Banque Misr, please follow these simple steps:\n Complete the Data Update Form and bring it with you (Download file below).\n Visit the Consular Section in person.\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "minor",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "The embassy added bank account services to the page; its steps for legalizing degrees are unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-14T06:02:23.063Z",
   "error": null
 }

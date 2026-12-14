@@ -1728,7 +1728,7 @@ export const nationalityTraits: Record<string, NationalityTraits> = {
     auWorkingHoliday: { value: "none", verifiedAt: "2026-09-27" },
     usVisaBulletinBacklog: { value: "none", verifiedAt: "2026-09-27" },
     usDiversityVisaEligible: { value: true, verifiedAt: "2026-09-27" },
-    dualNationalityAtHome: { value: "allowed", verifiedAt: "2026-09-27", citationId: "cspd.gov.jo/nationality-law", note: "The cited official page is in Arabic." },
+    dualNationalityAtHome: { value: "allowed", verifiedAt: "2026-12-14", citationId: "mfa.gov.jo/renounce-nationality", note: "Jordanian nationality is given up only with the approval of the Council of Ministers. The cited official page is in Arabic." },
     sanctionsRegime: { value: "none", verifiedAt: "2026-09-27" },
   },
   israel: {
@@ -2014,7 +2014,7 @@ export const nationalityTraits: Record<string, NationalityTraits> = {
     auWorkingHoliday: { value: "462", verifiedAt: "2026-09-27" },
     usVisaBulletinBacklog: { value: "none", verifiedAt: "2026-09-27" },
     usDiversityVisaEligible: { value: true, verifiedAt: "2026-09-27" },
-    dualNationalityAtHome: { value: "prohibited", verifiedAt: "2026-09-27", citationId: "report.dopa.go.th/nationality-act-2508" },
+    dualNationalityAtHome: { value: "unknown", verifiedAt: "2026-12-14" },
     sanctionsRegime: { value: "none", verifiedAt: "2026-09-27" },
   },
   kenya: {
