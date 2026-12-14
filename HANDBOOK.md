@@ -1,6 +1,6 @@
 # Student Atlas — Handbook
 
-_Last updated 2026-12-10. This is the single reference for how the project is
+_Last updated 2026-12-14. This is the single reference for how the project is
 built, how it stays accurate, what needs a person, and what to do before
 launch. Detailed references it points to: `frontend/src/data/CONTENT-GUIDE.md`
 (content model and editing tools) and `monitoring/README.md` (the watcher)._
@@ -254,7 +254,7 @@ The weekly review routine keeps this list current. Only alerts its policy
 allows it to carry over are listed (a manual trait column with no newer
 evidence anywhere).
 
-None (the 10 December 2026 review closed all 7 alerts).
+None (the 14 December 2026 review closed all 9 alerts).
 
 ### Follow-ups
 Improvements a code change could add, noted by the review routine. None of
@@ -273,7 +273,7 @@ them blocks anything.
   The routine now checks at setup whether snapshots load, skips step 4 when
   they do not, and flags each source it retired without an archive check.
   Still HTTP 403 from the cloud on 2026-10-05, 2026-10-12, 2026-10-19,
-  2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30 and 2026-12-07.
+  2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07 and 2026-12-14.
 - 2026-10-04: `immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news`
   extracts only its title and description, although the HTML carries the
   news text (e.g. the planned ballot for Indonesian Work and Holiday visa
@@ -375,6 +375,20 @@ them blocks anything.
   Ministry's gob.mx page, which does not give the 18-40 age range or the
   one-year-abroad requirement, so those were dropped. Restore them once a
   consulate page answers again.
+- 2026-12-14: the new citation `mfa.gov.jo/renounce-nationality` (Jordan's
+  dual-nationality row, replacing the unreachable cspd.gov.jo law PDF) has no
+  `source-overrides.ts` entry (see the 2026-10-04 line): add
+  `country: "INTL", category: "citizenship"`.
+- 2026-12-14: Thailand's dual-nationality row was retired to "unknown":
+  report.dopa.go.th (Nationality Act B.E. 2508 translation) and
+  multi.dopa.go.th were unreachable from the cloud and no archived copy could
+  be read. Restore it from an official page stating section 22 of the Act
+  once one answers.
+- 2026-12-14: auswaertiges-amt.de now answers automated clients with a bot
+  challenge (HTTP 303 to /.enodia/challenge, HTTP 400 to the watcher), so
+  `auswaertiges-amt.de/nationality-law` (Germany's dual-nationality row) will
+  likely raise an `unreachable` alert; it needs a different official page or
+  a hand check.
 
 ### Done in the 2 October review (for the record)
 - **Australia, Student visa from 2 October 2026**: most applicants cannot
