@@ -13,10 +13,13 @@
   "newHash": "276c6b65cc8a2d5d7a83ced985d8e8d4492e895abf83f1e479706cc6739f7794",
   "diff": "Index: xaydungchinhsach.chinhphu.vn/thong-tu-65-2026\n===================================================================\n--- xaydungchinhsach.chinhphu.vn/thong-tu-65-2026\tprevious\n+++ xaydungchinhsach.chinhphu.vn/thong-tu-65-2026\tcurrent\n@@ -75,6 +75,7 @@\n Bộ Giáo dục và Đào tạo\n Đọc nhiều\n LỊCH NGHỈ TẾT NGUYÊN ĐÁN ĐINH MÙI, NGHỈ LỄ QUỐC KHÁNH 2027\n+Chính sách và cuộc sống\n (Chinhphu.vn) - Cán bộ, công chức, viên chức và người lao động của các cơ quan hành chính nhà nước, đơn vị sự nghiệp công lập, tổ chức chính trị, tổ chức chính trị - xã hội sẽ được nghỉ Tết Nguyên đán Đinh Mùi từ 4/2-10/2/2027. Nghỉ lễ Quốc khánh năm 2027 gồm 4 ngày liên tục.\n TOÀN VĂN: Quy định 221-QĐ/TW về trách nhiệm của đảng viên đối với tổ chức đảng và nhân dân nơi cư trú\n Chính sách và cuộc sống\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "noise",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only a heading in the page's most-read news box changed.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-14T06:11:00.137Z",
   "error": null
 }
