@@ -2014,7 +2014,7 @@ export const nationalityTraits: Record<string, NationalityTraits> = {
     auWorkingHoliday: { value: "462", verifiedAt: "2026-09-27" },
     usVisaBulletinBacklog: { value: "none", verifiedAt: "2026-09-27" },
     usDiversityVisaEligible: { value: true, verifiedAt: "2026-09-27" },
-    dualNationalityAtHome: { value: "prohibited", verifiedAt: "2026-09-27", citationId: "report.dopa.go.th/nationality-act-2508" },
+    dualNationalityAtHome: { value: "unknown", verifiedAt: "2026-12-14" },
     sanctionsRegime: { value: "none", verifiedAt: "2026-09-27" },
   },
   kenya: {

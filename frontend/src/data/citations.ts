@@ -591,11 +591,6 @@ export const citations: Record<string, Citation> = {
     url: "https://portal.ahu.go.id/uploads/_uploads/dl/PP_UU/Dit.Tatanegara/UU%20No.%2012%20Th%202006.pdf",
     label: "Direktorat Jenderal Administrasi Hukum Umum (Kementerian Hukum) — UU No. 12 Tahun 2006 tentang Kewarganegaraan Republik Indonesia (in Indonesian)",
   },
-  "report.dopa.go.th/nationality-act-2508": {
-    id: "report.dopa.go.th/nationality-act-2508",
-    url: "https://report.dopa.go.th/laws/document/2/226.pdf",
-    label: "Department of Provincial Administration — Nationality Act, B.E. 2508 (1965) (unofficial translation)",
-  },
   "bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b": {
     id: "bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b",
     url: "https://bdlaws.minlaw.gov.bd/act-423/section-18668.html",

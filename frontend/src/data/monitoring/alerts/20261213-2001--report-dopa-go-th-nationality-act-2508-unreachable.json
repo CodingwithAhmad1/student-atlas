@@ -13,10 +13,29 @@
   "newHash": "unreachable-2026-12-13",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://report.dopa.go.th/laws/document/2/226.pdf: fetch failed). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "The official copy of Thailand's Nationality Act is no longer available, so the guide no longer states Thailand's dual nationality rule and asks readers to confirm it with a Thai embassy.",
+    "edits": [
+      {
+        "file": "frontend/src/data/traits/nationality-traits.ts",
+        "oldText": "dualNationalityAtHome: { value: \"prohibited\", verifiedAt: \"2026-09-27\", citationId: \"report.dopa.go.th/nationality-act-2508\" },",
+        "newText": "dualNationalityAtHome: { value: \"unknown\", verifiedAt: \"2026-12-14\" },"
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "},\n  \"report.dopa.go.th/nationality-act-2508\": {\n    id: \"report.dopa.go.th/nationality-act-2508\",\n    url: \"https://report.dopa.go.th/laws/document/2/226.pdf\",\n    label: \"Department of Provincial Administration — Nationality Act, B.E. 2508 (1965) (unofficial translation)\",",
+        "newText": ""
+      },
+      {
+        "file": "frontend/src/data/source-overrides.ts",
+        "oldText": "\"report.dopa.go.th/nationality-act-2508\": { country: \"INTL\", category: \"citizenship\" },",
+        "newText": ""
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-14T06:10:52.690Z",
   "error": "Network error fetching https://report.dopa.go.th/laws/document/2/226.pdf: fetch failed"
 }
