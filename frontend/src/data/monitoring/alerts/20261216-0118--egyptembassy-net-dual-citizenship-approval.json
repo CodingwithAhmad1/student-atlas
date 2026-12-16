@@ -1,0 +1,22 @@
+{
+  "id": "20261216-0118--egyptembassy-net-dual-citizenship-approval",
+  "kind": "change",
+  "sourceId": "egyptembassy.net/dual-citizenship-approval",
+  "relatedSourceIds": [],
+  "sourceLabel": "Embassy of Egypt, Washington, D.C. — Dual Citizenship Approval",
+  "sourceUrl": "https://egyptembassy.net/consular-services/immigration-citizenship/dual-citizenship-approval/",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-16T01:18:39.937Z",
+  "updatedAt": "2026-12-16T01:18:39.937Z",
+  "oldHash": "3186c5f264c5580efc66abef63c06fd9db2605dd070db944cc0bd0db5d621f1d",
+  "newHash": "04d9e3fd4226d16a01e59e92f855bb4d27e6607c36cadf344fe86f9c7e4566a7",
+  "diff": "Index: egyptembassy.net/dual-citizenship-approval\n===================================================================\n--- egyptembassy.net/dual-citizenship-approval\tprevious\n+++ egyptembassy.net/dual-citizenship-approval\tcurrent\n@@ -14,6 +14,7 @@\n صورة بطاقة الرقم القومى أو جواز سفر لوالدة ووالد مقدم الطلب (سواء كانت اجنبية أو مصرية).\n صور بطاقات الرقم القومى للاعمام والعمات أو شهادات الميلاد أو الوفاة.\n عدد 3 صور شخصية بخلفية بيضاء.\n+في حالة عدم الاحتفاظ بالجنسية الرسوم 10 دولار نقداً.\n الرجاء ارسال او احضار نسختين من الاوراق المقدمة\n الإجراءات\n الحضور إلى مقر القسم القنصلى بالمستندات المطلوبة وتحرير طلب الحصول على الجنسية الأجنبية مع الإحتفاظ بالمصرية أو عدم الإحتفاظ بها (كما يرغب مقدم الطلب).\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
