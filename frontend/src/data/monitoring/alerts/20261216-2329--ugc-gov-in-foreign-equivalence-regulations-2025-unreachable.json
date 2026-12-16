@@ -1,0 +1,22 @@
+{
+  "id": "20261216-2329--ugc-gov-in-foreign-equivalence-regulations-2025-unreachable",
+  "kind": "unreachable",
+  "sourceId": "ugc.gov.in/foreign-equivalence-regulations-2025",
+  "relatedSourceIds": [],
+  "sourceLabel": "University Grants Commission — Recognition and Grant of Equivalence to Qualifications obtained from Foreign Educational Institutions Regulations, 2025 (Gazette, 4 April 2025)",
+  "sourceUrl": "https://www.ugc.gov.in/pdfnews/8668638_UGC-(Recognition-and-Grant-of-Equivalence-to-Qualifications-obtained-from-Foreign-Educational-Institutions)-Regulations-2025.pdf",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-16T23:29:08.836Z",
+  "updatedAt": "2026-12-16T23:29:08.836Z",
+  "oldHash": "2894656dfe9509f848408e30875c8d9d1f3f82bbc05f8dbfceb4ed1447b80ccc",
+  "newHash": "unreachable-2026-12-16",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (page served a maintenance or error notice instead of content: \"Follow Us on\nTwitter\nLike Us on\nFacebook\nFollow Us on\nLinkedIn\nFollow Us on\nInstagram\nSubscribe on\nYouYube\nFollow Us on\n\"). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "page served a maintenance or error notice instead of content: \"Follow Us on\nTwitter\nLike Us on\nFacebook\nFollow Us on\nLinkedIn\nFollow Us on\nInstagram\nSubscribe on\nYouYube\nFollow Us on\n\""
+}
