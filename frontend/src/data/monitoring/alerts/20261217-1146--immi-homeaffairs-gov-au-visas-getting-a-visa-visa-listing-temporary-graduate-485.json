@@ -1,0 +1,24 @@
+{
+  "id": "20261217-1146--immi-homeaffairs-gov-au-visas-getting-a-visa-visa-listing-temporary-graduate-485",
+  "kind": "change",
+  "sourceId": "immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485",
+  "relatedSourceIds": [
+    "immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/fees-and-charges"
+  ],
+  "sourceLabel": "Australian Department of Home Affairs — Temporary Graduate Visa (Subclass 485)",
+  "sourceUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485",
+  "country": "AU",
+  "category": "work",
+  "detectedAt": "2026-12-17T11:46:17.000Z",
+  "updatedAt": "2026-12-17T11:46:17.000Z",
+  "oldHash": "2f3af2bca106ce7800b41e28e161c33cf7fe162a39825071b469a2eb27f2e5f5",
+  "newHash": "8cbdebb22281d4b21f01b96e07165a095a122f0e88ece6eb95d14ca6abd84811",
+  "diff": "Index: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485\n===================================================================\n--- immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485\tprevious\n+++ immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485\tcurrent\n@@ -1,5 +1,5 @@\n Title: Temporary Graduate visa - Subclass 485\n Description: A temporary visa that allows international students to live, study and work after you have finished your studies.\n Temporary Graduate visa\n-A temporary visa that allows international students to live, study and work after you have finished your studies.\n+A temporary visa that allows international students to live, work and study after you have finished your studies.\n You must: be aged 35 years or under when you apply. *Exceptions apply hold an eligible visa have held a Student visa in the last 6 months have a recent qualification in a CRICOS-registered course apply for your eligible stream (it is not possible to change streams after you apply) attach required evidence when you apply\n\\ No newline at end of file\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

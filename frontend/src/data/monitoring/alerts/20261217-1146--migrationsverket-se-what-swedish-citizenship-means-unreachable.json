@@ -1,0 +1,22 @@
+{
+  "id": "20261217-1146--migrationsverket-se-what-swedish-citizenship-means-unreachable",
+  "kind": "unreachable",
+  "sourceId": "migrationsverket.se/what-swedish-citizenship-means",
+  "relatedSourceIds": [],
+  "sourceLabel": "Swedish Migration Agency (Migrationsverket) — What Swedish citizenship means",
+  "sourceUrl": "https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/what-swedish-citizenship-means.html",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-17T11:46:17.000Z",
+  "updatedAt": "2026-12-17T11:46:17.000Z",
+  "oldHash": "3ff6088489216c085eabc65ab02a60a953d87a562a982a78b43c011ef6597322",
+  "newHash": "unreachable-2026-12-17",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/what-swedish-citizenship-means.html: fetch failed). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "Network error fetching https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/what-swedish-citizenship-means.html: fetch failed"
+}
