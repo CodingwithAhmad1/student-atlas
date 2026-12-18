@@ -1,0 +1,22 @@
+{
+  "id": "20261218-2114--indembassy-amman-gov-in-madad-student-registration-unreachable",
+  "kind": "unreachable",
+  "sourceId": "indembassy-amman.gov.in/madad-student-registration",
+  "relatedSourceIds": [],
+  "sourceLabel": "Embassy of India, Amman — MADAD: the Student Registration Module for Indian Students",
+  "sourceUrl": "https://indembassy-amman.gov.in/MADAD.html",
+  "country": "INTL",
+  "category": "student",
+  "detectedAt": "2026-12-18T21:14:26.143Z",
+  "updatedAt": "2026-12-18T21:14:26.143Z",
+  "oldHash": "eb12366089f0d76186c677df64520324771dcc63b8bbfc82ad654228dd3f1ef5",
+  "newHash": "unreachable-2026-12-18",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (HTTP 404 from https://indembassy-amman.gov.in/MADAD.html). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "HTTP 404 from https://indembassy-amman.gov.in/MADAD.html"
+}

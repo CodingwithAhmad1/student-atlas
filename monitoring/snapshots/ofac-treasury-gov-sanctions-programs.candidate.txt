@@ -33,11 +33,11 @@ Jun 01, 2022
 Counter Narcotics Trafficking Sanctions
 Dec 16, 2026
 Counter Terrorism Sanctions
-Dec 10, 2026
+Dec 18, 2026
 Countering America's Adversaries Through Sanctions Act-Related Sanctions
 Feb 24, 2026
 Cuba Sanctions
-Nov 20, 2026
+Dec 18, 2026
 Cyber-Related Sanctions
 Dec 15, 2026
 Democratic Republic of the Congo-Related Sanctions
@@ -53,7 +53,7 @@ Mar 25, 2025
 International Criminal Court-Related Sanctions
 Oct 09, 2026
 Iran Sanctions
-Dec 08, 2026
+Dec 18, 2026
 Iraq-Related Sanctions
 Oct 05, 2026
 Lebanon-Related Sanctions
@@ -75,7 +75,7 @@ Sep 24, 2026
 Rough Diamond Trade Controls
 Jun 18, 2018
 Russian Harmful Foreign Activities Sanctions
-Dec 14, 2026
+Dec 18, 2026
 Somalia Sanctions
 Dec 07, 2026
 South Sudan-Related Sanctions
@@ -83,7 +83,7 @@ Dec 08, 2023
 Sudan and Darfur Sanctions
 Dec 07, 2026
 Transnational Criminal Organizations
-Nov 05, 2026
+Dec 18, 2026
 Ukraine-/Russia-related Sanctions
 Oct 09, 2026
 Venezuela-Related Sanctions

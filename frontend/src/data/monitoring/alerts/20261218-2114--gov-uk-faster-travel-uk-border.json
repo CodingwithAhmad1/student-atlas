@@ -1,0 +1,22 @@
+{
+  "id": "20261218-2114--gov-uk-faster-travel-uk-border",
+  "kind": "change",
+  "sourceId": "gov.uk/faster-travel-uk-border",
+  "relatedSourceIds": [],
+  "sourceLabel": "GOV.UK — Faster travel through the UK border",
+  "sourceUrl": "https://www.gov.uk/government/publications/coming-to-the-uk/faster-travel-through-the-uk-border",
+  "country": "UK",
+  "category": "general",
+  "detectedAt": "2026-12-18T21:14:26.143Z",
+  "updatedAt": "2026-12-18T21:14:26.143Z",
+  "oldHash": "627ede6a48701ca6766801232b1b6ac18b993beda386ec6600d79844c0317dd0",
+  "newHash": "cba36fa8a826300303f0e854403377bebe7865fe1afaab23ad95a8815cd59cdd",
+  "diff": "Index: gov.uk/faster-travel-uk-border\n===================================================================\n--- gov.uk/faster-travel-uk-border\tprevious\n+++ gov.uk/faster-travel-uk-border\tcurrent\n@@ -31,6 +31,7 @@\n Contactless travel is a new type of facial comparison technology that lets eligible passengers pass through eGates without presenting a passport.\n It is available for eGate eligible nationals at participating airports.\n See the contactless travel factsheet for more information.\n+How to use UK Contactless eGates - YouTube\n Getting your passport stamped by a Border Force officer\n You must see a Border Force officer and get your passport stamped if you’re coming to the UK:\n with a Temporary Work - Creative Worker Certificate of Sponsorship for short-term assignments (up to 3 months)\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
