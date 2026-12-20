@@ -1,0 +1,22 @@
+{
+  "id": "20261220-1054--auswaertiges-amt-de-nationality-law-unreachable",
+  "kind": "unreachable",
+  "sourceId": "auswaertiges-amt.de/nationality-law",
+  "relatedSourceIds": [],
+  "sourceLabel": "Federal Foreign Office (Germany) — Law on Nationality",
+  "sourceUrl": "https://www.auswaertiges-amt.de/en/229970-229970",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-20T10:54:45.130Z",
+  "updatedAt": "2026-12-20T10:54:45.130Z",
+  "oldHash": "ebc4a7fa6c9fd70a27d11064ef228c1f65d9deba3027b02067aea20512cd6a16",
+  "newHash": "unreachable-2026-12-20",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (HTTP 400 from https://www.auswaertiges-amt.de/en/229970-229970). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "HTTP 400 from https://www.auswaertiges-amt.de/en/229970-229970"
+}

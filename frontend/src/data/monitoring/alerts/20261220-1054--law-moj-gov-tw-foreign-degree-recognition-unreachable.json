@@ -1,0 +1,22 @@
+{
+  "id": "20261220-1054--law-moj-gov-tw-foreign-degree-recognition-unreachable",
+  "kind": "unreachable",
+  "sourceId": "law.moj.gov.tw/foreign-degree-recognition",
+  "relatedSourceIds": [],
+  "sourceLabel": "全國法規資料庫 — 大學辦理國外學歷採認辦法 (in Chinese)",
+  "sourceUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0030039",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-20T10:54:45.130Z",
+  "updatedAt": "2026-12-20T10:54:45.130Z",
+  "oldHash": "b47d8b5435e54438a4b46fd4ef06fb294aaa4509e829262c9609c6cea630497e",
+  "newHash": "unreachable-2026-12-20",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (page served a maintenance or error notice instead of content: \"Error\nError\nThis page can't be displayed. Contact MOJ support for additional information.\nThe incident ID is: N/A.\nThe E\"). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "page served a maintenance or error notice instead of content: \"Error\nError\nThis page can't be displayed. Contact MOJ support for additional information.\nThe incident ID is: N/A.\nThe E\""
+}
