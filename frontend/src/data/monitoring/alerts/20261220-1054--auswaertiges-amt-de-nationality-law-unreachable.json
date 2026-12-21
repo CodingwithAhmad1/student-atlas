@@ -13,10 +13,34 @@
   "newHash": "unreachable-2026-12-20",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (HTTP 400 from https://www.auswaertiges-amt.de/en/229970-229970). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "Germany's dual nationality rule is now cited from the German Nationality Act on the federal legislation website, because the Federal Foreign Office page no longer opens.",
+    "edits": [
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "",
+        "newText": "\"gesetze-im-internet.de/stag-17\": {\n    id: \"gesetze-im-internet.de/stag-17\",\n    url: \"https://www.gesetze-im-internet.de/stag/__17.html\",\n    label: \"Gesetze im Internet (Federal Ministry of Justice) — Nationality Act (StAG), Section 17: loss of German citizenship (in German)\",\n  },"
+      },
+      {
+        "file": "frontend/src/data/traits/nationality-traits.ts",
+        "oldText": "dualNationalityAtHome: { value: \"allowed\", verifiedAt: \"2026-09-27\", citationId: \"auswaertiges-amt.de/nationality-law\", note: \"Since 27 June 2024, naturalising abroad no longer costs German citizenship; before that date a retention permit was needed.\" },",
+        "newText": "dualNationalityAtHome: { value: \"allowed\", verifiedAt: \"2026-12-21\", citationId: \"gesetze-im-internet.de/stag-17\", note: \"German nationality law lists the ways German citizenship is lost, and taking another nationality is not one of them.\" },"
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "},\n  \"auswaertiges-amt.de/nationality-law\": {\n    id: \"auswaertiges-amt.de/nationality-law\",\n    url: \"https://www.auswaertiges-amt.de/en/229970-229970\",\n    label: \"Federal Foreign Office (Germany) — Law on Nationality\",",
+        "newText": ""
+      },
+      {
+        "file": "frontend/src/data/source-overrides.ts",
+        "oldText": "\"auswaertiges-amt.de/nationality-law\": { country: \"INTL\", category: \"citizenship\" },",
+        "newText": ""
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-21T06:19:07.072Z",
   "error": "HTTP 400 from https://www.auswaertiges-amt.de/en/229970-229970"
 }

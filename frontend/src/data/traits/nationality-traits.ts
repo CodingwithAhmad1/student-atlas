@@ -1046,7 +1046,7 @@ export const nationalityTraits: Record<string, NationalityTraits> = {
     auWorkingHoliday: { value: "417", verifiedAt: "2026-09-27" },
     usVisaBulletinBacklog: { value: "none", verifiedAt: "2026-09-27" },
     usDiversityVisaEligible: { value: true, verifiedAt: "2026-09-27" },
-    dualNationalityAtHome: { value: "allowed", verifiedAt: "2026-09-27", citationId: "auswaertiges-amt.de/nationality-law", note: "Since 27 June 2024, naturalising abroad no longer costs German citizenship; before that date a retention permit was needed." },
+    dualNationalityAtHome: { value: "allowed", verifiedAt: "2026-12-21", citationId: "gesetze-im-internet.de/stag-17", note: "German nationality law lists the ways German citizenship is lost, and taking another nationality is not one of them." },
     sanctionsRegime: { value: "none", verifiedAt: "2026-09-27" },
   },
   tanzania: {

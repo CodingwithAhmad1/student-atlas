@@ -466,11 +466,6 @@ export const citations: Record<string, Citation> = {
     url: "https://egyptembassy.net/consular-services/immigration-citizenship/dual-citizenship-approval/",
     label: "Embassy of Egypt, Washington, D.C. — Dual Citizenship Approval",
   },
-  "auswaertiges-amt.de/nationality-law": {
-    id: "auswaertiges-amt.de/nationality-law",
-    url: "https://www.auswaertiges-amt.de/en/229970-229970",
-    label: "Federal Foreign Office (Germany) — Law on Nationality",
-  },
   "foreign.go.tz/frequently-asked-question-faq": {
     id: "foreign.go.tz/frequently-asked-question-faq",
     url: "https://www.foreign.go.tz/about/frequently-asked-question-faq",
@@ -1545,5 +1540,10 @@ export const citations: Record<string, Citation> = {
     id: "mfa.gov.jo/renounce-nationality",
     url: "https://mfa.gov.jo/documents/070722Renounce%20Jordanian%20Nationality722.pdf",
     label: "Embassy of Jordan in Washington — تعليمات التخلي عن الجنسية الأردنية (Instructions for renouncing Jordanian nationality) (in Arabic)",
+  },
+  "gesetze-im-internet.de/stag-17": {
+    id: "gesetze-im-internet.de/stag-17",
+    url: "https://www.gesetze-im-internet.de/stag/__17.html",
+    label: "Gesetze im Internet (Federal Ministry of Justice) — Nationality Act (StAG), Section 17: loss of German citizenship (in German)",
   },
 };
