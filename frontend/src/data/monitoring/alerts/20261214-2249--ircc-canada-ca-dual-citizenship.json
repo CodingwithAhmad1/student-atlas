@@ -13,10 +13,13 @@
   "newHash": "8808c9d663f07fcde6f21a641fffa5cb862473b790f7b5c51ae3c17b27b18699",
   "diff": "Index: ircc.canada.ca/dual-citizenship\n===================================================================\n--- ircc.canada.ca/dual-citizenship\tprevious\n+++ ircc.canada.ca/dual-citizenship\tcurrent\n@@ -6,4 +6,4 @@\n Travelling as a dual citizen\n Page details\n Date modified:\n-2026-11-30\n\\ No newline at end of file\n+2026-12-14\n\\ No newline at end of file\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "noise",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only the page's last-modified date changed; Canada's dual citizenship rule is unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-21T06:04:02.521Z",
   "error": null
 }
