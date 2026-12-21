@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:39:24.281Z",
+  "generatedAt": "2026-12-21T06:05:47.881Z",
   "sources": {
     "travel.state.gov/B-visa": {
       "sourceId": "travel.state.gov/B-visa",
@@ -749,7 +749,7 @@
       "country": "AU",
       "category": "residency",
       "label": "Australian Department of Home Affairs — Skilled Nominated Visa (Subclass 190)",
-      "lastCheckedAt": "2026-12-20T20:39:24.281Z",
+      "lastCheckedAt": "2026-12-21T06:05:47.881Z",
       "lastChangedAt": "2026-12-17T11:46:17.000Z",
       "lastHash": "4c07d0442a909d40a13e90869a298e64c88387739cd925120a6a86631c00df10",
       "lastHttpStatus": 200,
