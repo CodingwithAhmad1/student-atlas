@@ -1,0 +1,22 @@
+{
+  "id": "20261217-2118--gov-uk-uk-eta",
+  "kind": "change",
+  "sourceId": "gov.uk/uk-eta",
+  "relatedSourceIds": [],
+  "sourceLabel": "GOV.UK — Electronic Travel Authorisation (ETA)",
+  "sourceUrl": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta",
+  "country": "UK",
+  "category": "visitor",
+  "detectedAt": "2026-12-17T21:18:38.872Z",
+  "updatedAt": "2026-12-17T21:18:38.872Z",
+  "oldHash": "4eddf853b1a275a4ed66b0a58dab33654fb28e7adf9bb3bde7ca45cbef783872",
+  "newHash": "b3ce45cc9bdb35ef1c2b98064cbb28979cdfb4753d5a3c0406e956cda5ecf936",
+  "diff": "Index: gov.uk/uk-eta\n===================================================================\n--- gov.uk/uk-eta\tprevious\n+++ gov.uk/uk-eta\tcurrent\n@@ -18,9 +18,8 @@\n If you’re travelling as a family or group\n Each person travelling needs an ETA, including babies and children.\n You can apply for other people.\n-If you’re transiting through a UK airport ‘landside’\n-You need an ETA if you’re passing through border control at a UK airport before continuing your onward journey.\n-You can check with your airline if you are not sure.\n+If you’re transiting through a UK airport\n+You need an ETA if you’re passing through passport control at a UK airport before continuing your onward journey.\n Get help\n You can use webchat to ask about an ETA.\n UK Visas and Immigration (UKVI) cannot help with ETA enquiries over the phone.\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

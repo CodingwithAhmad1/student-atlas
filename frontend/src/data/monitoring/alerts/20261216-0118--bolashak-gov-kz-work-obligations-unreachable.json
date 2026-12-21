@@ -1,0 +1,22 @@
+{
+  "id": "20261216-0118--bolashak-gov-kz-work-obligations-unreachable",
+  "kind": "unreachable",
+  "sourceId": "bolashak.gov.kz/work-obligations",
+  "relatedSourceIds": [],
+  "sourceLabel": "JSC Center for International Programs (Bolashak) — Work obligations",
+  "sourceUrl": "https://bolashak.gov.kz/en/vypuskniku/trudovaya-otrabotka",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-16T01:18:39.937Z",
+  "updatedAt": "2026-12-16T01:18:39.937Z",
+  "oldHash": "da7c672611a60003c6fee35683c8d934225b50a38ab9142326f6647cdd9d7db0",
+  "newHash": "unreachable-2026-12-16",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (HTTP 403 from https://bolashak.gov.kz/en/vypuskniku/trudovaya-otrabotka). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "HTTP 403 from https://bolashak.gov.kz/en/vypuskniku/trudovaya-otrabotka"
+}
