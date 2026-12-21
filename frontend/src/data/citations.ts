@@ -908,7 +908,7 @@ export const citations: Record<string, Citation> = {
   },
   "ugc.gov.in/foreign-equivalence-regulations-2025": {
     id: "ugc.gov.in/foreign-equivalence-regulations-2025",
-    url: "https://www.ugc.gov.in/pdfnews/8668638_UGC-(Recognition-and-Grant-of-Equivalence-to-Qualifications-obtained-from-Foreign-Educational-Institutions)-Regulations-2025.pdf",
+    url: "https://equivalence.ugc.ac.in/content/download/regulation.pdf",
     label: "University Grants Commission — Recognition and Grant of Equivalence to Qualifications obtained from Foreign Educational Institutions Regulations, 2025 (Gazette, 4 April 2025)",
   },
   "gov.uk/tb-clinics-pakistan": {

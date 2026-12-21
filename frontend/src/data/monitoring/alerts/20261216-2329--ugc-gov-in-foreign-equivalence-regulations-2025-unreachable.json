@@ -13,10 +13,19 @@
   "newHash": "unreachable-2026-12-16",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (page served a maintenance or error notice instead of content: \"Follow Us on\nTwitter\nLike Us on\nFacebook\nFollow Us on\nLinkedIn\nFollow Us on\nInstagram\nSubscribe on\nYouYube\nFollow Us on\n\"). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "India's regulations on recognising foreign degrees are now cited from the copy on UGC's own equivalence portal, because the old address on the UGC website no longer serves the document.",
+    "edits": [
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "url: \"https://www.ugc.gov.in/pdfnews/8668638_UGC-(Recognition-and-Grant-of-Equivalence-to-Qualifications-obtained-from-Foreign-Educational-Institutions)-Regulations-2025.pdf\",",
+        "newText": "url: \"https://equivalence.ugc.ac.in/content/download/regulation.pdf\","
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-21T06:11:53.127Z",
   "error": "page served a maintenance or error notice instead of content: \"Follow Us on\nTwitter\nLike Us on\nFacebook\nFollow Us on\nLinkedIn\nFollow Us on\nInstagram\nSubscribe on\nYouYube\nFollow Us on\n\""
 }
