@@ -13,10 +13,34 @@
   "newHash": "unreachable-2026-12-16",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (HTTP 403 from https://bolashak.gov.kz/en/vypuskniku/trudovaya-otrabotka). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "The official Bolashak scholarship page on graduates' work obligations can no longer be opened, so the guide no longer describes those obligations.",
+    "edits": [
+      {
+        "file": "frontend/src/data/nationalities/kazakhstan.ts",
+        "oldText": "callouts: [\n          {\n            afterBlockId: \"us-psw-cliff\",\n            blocks: [{ type: \"paragraph\", text: \"Kazakh students funded by the **Bolashak** state scholarship must return to Kazakhstan after graduating and work in their field continuously for two to five years, depending on where in Kazakhstan they work. Deferrals are allowed only in listed cases, so check the scholarship contract before planning post-study work abroad. [CITE: bolashak.gov.kz/work-obligations]\" }],\n          },\n        ],",
+        "newText": "callouts: [],"
+      },
+      {
+        "file": "frontend/src/data/nationalities/kazakhstan.ts",
+        "oldText": "callouts: [\n          {\n            afterBlockId: \"uk-psw-transition\",\n            blocks: [{ type: \"paragraph\", text: \"Kazakh students funded by the **Bolashak** state scholarship must return to Kazakhstan after graduating and work in their field continuously for two to five years, depending on where in Kazakhstan they work. Deferrals are allowed only in listed cases, so check the scholarship contract before planning post-study work abroad. [CITE: bolashak.gov.kz/work-obligations]\" }],\n          },\n        ],",
+        "newText": "callouts: [],"
+      },
+      {
+        "file": "frontend/src/data/nationalities/kazakhstan.ts",
+        "oldText": "callouts: [\n          {\n            afterBlockId: \"au-psw-application\",\n            blocks: [{ type: \"paragraph\", text: \"Kazakh students funded by the **Bolashak** state scholarship must return to Kazakhstan after graduating and work in their field continuously for two to five years, depending on where in Kazakhstan they work. Deferrals are allowed only in listed cases, so check the scholarship contract before planning post-study work abroad. [CITE: bolashak.gov.kz/work-obligations]\" }],\n          },\n        ],",
+        "newText": "callouts: [],"
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "},\n  \"bolashak.gov.kz/work-obligations\": {\n    id: \"bolashak.gov.kz/work-obligations\",\n    url: \"https://bolashak.gov.kz/en/vypuskniku/trudovaya-otrabotka\",\n    label: \"JSC Center for International Programs (Bolashak) — Work obligations\",",
+        "newText": ""
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-21T06:21:09.776Z",
   "error": "HTTP 403 from https://bolashak.gov.kz/en/vypuskniku/trudovaya-otrabotka"
 }

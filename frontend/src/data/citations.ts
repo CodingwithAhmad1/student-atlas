@@ -751,11 +751,6 @@ export const citations: Record<string, Citation> = {
     url: "https://www.gov.uk/apply-student-immigration-health-surcharge-refund",
     label: "GOV.UK — Get an immigration health surcharge refund if you're a student from the EU, Switzerland, Norway, Iceland or Liechtenstein",
   },
-  "bolashak.gov.kz/work-obligations": {
-    id: "bolashak.gov.kz/work-obligations",
-    url: "https://bolashak.gov.kz/en/vypuskniku/trudovaya-otrabotka",
-    label: "JSC Center for International Programs (Bolashak) — Work obligations",
-  },
   "gov.uk/hc-217-explanatory-memorandum": {
     id: "gov.uk/hc-217-explanatory-memorandum",
     url: "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-217-10-september-2024-accessible-version",
