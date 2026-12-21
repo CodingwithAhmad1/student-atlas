@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:07:14.950Z",
+  "generatedAt": "2026-12-21T06:08:14.333Z",
   "sources": {
     "travel.state.gov/B-visa": {
       "sourceId": "travel.state.gov/B-visa",
@@ -1463,12 +1463,12 @@
       "country": "INTL",
       "category": "citizenship",
       "label": "Swedish Migration Agency (Migrationsverket) — What Swedish citizenship means",
-      "lastCheckedAt": "2026-12-20T20:39:24.281Z",
+      "lastCheckedAt": "2026-12-21T06:08:14.333Z",
       "lastChangedAt": "2026-11-17T00:52:38.636Z",
       "lastHash": "3ff6088489216c085eabc65ab02a60a953d87a562a982a78b43c011ef6597322",
-      "lastHttpStatus": null,
-      "consecutiveFailures": 10,
-      "lastError": "Network error fetching https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/what-swedish-citizenship-means.html: fetch failed",
+      "lastHttpStatus": 200,
+      "consecutiveFailures": 0,
+      "lastError": null,
       "skipReason": null
     },
     "ica.gov.pg/citizenship-and-dual-citizenship": {
