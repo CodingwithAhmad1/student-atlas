@@ -1421,11 +1421,6 @@ export const citations: Record<string, Citation> = {
     url: "https://www.moj.go.jp/EN/MINJI/minji78.html",
     label: "Ministry of Justice, Japan — Nationality Q&A",
   },
-  "indembassy-amman.gov.in/madad-student-registration": {
-    id: "indembassy-amman.gov.in/madad-student-registration",
-    url: "https://indembassy-amman.gov.in/MADAD.html",
-    label: "Embassy of India, Amman — MADAD: the Student Registration Module for Indian Students",
-  },
   "consulado.gob.cl/recuperacion-nacionalidad": {
     id: "consulado.gob.cl/recuperacion-nacionalidad",
     url: "https://www.consulado.gob.cl/servicios/recuperacion-de-la-nacionalidad-chilena",
@@ -1540,5 +1535,10 @@ export const citations: Record<string, Citation> = {
     id: "gesetze-im-internet.de/stag-17",
     url: "https://www.gesetze-im-internet.de/stag/__17.html",
     label: "Gesetze im Internet (Federal Ministry of Justice) — Nationality Act (StAG), Section 17: loss of German citizenship (in German)",
+  },
+  "eoiyerevan.gov.in/madad-student-registration": {
+    id: "eoiyerevan.gov.in/madad-student-registration",
+    url: "https://eoiyerevan.gov.in/students-registration-module.php",
+    label: "Embassy of India, Yerevan — Student Registration Module for Indian Students (MADAD portal)",
   },
 };
