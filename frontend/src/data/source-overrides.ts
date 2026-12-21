@@ -217,4 +217,5 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "icric.gov.so/constitution-chapters-1-4": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   "asambleanacional.gob.ve/constitucion": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   "law.moj.gov.tw/conscript-exit-regulations": { skipReason: "law.moj.gov.tw does not answer the watcher's automated checks reliably; verified by hand on 2026-12-10 (answered 2 hand checks in a row)." },
+  "law.moj.gov.tw/foreign-degree-recognition": { skipReason: "law.moj.gov.tw does not answer the watcher's automated checks reliably; verified by hand on 2026-12-21 (answered 1 hand check in a row)." },
 };
