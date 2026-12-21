@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:06:38.775Z",
+  "generatedAt": "2026-12-21T06:07:14.950Z",
   "sources": {
     "travel.state.gov/B-visa": {
       "sourceId": "travel.state.gov/B-visa",
@@ -2331,7 +2331,7 @@
       "country": "US",
       "category": "general",
       "label": "OFAC — Russian Harmful Foreign Activities Sanctions FAQs",
-      "lastCheckedAt": "2026-12-20T20:39:24.281Z",
+      "lastCheckedAt": "2026-12-21T06:07:14.950Z",
       "lastChangedAt": "2026-12-19T10:52:36.032Z",
       "lastHash": "9c46cc38fabcd3f03d72462615c7e7c4e6dfbae091ec3c885e99554f790e3b23",
       "lastHttpStatus": 200,
