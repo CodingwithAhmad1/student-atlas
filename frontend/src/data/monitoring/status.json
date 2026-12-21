@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:05:47.881Z",
+  "generatedAt": "2026-12-21T06:06:38.775Z",
   "sources": {
     "travel.state.gov/B-visa": {
       "sourceId": "travel.state.gov/B-visa",
@@ -791,7 +791,7 @@
       "country": "AU",
       "category": "citizenship",
       "label": "Australian Home Affairs — Become a Citizen",
-      "lastCheckedAt": "2026-12-20T20:39:24.281Z",
+      "lastCheckedAt": "2026-12-21T06:06:38.775Z",
       "lastChangedAt": "2026-12-14T22:49:16.903Z",
       "lastHash": "80ca403deced7314c250d38e22eb26a2bdee6262124346d4853478d51d8785ff",
       "lastHttpStatus": 200,
