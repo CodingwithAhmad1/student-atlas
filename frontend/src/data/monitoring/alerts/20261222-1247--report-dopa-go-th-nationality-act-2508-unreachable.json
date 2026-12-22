@@ -1,0 +1,22 @@
+{
+  "id": "20261222-1247--report-dopa-go-th-nationality-act-2508-unreachable",
+  "kind": "unreachable",
+  "sourceId": "report.dopa.go.th/nationality-act-2508",
+  "relatedSourceIds": [],
+  "sourceLabel": "Department of Provincial Administration — Nationality Act, B.E. 2508 (1965) (unofficial translation)",
+  "sourceUrl": "https://report.dopa.go.th/laws/document/2/226.pdf",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-22T12:47:21.600Z",
+  "updatedAt": "2026-12-22T12:47:21.600Z",
+  "oldHash": "91947a2f04174752b63a38ab822b33c2f6adb037d1a89f4750c16ecd615c887c",
+  "newHash": "unreachable-2026-12-22",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (HTTP 403 from https://report.dopa.go.th/laws/document/2/226.pdf). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "HTTP 403 from https://report.dopa.go.th/laws/document/2/226.pdf"
+}
