@@ -1,0 +1,24 @@
+{
+  "id": "20261221-1307--gov-uk-tb-test-visa-united-arab-emirates",
+  "kind": "change",
+  "sourceId": "gov.uk/tb-test-visa/united-arab-emirates",
+  "relatedSourceIds": [
+    "gov.uk/tb-test-countries"
+  ],
+  "sourceLabel": "GOV.UK — Tuberculosis Tests for Visa Applicants",
+  "sourceUrl": "https://www.gov.uk/tb-test-visa/countries-where-you-need-a-tb-test-to-enter-the-uk",
+  "country": "UK",
+  "category": "student",
+  "detectedAt": "2026-12-21T13:07:51.567Z",
+  "updatedAt": "2026-12-21T13:07:51.567Z",
+  "oldHash": "add60630b460d26e23be74de9379d13afd2e7ed8f7732c71a52668f9270f867f",
+  "newHash": "1216d68bf33e6f5ebbeec83ceb554f9f3693c2325d4e9eb4bfad9d0917179a0c",
+  "diff": "Index: gov.uk/tb-test-visa/united-arab-emirates\n===================================================================\n--- gov.uk/tb-test-visa/united-arab-emirates\tprevious\n+++ gov.uk/tb-test-visa/united-arab-emirates\tcurrent\n@@ -113,7 +113,7 @@\n Tanzania\n Togo (get tested in another country)\n Thailand\n-Turkmenistan\n+Turkmenistan (get tested in another country)\n Tuvalu (get tested in another country)\n U\n Uganda\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

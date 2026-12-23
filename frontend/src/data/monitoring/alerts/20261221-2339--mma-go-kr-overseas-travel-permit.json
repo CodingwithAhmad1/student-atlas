@@ -1,0 +1,22 @@
+{
+  "id": "20261221-2339--mma-go-kr-overseas-travel-permit",
+  "kind": "change",
+  "sourceId": "mma.go.kr/overseas-travel-permit",
+  "relatedSourceIds": [],
+  "sourceLabel": "병무청 — 허가 절차 안내 (in Korean)",
+  "sourceUrl": "https://www.mma.go.kr/contents.do?mc=usr0000186",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-21T23:39:09.129Z",
+  "updatedAt": "2026-12-21T23:39:09.129Z",
+  "oldHash": "875fbe2db029ef6c02361844fee005f8fb1733b3b5d4b0e68ac1eb8382044fdc",
+  "newHash": "8891dfa8f095a6a33827c1fad0dc86655b3ace6b319dd12037e0d75b1546e9c6",
+  "diff": "Index: mma.go.kr/overseas-travel-permit\n===================================================================\n--- mma.go.kr/overseas-travel-permit\tprevious\n+++ mma.go.kr/overseas-travel-permit\tcurrent\n@@ -193,7 +193,7 @@\n 청춘예찬\n 취업맞춤특기병 취업지원\n 병무역사기록전시관\n-병역이야기 공모전\n+청춘예찬 영화제\n 응원메시지 보내기\n 현역병 입영문화제\n 부패공익신고\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

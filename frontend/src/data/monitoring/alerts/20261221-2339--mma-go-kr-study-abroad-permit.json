@@ -1,0 +1,22 @@
+{
+  "id": "20261221-2339--mma-go-kr-study-abroad-permit",
+  "kind": "change",
+  "sourceId": "mma.go.kr/study-abroad-permit",
+  "relatedSourceIds": [],
+  "sourceLabel": "병무청 — 유학 (국외이주 목적 외 허가) (in Korean)",
+  "sourceUrl": "https://www.mma.go.kr/contents.do?mc=mma0000786",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-21T23:39:09.129Z",
+  "updatedAt": "2026-12-21T23:39:09.129Z",
+  "oldHash": "dca3e6c2e231322ad25f553468cd5967ae462e30db6f5ad960351916c36abf0f",
+  "newHash": "d117843a72f93a9620e474eb360345b7999ef8106bffa146ac8b71d5dfd58c51",
+  "diff": "Index: mma.go.kr/study-abroad-permit\n===================================================================\n--- mma.go.kr/study-abroad-permit\tprevious\n+++ mma.go.kr/study-abroad-permit\tcurrent\n@@ -208,7 +208,7 @@\n 청춘예찬\n 취업맞춤특기병 취업지원\n 병무역사기록전시관\n-병역이야기 공모전\n+청춘예찬 영화제\n 응원메시지 보내기\n 현역병 입영문화제\n 부패공익신고\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
