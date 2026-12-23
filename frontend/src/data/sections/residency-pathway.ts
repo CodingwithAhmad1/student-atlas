@@ -194,7 +194,7 @@ export const residencyPathway: Section = {
             {
               block: {
                 type: "paragraph",
-                text: "Similar to the 189 but requires nomination from a state or territory government. State nomination typically requires working or living in that state and meeting state-specific skills needs. Nomination adds 5 points to the EOI score. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190]",
+                text: "Similar to the 189 but requires nomination from a state or territory government. State nomination typically requires working or living in that state and meeting state-specific skills needs. You need at least 65 points on the points test to be invited to apply, and a new points test begins on 1 July 2027. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190]",
               },
             },
             {

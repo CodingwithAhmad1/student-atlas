@@ -15,8 +15,11 @@
   "diffTruncated": false,
   "significance": null,
   "summary": "This source has been unreachable for 3 consecutive checks (HTTP 403 from https://report.dopa.go.th/laws/document/2/226.pdf). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "The official page is no longer available; the source was already retired in this review (alert 20261213-2001), and the guide no longer states what it said.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-23T08:04:52.322Z",
   "error": "HTTP 403 from https://report.dopa.go.th/laws/document/2/226.pdf"
 }

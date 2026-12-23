@@ -13,10 +13,19 @@
   "newHash": "b3ce45cc9bdb35ef1c2b98064cbb28979cdfb4753d5a3c0406e956cda5ecf936",
   "diff": "Index: gov.uk/uk-eta\n===================================================================\n--- gov.uk/uk-eta\tprevious\n+++ gov.uk/uk-eta\tcurrent\n@@ -18,9 +18,8 @@\n If you’re travelling as a family or group\n Each person travelling needs an ETA, including babies and children.\n You can apply for other people.\n-If you’re transiting through a UK airport ‘landside’\n-You need an ETA if you’re passing through border control at a UK airport before continuing your onward journey.\n-You can check with your airline if you are not sure.\n+If you’re transiting through a UK airport\n+You need an ETA if you’re passing through passport control at a UK airport before continuing your onward journey.\n Get help\n You can use webchat to ask about an ETA.\n UK Visas and Immigration (UKVI) cannot help with ETA enquiries over the phone.\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "The guide now gives the ETA fee as £20 everywhere, matching GOV.UK; the page's reworded transit guidance does not change anything else the guide says.",
+    "edits": [
+      {
+        "file": "frontend/src/data/profiles/tourist-visa-uk-eta.ts",
+        "oldText": "a valid email address, and \\u00A310 payment by card.",
+        "newText": "a valid email address, and \\u00A320 payment by card."
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-21T06:05:09.453Z",
   "error": null
 }

@@ -103,7 +103,7 @@ const overlay: NationalityOverlay = {
             blocks: [
               {
                 type: "paragraph",
-                text: "Indian students can register on the Student Registration Module of the MADAD portal. [CITE: indembassy-amman.gov.in/madad-student-registration]",
+                text: "Indian students can register on the Student Registration Module of the MADAD portal. [CITE: eoiyerevan.gov.in/madad-student-registration]",
               },
             ],
           },
@@ -115,7 +115,7 @@ const overlay: NationalityOverlay = {
             blocks: [
               {
                 type: "paragraph",
-                text: "Indian students can register on the Student Registration Module of the MADAD portal. [CITE: indembassy-amman.gov.in/madad-student-registration]",
+                text: "Indian students can register on the Student Registration Module of the MADAD portal. [CITE: eoiyerevan.gov.in/madad-student-registration]",
               },
             ],
           },
@@ -126,7 +126,7 @@ const overlay: NationalityOverlay = {
             blocks: [
               {
                 type: "paragraph",
-                text: "Indian students can register on the Student Registration Module of the MADAD portal. [CITE: indembassy-amman.gov.in/madad-student-registration]",
+                text: "Indian students can register on the Student Registration Module of the MADAD portal. [CITE: eoiyerevan.gov.in/madad-student-registration]",
               },
             ],
           },

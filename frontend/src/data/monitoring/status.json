@@ -2509,7 +2509,7 @@
     },
     "ugc.gov.in/foreign-equivalence-regulations-2025": {
       "sourceId": "ugc.gov.in/foreign-equivalence-regulations-2025",
-      "url": "https://www.ugc.gov.in/pdfnews/8668638_UGC-(Recognition-and-Grant-of-Equivalence-to-Qualifications-obtained-from-Foreign-Educational-Institutions)-Regulations-2025.pdf",
+      "url": "https://equivalence.ugc.ac.in/content/download/regulation.pdf",
       "country": "INTL",
       "category": "general",
       "label": "University Grants Commission — Recognition and Grant of Equivalence to Qualifications obtained from Foreign Educational Institutions Regulations, 2025 (Gazette, 4 April 2025)",
@@ -2517,8 +2517,8 @@
       "lastChangedAt": "2026-09-28T06:47:35.584Z",
       "lastHash": "2894656dfe9509f848408e30875c8d9d1f3f82bbc05f8dbfceb4ed1447b80ccc",
       "lastHttpStatus": 200,
-      "consecutiveFailures": 15,
-      "lastError": "page served a maintenance or error notice instead of content: \"Follow Us on\nTwitter\nLike Us on\nFacebook\nFollow Us on\nLinkedIn\nFollow Us on\nInstagram\nSubscribe on\nYouYube\nFollow Us on\n\"",
+      "consecutiveFailures": 0,
+      "lastError": null,
       "skipReason": null
     },
     "gov.uk/tb-clinics-pakistan": {

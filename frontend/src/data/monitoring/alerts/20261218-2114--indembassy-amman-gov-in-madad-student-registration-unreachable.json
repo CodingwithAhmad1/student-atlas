@@ -13,10 +13,59 @@
   "newHash": "unreachable-2026-12-18",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (HTTP 404 from https://indembassy-amman.gov.in/MADAD.html). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "The MADAD student registration note for Indian students is now cited from another Indian embassy's page, because the Amman embassy page was taken down.",
+    "edits": [
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "",
+        "newText": "\"eoiyerevan.gov.in/madad-student-registration\": {\n    id: \"eoiyerevan.gov.in/madad-student-registration\",\n    url: \"https://eoiyerevan.gov.in/students-registration-module.php\",\n    label: \"Embassy of India, Yerevan — Student Registration Module for Indian Students (MADAD portal)\",\n  },"
+      },
+      {
+        "file": "frontend/src/data/nationalities/india.ts",
+        "oldText": "callouts: [\n          {\n            afterBlockId: \"us-arrival-travel\",\n            blocks: [\n              {\n                type: \"paragraph\",\n                text: \"Indian students can register on the Student Registration Module of the MADAD portal. [CITE: indembassy-amman.gov.in/madad-student-registration]\",\n              },\n            ],\n          },\n        ],",
+        "newText": "callouts: [],"
+      },
+      {
+        "file": "frontend/src/data/nationalities/india.ts",
+        "oldText": "callouts: [],",
+        "newText": "callouts: [\n          {\n            afterBlockId: \"us-arrival-travel\",\n            blocks: [\n              {\n                type: \"paragraph\",\n                text: \"Indian students can register on the Student Registration Module of the MADAD portal. [CITE: eoiyerevan.gov.in/madad-student-registration]\",\n              },\n            ],\n          },\n        ],"
+      },
+      {
+        "file": "frontend/src/data/nationalities/india.ts",
+        "oldText": "UK: { callouts: [\n          {\n            afterBlockId: \"uk-arrival-intro\",\n            blocks: [\n              {\n                type: \"paragraph\",\n                text: \"Indian students can register on the Student Registration Module of the MADAD portal. [CITE: indembassy-amman.gov.in/madad-student-registration]\",\n              },\n            ],\n          },\n        ] },",
+        "newText": "UK: { callouts: [] },"
+      },
+      {
+        "file": "frontend/src/data/nationalities/india.ts",
+        "oldText": "UK: { callouts: [] },",
+        "newText": "UK: { callouts: [\n          {\n            afterBlockId: \"uk-arrival-intro\",\n            blocks: [\n              {\n                type: \"paragraph\",\n                text: \"Indian students can register on the Student Registration Module of the MADAD portal. [CITE: eoiyerevan.gov.in/madad-student-registration]\",\n              },\n            ],\n          },\n        ] },"
+      },
+      {
+        "file": "frontend/src/data/nationalities/india.ts",
+        "oldText": "AU: { callouts: [\n          {\n            afterBlockId: \"au-arrival-work\",\n            blocks: [\n              {\n                type: \"paragraph\",\n                text: \"Indian students can register on the Student Registration Module of the MADAD portal. [CITE: indembassy-amman.gov.in/madad-student-registration]\",\n              },\n            ],\n          },\n        ] },",
+        "newText": "AU: { callouts: [] },"
+      },
+      {
+        "file": "frontend/src/data/nationalities/india.ts",
+        "oldText": "AU: { callouts: [] },",
+        "newText": "AU: { callouts: [\n          {\n            afterBlockId: \"au-arrival-work\",\n            blocks: [\n              {\n                type: \"paragraph\",\n                text: \"Indian students can register on the Student Registration Module of the MADAD portal. [CITE: eoiyerevan.gov.in/madad-student-registration]\",\n              },\n            ],\n          },\n        ] },"
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "\"indembassy-amman.gov.in/madad-student-registration\": {\n    id: \"indembassy-amman.gov.in/madad-student-registration\",\n    url: \"https://indembassy-amman.gov.in/MADAD.html\",\n    label: \"Embassy of India, Amman — MADAD: the Student Registration Module for Indian Students\",\n  },",
+        "newText": ""
+      },
+      {
+        "file": "frontend/src/data/source-overrides.ts",
+        "oldText": "\"indembassy-amman.gov.in/madad-student-registration\": { country: \"INTL\", category: \"student\" },",
+        "newText": ""
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-21T06:27:46.802Z",
   "error": "HTTP 404 from https://indembassy-amman.gov.in/MADAD.html"
 }

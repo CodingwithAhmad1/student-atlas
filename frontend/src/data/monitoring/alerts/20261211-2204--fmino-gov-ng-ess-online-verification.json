@@ -13,10 +13,13 @@
   "newHash": "d31715a1e55f7074660b63b79f8da2d6bb1a98925bce400003d487fb533273a1",
   "diff": "Index: fmino.gov.ng/ess-online-verification\n===================================================================\n--- fmino.gov.ng/ess-online-verification\tprevious\n+++ fmino.gov.ng/ess-online-verification\tcurrent\n@@ -21,6 +21,6 @@\n Mrs. Folasade Boriowo\n Director, Press and Public Relations\n RELATED ARTICLESMORE FROM AUTHOR\n-President Tinubu Signs Into Law The State Police Bill\n-Build resilient food system to withstand climate pressures, protect natural resources – AUDA-NEPAD Nigeria Boss urges Stakeholders in the Agric Value Chain\n-2027: Nigeria Reaffirms Commitment To Free, Fair And Inclusive Elections, Rejects Claim Of Plot To Bar Atiku From 2027 Presidential Race\n\\ No newline at end of file\n+FGSHLB Ranks 4TH Among MDAs In 2026 ICPC Rating, Reaffirms Commitment To Transparency And Accountability\n+FG Unveils 2026 Scorecard For Ranking Websites Of MDAs, Ministry Of Defence Emerges Top\n+Defence Ministry Tops 2026 Federal Websites Scorecard\n\\ No newline at end of file\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "noise",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only the list of related news articles on the page changed.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-14T06:02:30.623Z",
   "error": null
 }

@@ -466,11 +466,6 @@ export const citations: Record<string, Citation> = {
     url: "https://egyptembassy.net/consular-services/immigration-citizenship/dual-citizenship-approval/",
     label: "Embassy of Egypt, Washington, D.C. — Dual Citizenship Approval",
   },
-  "auswaertiges-amt.de/nationality-law": {
-    id: "auswaertiges-amt.de/nationality-law",
-    url: "https://www.auswaertiges-amt.de/en/229970-229970",
-    label: "Federal Foreign Office (Germany) — Law on Nationality",
-  },
   "foreign.go.tz/frequently-asked-question-faq": {
     id: "foreign.go.tz/frequently-asked-question-faq",
     url: "https://www.foreign.go.tz/about/frequently-asked-question-faq",
@@ -590,11 +585,6 @@ export const citations: Record<string, Citation> = {
     id: "portal.ahu.go.id/uu-12-2006-kewarganegaraan",
     url: "https://portal.ahu.go.id/uploads/_uploads/dl/PP_UU/Dit.Tatanegara/UU%20No.%2012%20Th%202006.pdf",
     label: "Direktorat Jenderal Administrasi Hukum Umum (Kementerian Hukum) — UU No. 12 Tahun 2006 tentang Kewarganegaraan Republik Indonesia (in Indonesian)",
-  },
-  "report.dopa.go.th/nationality-act-2508": {
-    id: "report.dopa.go.th/nationality-act-2508",
-    url: "https://report.dopa.go.th/laws/document/2/226.pdf",
-    label: "Department of Provincial Administration — Nationality Act, B.E. 2508 (1965) (unofficial translation)",
   },
   "bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b": {
     id: "bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b",
@@ -726,11 +716,6 @@ export const citations: Record<string, Citation> = {
     url: "https://www.joradp.dz/FTP/jo-francais/2005/F2005015.pdf",
     label: "Journal officiel de la République algérienne — JO n° 15 du 27 février 2005 (ordonnance 05-01 modifiant le Code de la nationalité) (in French)",
   },
-  "cspd.gov.jo/nationality-law": {
-    id: "cspd.gov.jo/nationality-law",
-    url: "https://www.cspd.gov.jo/EBV4.0/Root_Storage/Root_Storage/AR/EB_Info_Page/2_%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9.pdf",
-    label: "Civil Status and Passports Department — قانون الجنسية رقم (6) لسنة 1954 وتعديلاته (in Arabic)",
-  },
   "yemennic.net/nationality-law": {
     id: "yemennic.net/nationality-law",
     url: "https://web.archive.org/web/20260720214929/https://yemennic.net/archives/151",
@@ -765,11 +750,6 @@ export const citations: Record<string, Citation> = {
     id: "gov.uk/ihs-refund-eu-students",
     url: "https://www.gov.uk/apply-student-immigration-health-surcharge-refund",
     label: "GOV.UK — Get an immigration health surcharge refund if you're a student from the EU, Switzerland, Norway, Iceland or Liechtenstein",
-  },
-  "bolashak.gov.kz/work-obligations": {
-    id: "bolashak.gov.kz/work-obligations",
-    url: "https://bolashak.gov.kz/en/vypuskniku/trudovaya-otrabotka",
-    label: "JSC Center for International Programs (Bolashak) — Work obligations",
   },
   "gov.uk/hc-217-explanatory-memorandum": {
     id: "gov.uk/hc-217-explanatory-memorandum",
@@ -918,7 +898,7 @@ export const citations: Record<string, Citation> = {
   },
   "ugc.gov.in/foreign-equivalence-regulations-2025": {
     id: "ugc.gov.in/foreign-equivalence-regulations-2025",
-    url: "https://www.ugc.gov.in/pdfnews/8668638_UGC-(Recognition-and-Grant-of-Equivalence-to-Qualifications-obtained-from-Foreign-Educational-Institutions)-Regulations-2025.pdf",
+    url: "https://equivalence.ugc.ac.in/content/download/regulation.pdf",
     label: "University Grants Commission — Recognition and Grant of Equivalence to Qualifications obtained from Foreign Educational Institutions Regulations, 2025 (Gazette, 4 April 2025)",
   },
   "gov.uk/tb-clinics-pakistan": {
@@ -1441,11 +1421,6 @@ export const citations: Record<string, Citation> = {
     url: "https://www.moj.go.jp/EN/MINJI/minji78.html",
     label: "Ministry of Justice, Japan — Nationality Q&A",
   },
-  "indembassy-amman.gov.in/madad-student-registration": {
-    id: "indembassy-amman.gov.in/madad-student-registration",
-    url: "https://indembassy-amman.gov.in/MADAD.html",
-    label: "Embassy of India, Amman — MADAD: the Student Registration Module for Indian Students",
-  },
   "consulado.gob.cl/recuperacion-nacionalidad": {
     id: "consulado.gob.cl/recuperacion-nacionalidad",
     url: "https://www.consulado.gob.cl/servicios/recuperacion-de-la-nacionalidad-chilena",
@@ -1550,5 +1525,20 @@ export const citations: Record<string, Citation> = {
     id: "daomyagdi.moha.gov.np/nepal-citizenship-act-2063",
     url: "https://daomyagdi.moha.gov.np/upload/a43c7aa10c7881553287f19e0bc076b3/files/नेपाल_नागरिकता_ऐन_२०६३.pdf",
     label: "Ministry of Home Affairs, District Administration Office Myagdi — Nepal Citizenship Act 2063 (2006), Nepal Law Commission text (in Nepali)",
+  },
+  "mfa.gov.jo/renounce-nationality": {
+    id: "mfa.gov.jo/renounce-nationality",
+    url: "https://mfa.gov.jo/documents/070722Renounce%20Jordanian%20Nationality722.pdf",
+    label: "Embassy of Jordan in Washington — تعليمات التخلي عن الجنسية الأردنية (Instructions for renouncing Jordanian nationality) (in Arabic)",
+  },
+  "gesetze-im-internet.de/stag-17": {
+    id: "gesetze-im-internet.de/stag-17",
+    url: "https://www.gesetze-im-internet.de/stag/__17.html",
+    label: "Gesetze im Internet (Federal Ministry of Justice) — Nationality Act (StAG), Section 17: loss of German citizenship (in German)",
+  },
+  "eoiyerevan.gov.in/madad-student-registration": {
+    id: "eoiyerevan.gov.in/madad-student-registration",
+    url: "https://eoiyerevan.gov.in/students-registration-module.php",
+    label: "Embassy of India, Yerevan — Student Registration Module for Indian Students (MADAD portal)",
   },
 };

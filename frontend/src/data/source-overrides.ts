@@ -103,7 +103,6 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "ofac.treasury.gov/sanctions-programs": { country: "INTL", category: "eligibility" },
   // Home-country dual-nationality pages (decision D3).
   "moj.go.jp/en/nationality-qa": { country: "INTL", category: "citizenship" },
-  "indembassy-amman.gov.in/madad-student-registration": { country: "INTL", category: "student" },
   "dgip.gov.pk/dual-nationality": { country: "INTL", category: "citizenship", skipReason: "dgip.gov.pk does not answer the watcher's automated checks reliably; verified by hand on 2026-10-04." },
   "nia.gov.cn/nationality-law": { country: "INTL", category: "citizenship" },
   "immi.homeaffairs.gov.au/dual-citizen": { category: "citizenship" },
@@ -115,7 +114,6 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "gob.mx/sre-double-nationality": { country: "INTL", category: "citizenship" },
   "newyorkpcg.org/dual-citizenship-ra9225": { country: "INTL", category: "citizenship" },
   "egyptembassy.net/dual-citizenship-approval": { country: "INTL", category: "citizenship" },
-  "auswaertiges-amt.de/nationality-law": { country: "INTL", category: "citizenship" },
   "foreign.go.tz/frequently-asked-question-faq": { country: "INTL", category: "citizenship", skipReason: "The host fails TLS negotiation with automated clients (network error); verify this page manually." },
   "esteri.it/citizenship": { country: "INTL", category: "citizenship" },
   "cancilleria.gov.co/en/nationality": { country: "INTL", category: "citizenship", skipReason: "cancilleria.gov.co does not answer the watcher's automated checks reliably; verified by hand on 2026-10-04." },
@@ -145,7 +143,6 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "hcc.gov.mg/arret-04-hcc-ar-2023": { country: "INTL", category: "citizenship" },
   "omrh.gouv.ht/constitution-amendee-2012": { country: "INTL", category: "citizenship" },
   "portal.ahu.go.id/uu-12-2006-kewarganegaraan": { country: "INTL", category: "citizenship" },
-  "report.dopa.go.th/nationality-act-2508": { country: "INTL", category: "citizenship" },
   "bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b": { country: "INTL", category: "citizenship" },
   "justice.gov.et/nationality-proclamation-378-2003": { country: "INTL", category: "citizenship" },
   "gov.za/home-affairs-citizenship-portal-2025": { country: "INTL", category: "citizenship" },
@@ -180,7 +177,6 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "coursupreme.org.gn/code-civil-2019": { country: "INTL", category: "citizenship" },
   "sgg-mali.ml/cpf-2011-art-249": { country: "INTL", category: "citizenship" },
   "joradp.dz/ordonnance-05-01-nationalite": { country: "INTL", category: "citizenship" },
-  "cspd.gov.jo/nationality-law": { country: "INTL", category: "citizenship" },
   "yemennic.net/nationality-law": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   // Tier A (2026-09-28)
   "portal.cscse.edu.cn/degree-authentication": { country: "INTL", skipReason: "The host refuses automated clients from outside China (network error); verify this page manually." },
@@ -219,4 +215,5 @@ export const sourceOverrides: Record<string, SourceOverride> = {
   "icric.gov.so/constitution-chapters-1-4": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   "asambleanacional.gob.ve/constitucion": { country: "INTL", category: "citizenship", skipReason: "Cited from an Internet Archive copy because the official page is offline or blocked; the copy never changes. Check once a year whether the official page is back and cite it instead." },
   "law.moj.gov.tw/conscript-exit-regulations": { skipReason: "law.moj.gov.tw does not answer the watcher's automated checks reliably; verified by hand on 2026-12-10 (answered 2 hand checks in a row)." },
+  "law.moj.gov.tw/foreign-degree-recognition": { skipReason: "law.moj.gov.tw does not answer the watcher's automated checks reliably; verified by hand on 2026-12-21 (answered 1 hand check in a row)." },
 };

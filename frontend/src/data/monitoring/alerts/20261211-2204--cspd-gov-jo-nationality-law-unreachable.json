@@ -13,10 +13,34 @@
   "newHash": "unreachable-2026-12-11",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://www.cspd.gov.jo/EBV4.0/Root_Storage/Root_Storage/AR/EB_Info_Page/2_%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9.pdf: fetch failed). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "The Jordanian law page went offline, so Jordan's dual nationality rule now cites the Jordanian embassy's official renunciation instructions.",
+    "edits": [
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "",
+        "newText": "\"mfa.gov.jo/renounce-nationality\": {\n    id: \"mfa.gov.jo/renounce-nationality\",\n    url: \"https://mfa.gov.jo/documents/070722Renounce%20Jordanian%20Nationality722.pdf\",\n    label: \"Embassy of Jordan in Washington — تعليمات التخلي عن الجنسية الأردنية (Instructions for renouncing Jordanian nationality) (in Arabic)\",\n  },"
+      },
+      {
+        "file": "frontend/src/data/traits/nationality-traits.ts",
+        "oldText": "dualNationalityAtHome: { value: \"allowed\", verifiedAt: \"2026-09-27\", citationId: \"cspd.gov.jo/nationality-law\", note: \"The cited official page is in Arabic.\" },",
+        "newText": "dualNationalityAtHome: { value: \"allowed\", verifiedAt: \"2026-12-14\", citationId: \"mfa.gov.jo/renounce-nationality\", note: \"Jordanian nationality is given up only with the approval of the Council of Ministers. The cited official page is in Arabic.\" },"
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "},\n  \"cspd.gov.jo/nationality-law\": {\n    id: \"cspd.gov.jo/nationality-law\",\n    url: \"https://www.cspd.gov.jo/EBV4.0/Root_Storage/Root_Storage/AR/EB_Info_Page/2_%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9.pdf\",\n    label: \"Civil Status and Passports Department — قانون الجنسية رقم (6) لسنة 1954 وتعديلاته (in Arabic)\",",
+        "newText": ""
+      },
+      {
+        "file": "frontend/src/data/source-overrides.ts",
+        "oldText": "\"cspd.gov.jo/nationality-law\": { country: \"INTL\", category: \"citizenship\" },",
+        "newText": ""
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-14T06:10:27.112Z",
   "error": "Network error fetching https://www.cspd.gov.jo/EBV4.0/Root_Storage/Root_Storage/AR/EB_Info_Page/2_%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9.pdf: fetch failed"
 }

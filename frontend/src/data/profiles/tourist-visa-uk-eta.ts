@@ -67,7 +67,7 @@ export const touristVisaUkEta: Profile = {
       id: "uk-eta-apply-process",
       block: {
         type: "paragraph",
-        text: "Apply through the official UK ETA app (available on iOS and Android) or via the GOV.UK website. You will need your passport, a photograph taken using the app\u2019s face-scan feature, a valid email address, and \u00A310 payment by card. The application takes approximately 10 minutes. Approval is typically received within minutes by email, though it can take up to three working days. The ETA is linked electronically to your passport \u2014 there is no document to print or carry. Border officers can see it when they scan your passport. [CITE: gov.uk/uk-eta]",
+        text: "Apply through the official UK ETA app (available on iOS and Android) or via the GOV.UK website. You will need your passport, a photograph taken using the app\u2019s face-scan feature, a valid email address, and \u00A320 payment by card. The application takes approximately 10 minutes. Approval is typically received within minutes by email, though it can take up to three working days. The ETA is linked electronically to your passport \u2014 there is no document to print or carry. Border officers can see it when they scan your passport. [CITE: gov.uk/uk-eta]",
       },
     },
     {
