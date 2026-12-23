@@ -1,0 +1,22 @@
+{
+  "id": "20261223-2159--ministeriodegobierno-gob-ec-requisitos-salir-del-pais",
+  "kind": "change",
+  "sourceId": "ministeriodegobierno.gob.ec/requisitos-salir-del-pais",
+  "relatedSourceIds": [],
+  "sourceLabel": "Ministerio de Gobierno — Requisitos para salir del país (in Spanish)",
+  "sourceUrl": "https://www.ministeriodegobierno.gob.ec/requisitos-para-salir-del-pais/",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-23T21:59:39.984Z",
+  "updatedAt": "2026-12-23T21:59:39.984Z",
+  "oldHash": "63c2f4c4bacba26847bc47e9e37af4879ddcb533603c6e5338e967a233aa1641",
+  "newHash": "88c4c5224ff3214c87c5e102555b999ec0885959353e4fe0a05b5ba251b30fde",
+  "diff": "Index: ministeriodegobierno.gob.ec/requisitos-salir-del-pais\n===================================================================\n--- ministeriodegobierno.gob.ec/requisitos-salir-del-pais\tprevious\n+++ ministeriodegobierno.gob.ec/requisitos-salir-del-pais\tcurrent\n@@ -46,5 +46,5 @@\n Imprimir\n Mail\n Entérate\n-700.000 nuevas experiencias laborales\n+Centros de acopio\n Proyectos de vivienda .\n\\ No newline at end of file\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
