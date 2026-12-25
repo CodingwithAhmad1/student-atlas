@@ -1,0 +1,22 @@
+{
+  "id": "20261225-1220--privatehealth-gov-au-healthinsurance-overseas-unreachable",
+  "kind": "unreachable",
+  "sourceId": "privatehealth.gov.au/healthinsurance/overseas",
+  "relatedSourceIds": [],
+  "sourceLabel": "Private Health Insurance — Overseas Student Health Cover",
+  "sourceUrl": "https://www.privatehealth.gov.au/health_insurance/overseas/index.htm",
+  "country": "AU",
+  "category": "student",
+  "detectedAt": "2026-12-25T12:20:45.818Z",
+  "updatedAt": "2026-12-25T12:20:45.818Z",
+  "oldHash": "3e4d3ed2575c02d99f1879f31c8fad0a394f92785293b1a6e8afb7fb65c9d356",
+  "newHash": "unreachable-2026-12-25",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (HTTP 503 from https://www.privatehealth.gov.au/health_insurance/overseas/index.htm). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "HTTP 503 from https://www.privatehealth.gov.au/health_insurance/overseas/index.htm"
+}

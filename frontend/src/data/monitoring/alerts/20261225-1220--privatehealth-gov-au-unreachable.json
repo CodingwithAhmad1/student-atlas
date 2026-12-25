@@ -1,0 +1,22 @@
+{
+  "id": "20261225-1220--privatehealth-gov-au-unreachable",
+  "kind": "unreachable",
+  "sourceId": "privatehealth.gov.au",
+  "relatedSourceIds": [],
+  "sourceLabel": "Private Health Insurance — Australia",
+  "sourceUrl": "https://www.privatehealth.gov.au/",
+  "country": "AU",
+  "category": "general",
+  "detectedAt": "2026-12-25T12:20:45.818Z",
+  "updatedAt": "2026-12-25T12:20:45.818Z",
+  "oldHash": "3d280184527efdbfe669e88fce5784ebf0683614255105c98bac370ce7667320",
+  "newHash": "unreachable-2026-12-25",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (page served a maintenance or error notice instead of content: \"This website is temporarily unavailable during the holiday break. It\nwill be available again on 5 January 2027. Thank\nyo\"). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "page served a maintenance or error notice instead of content: \"This website is temporarily unavailable during the holiday break. It\nwill be available again on 5 January 2027. Thank\nyo\""
+}
