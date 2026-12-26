@@ -1,0 +1,22 @@
+{
+  "id": "20261226-1146--gesetze-im-internet-de-stag-17-unreachable",
+  "kind": "unreachable",
+  "sourceId": "gesetze-im-internet.de/stag-17",
+  "relatedSourceIds": [],
+  "sourceLabel": "Gesetze im Internet (Federal Ministry of Justice) — Nationality Act (StAG), Section 17: loss of German citizenship (in German)",
+  "sourceUrl": "https://www.gesetze-im-internet.de/stag/__17.html",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-26T11:46:15.367Z",
+  "updatedAt": "2026-12-26T11:46:15.367Z",
+  "oldHash": "4b5e51175c6083cc8dfc41d58763d8413554f0e0c4e434a7a23418cabf03c9e5",
+  "newHash": "unreachable-2026-12-26",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://www.gesetze-im-internet.de/stag/__17.html: fetch failed). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "Network error fetching https://www.gesetze-im-internet.de/stag/__17.html: fetch failed"
+}
