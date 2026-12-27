@@ -1,0 +1,22 @@
+{
+  "id": "20261227-1153--travel-state-gov-visa-bulletin-stale",
+  "kind": "stale-check",
+  "sourceId": "travel.state.gov/visa-bulletin",
+  "relatedSourceIds": [],
+  "sourceLabel": "U.S. Department of State — Visa Bulletin",
+  "sourceUrl": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html",
+  "country": "US",
+  "category": "residency",
+  "detectedAt": "2026-12-27T11:53:54.525Z",
+  "updatedAt": "2026-12-27T11:53:54.525Z",
+  "oldHash": null,
+  "newHash": "stale-2026-09-27",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "The \"usVisaBulletinBacklog\" trait column is checked by hand because this source blocks automated clients. Its oldest value was verified on 2026-09-27, past the 90-day interval. Re-check the page in a browser, update the column (set_trait_column) and resolve this alert.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20261227-1153--cdn-haiphong-gov-vn-luat-quoc-tich-hop-nhat-2025-unreachable",
+  "kind": "unreachable",
+  "sourceId": "cdn.haiphong.gov.vn/luat-quoc-tich-hop-nhat-2025",
+  "relatedSourceIds": [],
+  "sourceLabel": "Công báo số 1033 + 1034 (03-8-2025), Văn phòng Quốc hội — Luật Quốc tịch Việt Nam, văn bản hợp nhất (in Vietnamese)",
+  "sourceUrl": "https://cdn.haiphong.gov.vn/gov-hpg/6847/tintuc/2025/11/luat-quoc-tich-viet-nam638990000349809278.pdf",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-27T11:53:54.525Z",
+  "updatedAt": "2026-12-27T11:53:54.525Z",
+  "oldHash": "e66294f969b51315f09a6db8a6bd140dc59dedc9c51a32563ea68b0746a715ee",
+  "newHash": "unreachable-2026-12-27",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://cdn.haiphong.gov.vn/gov-hpg/6847/tintuc/2025/11/luat-quoc-tich-viet-nam638990000349809278.pdf: fetch failed). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "Network error fetching https://cdn.haiphong.gov.vn/gov-hpg/6847/tintuc/2025/11/luat-quoc-tich-viet-nam638990000349809278.pdf: fetch failed"
+}
