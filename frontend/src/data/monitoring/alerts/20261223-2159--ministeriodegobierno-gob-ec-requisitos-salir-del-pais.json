@@ -13,10 +13,13 @@
   "newHash": "88c4c5224ff3214c87c5e102555b999ec0885959353e4fe0a05b5ba251b30fde",
   "diff": "Index: ministeriodegobierno.gob.ec/requisitos-salir-del-pais\n===================================================================\n--- ministeriodegobierno.gob.ec/requisitos-salir-del-pais\tprevious\n+++ ministeriodegobierno.gob.ec/requisitos-salir-del-pais\tcurrent\n@@ -46,5 +46,5 @@\n Imprimir\n Mail\n Entérate\n-700.000 nuevas experiencias laborales\n+Centros de acopio\n Proyectos de vivienda .\n\\ No newline at end of file\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "noise",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only a promotional link on Ecuador's Ministry of Government page changed; the rules for minors leaving the country are unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-28T06:02:21.375Z",
   "error": null
 }

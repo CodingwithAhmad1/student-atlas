@@ -13,10 +13,29 @@
   "newHash": "unreachable-2026-12-25",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (page served a maintenance or error notice instead of content: \"This website is temporarily unavailable during the holiday break. It\nwill be available again on 5 January 2027. Thank\nyo\"). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "The government health insurance site is offline over the holidays, so the guide's OSHC steps now cite the Home Affairs Student visa page, which sets the requirement.",
+    "edits": [
+      {
+        "file": "frontend/src/data/sections/student-visa.ts",
+        "oldText": "[TERM: oshc|Overseas Student Health Cover (OSHC)] \\u2014 proof of purchase is required as part of the visa application. The student must purchase OSHC from an approved provider before submitting. [CITE: privatehealth.gov.au]",
+        "newText": "[TERM: oshc|Overseas Student Health Cover (OSHC)] \\u2014 from an approved Australian health insurance provider. The visa application must include the health insurance details: the policy number if you arrange OSHC yourself, or the cover your education provider records on your enrolment confirmation if it arranges it. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]"
+      },
+      {
+        "file": "frontend/src/data/sections/student-visa.ts",
+        "oldText": "[TERM: oshc|OSHC] must be purchased from an approved provider before submitting the application. Approved providers include Medibank, Bupa, Allianz, and others. The OSHC certificate is uploaded as part of the application. [CITE: privatehealth.gov.au]",
+        "newText": "Get [TERM: oshc|OSHC] from an approved Australian health insurance provider before you apply, or let your education provider or agent arrange it. If you arrange it yourself, include the policy number in the visa application; without the insurance details the application is refused. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]"
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "},\n  \"privatehealth.gov.au\": {\n    id: \"privatehealth.gov.au\",\n    url: \"https://www.privatehealth.gov.au/\",\n    label: \"Private Health Insurance — Australia\",",
+        "newText": ""
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-28T06:07:18.768Z",
   "error": "page served a maintenance or error notice instead of content: \"This website is temporarily unavailable during the holiday break. It\nwill be available again on 5 January 2027. Thank\nyo\""
 }

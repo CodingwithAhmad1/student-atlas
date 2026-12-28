@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:31:15.352Z",
+  "generatedAt": "2026-12-28T06:11:01.502Z",
   "sources": {
     "travel.state.gov/B-visa": {
       "sourceId": "travel.state.gov/B-visa",
@@ -4049,16 +4049,16 @@
     },
     "cdn.haiphong.gov.vn/luat-quoc-tich-hop-nhat-2025": {
       "sourceId": "cdn.haiphong.gov.vn/luat-quoc-tich-hop-nhat-2025",
-      "url": "https://cdn.haiphong.gov.vn/gov-hpg/6847/tintuc/2025/11/luat-quoc-tich-viet-nam638990000349809278.pdf",
+      "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/7/45697/57965-1-20251033-103453-vbhn-vpqh.pdf",
       "country": "INTL",
       "category": "general",
       "label": "Công báo số 1033 + 1034 (03-8-2025), Văn phòng Quốc hội — Luật Quốc tịch Việt Nam, văn bản hợp nhất (in Vietnamese)",
-      "lastCheckedAt": "2026-12-27T21:31:15.352Z",
+      "lastCheckedAt": "2026-12-28T06:11:01.502Z",
       "lastChangedAt": "2026-11-17T14:34:16.495Z",
       "lastHash": "e66294f969b51315f09a6db8a6bd140dc59dedc9c51a32563ea68b0746a715ee",
-      "lastHttpStatus": null,
-      "consecutiveFailures": 4,
-      "lastError": "Network error fetching https://cdn.haiphong.gov.vn/gov-hpg/6847/tintuc/2025/11/luat-quoc-tich-viet-nam638990000349809278.pdf: fetch failed",
+      "lastHttpStatus": 200,
+      "consecutiveFailures": 0,
+      "lastError": null,
       "skipReason": null
     },
     "mewashingtondc.org/resume-citizenship-form": {

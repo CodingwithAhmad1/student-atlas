@@ -137,7 +137,7 @@ export const studentVisa: Section = {
                   {
                     label: "[TERM: oshc|Overseas Student Health Cover (OSHC)]",
                     value:
-                      "Mandatory health insurance that must be purchased before the visa is granted. Cost varies by provider and duration \u2014 approximately AUD $600 to $700 per year for a single student. This is different from the UK IHS in that it is purchased from a private insurer, not paid to the government. [CITE: privatehealth.gov.au/healthinsurance/overseas]",
+                      "Mandatory health insurance from an approved Australian health insurance provider, held for the whole stay and starting from the day you arrive in Australia. Unlike the UK IHS, it is a policy bought from an insurer. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]",
                   },
                   {
                     label: "Work rights",
@@ -387,7 +387,7 @@ export const studentVisa: Section = {
               block: {
                 type: "bullet-list",
                 items: [
-                  "[TERM: oshc|Overseas Student Health Cover (OSHC)] \u2014 proof of purchase is required as part of the visa application. The student must purchase OSHC from an approved provider before submitting. [CITE: privatehealth.gov.au]",
+                  "[TERM: oshc|Overseas Student Health Cover (OSHC)] \u2014 from an approved Australian health insurance provider. The visa application must include the health insurance details: the policy number if you arrange OSHC yourself, or the cover your education provider records on your enrolment confirmation if it arranges it. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]",
                   "**Health examination** \u2014 may be required depending on the length of stay and country of origin. Applicants for courses longer than 12 months are typically required to undergo an upfront health examination at an approved panel physician. Approved physicians are listed on the ImmiAccount portal. [CITE: immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health]",
                 ],
               },
@@ -587,7 +587,7 @@ export const studentVisa: Section = {
                 type: "step",
                 number: 2,
                 title: "Purchase OSHC",
-                body: "[TERM: oshc|OSHC] must be purchased from an approved provider before submitting the application. Approved providers include Medibank, Bupa, Allianz, and others. The OSHC certificate is uploaded as part of the application. [CITE: privatehealth.gov.au]",
+                body: "Get [TERM: oshc|OSHC] from an approved Australian health insurance provider before you apply, or let your education provider or agent arrange it. If you arrange it yourself, include the policy number in the visa application; without the insurance details the application is refused. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]",
               },
             },
             {

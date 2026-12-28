@@ -13,10 +13,29 @@
   "newHash": "unreachable-2026-12-25",
   "diff": "",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "meaningful",
   "summary": "This source has been unreachable for 3 consecutive checks (HTTP 503 from https://www.privatehealth.gov.au/health_insurance/overseas/index.htm). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "approved",
+  "resolution": {
+    "note": "The government health insurance site is offline over the holidays, so the guide's OSHC description now cites the Home Affairs Student visa page and no longer gives a cost estimate.",
+    "edits": [
+      {
+        "file": "frontend/src/data/sections/student-visa.ts",
+        "oldText": "Mandatory health insurance that must be purchased before the visa is granted. Cost varies by provider and duration \\u2014 approximately AUD $600 to $700 per year for a single student. This is different from the UK IHS in that it is purchased from a private insurer, not paid to the government. [CITE: privatehealth.gov.au/healthinsurance/overseas]",
+        "newText": "Mandatory health insurance from an approved Australian health insurance provider, held for the whole stay and starting from the day you arrive in Australia. Unlike the UK IHS, it is a policy bought from an insurer. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]"
+      },
+      {
+        "file": "frontend/src/data/visa-facts.ts",
+        "oldText": "total_upfront_cost: \"~AUD $3,100 (visa + first-year OSHC)\"",
+        "newText": "total_upfront_cost: \"AUD $2,500 visa fee, plus OSHC\""
+      },
+      {
+        "file": "frontend/src/data/citations.ts",
+        "oldText": "},\n  \"privatehealth.gov.au/healthinsurance/overseas\": {\n    id: \"privatehealth.gov.au/healthinsurance/overseas\",\n    url: \"https://www.privatehealth.gov.au/health_insurance/overseas/index.htm\",\n    label: \"Private Health Insurance — Overseas Student Health Cover\",",
+        "newText": ""
+      }
+    ]
+  },
+  "resolvedAt": "2026-12-28T06:06:48.305Z",
   "error": "HTTP 503 from https://www.privatehealth.gov.au/health_insurance/overseas/index.htm"
 }
