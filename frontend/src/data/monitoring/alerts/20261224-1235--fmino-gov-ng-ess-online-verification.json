@@ -13,10 +13,13 @@
   "newHash": "a4c9175fe81f0d2b94bcb42f4df28afc338c6c3f7e6d20cbc4be801a8d1c1098",
   "diff": "Index: fmino.gov.ng/ess-online-verification\n===================================================================\n--- fmino.gov.ng/ess-online-verification\tprevious\n+++ fmino.gov.ng/ess-online-verification\tcurrent\n@@ -21,6 +21,6 @@\n Mrs. Folasade Boriowo\n Director, Press and Public Relations\n RELATED ARTICLESMORE FROM AUTHOR\n-FGSHLB Ranks 4TH Among MDAs In 2026 ICPC Rating, Reaffirms Commitment To Transparency And Accountability\n-FG Unveils 2026 Scorecard For Ranking Websites Of MDAs, Ministry Of Defence Emerges Top\n-Defence Ministry Tops 2026 Federal Websites Scorecard\n\\ No newline at end of file\n+Christmas Goodwill Message: NSC Leadership Felicitates With Staff, Sports Federations And Stakeholders, Calls For Renewed Commitment To Sports Development\n+FG Launches NAPiD To Transform Nigeria’s Academic Publishing, Boost Global Research Recognition\n+Lokpobiri, Ekpo Commend Staff Contributions To Oil And Gas Growth, Advocate Energy Mix, Unity And Excellence\n\\ No newline at end of file\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "noise",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "Only the list of related news articles on the Nigerian ministry's page changed; the credential verification process the guide describes is unchanged.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-28T06:02:34.350Z",
   "error": null
 }
