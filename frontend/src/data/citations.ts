@@ -121,11 +121,6 @@ export const citations: Record<string, Citation> = {
     url: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
     label: "Australian Department of Home Affairs — Student Visa: How to Apply",
   },
-  "privatehealth.gov.au": {
-    id: "privatehealth.gov.au",
-    url: "https://www.privatehealth.gov.au/",
-    label: "Private Health Insurance — Australia",
-  },
   "immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health": {
     id: "immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health",
     url: "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health",
