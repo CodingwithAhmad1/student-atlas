@@ -15,8 +15,11 @@
   "diffTruncated": false,
   "significance": null,
   "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://cdn.haiphong.gov.vn/gov-hpg/6847/tintuc/2025/11/luat-quoc-tich-viet-nam638990000349809278.pdf: fetch failed). The page may have moved — the citation URL needs a manual review.",
-  "status": "manual",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "The source is reachable again.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-28T06:11:01.502Z",
   "error": "Network error fetching https://cdn.haiphong.gov.vn/gov-hpg/6847/tintuc/2025/11/luat-quoc-tich-viet-nam638990000349809278.pdf: fetch failed"
 }

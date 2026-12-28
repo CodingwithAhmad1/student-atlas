@@ -1463,7 +1463,7 @@ export const citations: Record<string, Citation> = {
   },
   "cdn.haiphong.gov.vn/luat-quoc-tich-hop-nhat-2025": {
     id: "cdn.haiphong.gov.vn/luat-quoc-tich-hop-nhat-2025",
-    url: "https://cdn.haiphong.gov.vn/gov-hpg/6847/tintuc/2025/11/luat-quoc-tich-viet-nam638990000349809278.pdf",
+    url: "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/7/45697/57965-1-20251033-103453-vbhn-vpqh.pdf",
     label: "Công báo số 1033 + 1034 (03-8-2025), Văn phòng Quốc hội — Luật Quốc tịch Việt Nam, văn bản hợp nhất (in Vietnamese)",
   },
   "mewashingtondc.org/resume-citizenship-form": {
