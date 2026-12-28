@@ -91,11 +91,6 @@ export const citations: Record<string, Citation> = {
     url: "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
     label: "Australian Department of Home Affairs — Student Visa Fees",
   },
-  "privatehealth.gov.au/healthinsurance/overseas": {
-    id: "privatehealth.gov.au/healthinsurance/overseas",
-    url: "https://www.privatehealth.gov.au/health_insurance/overseas/index.htm",
-    label: "Private Health Insurance — Overseas Student Health Cover",
-  },
   "studyinthestates.dhs.gov/students/the-form-i-20": {
     id: "studyinthestates.dhs.gov/students/the-form-i-20",
     url: "https://studyinthestates.dhs.gov/students/prepare/students-and-the-form-i-20",

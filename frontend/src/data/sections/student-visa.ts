@@ -137,7 +137,7 @@ export const studentVisa: Section = {
                   {
                     label: "[TERM: oshc|Overseas Student Health Cover (OSHC)]",
                     value:
-                      "Mandatory health insurance that must be purchased before the visa is granted. Cost varies by provider and duration \u2014 approximately AUD $600 to $700 per year for a single student. This is different from the UK IHS in that it is purchased from a private insurer, not paid to the government. [CITE: privatehealth.gov.au/healthinsurance/overseas]",
+                      "Mandatory health insurance from an approved Australian health insurance provider, held for the whole stay and starting from the day you arrive in Australia. Unlike the UK IHS, it is a policy bought from an insurer. [CITE: immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500]",
                   },
                   {
                     label: "Work rights",

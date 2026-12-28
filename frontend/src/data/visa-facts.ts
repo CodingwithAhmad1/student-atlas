@@ -63,7 +63,7 @@ export const visaFacts: Record<
       AU: {
         visa_name: "Student visa — Subclass 500",
         visa_definition: "Visa for study at CRICOS-registered Australian institutions.",
-        total_upfront_cost: "~AUD $3,100 (visa + first-year OSHC)",
+        total_upfront_cost: "AUD $2,500 visa fee, plus OSHC",
         application_fee: "AUD $2,500",
         work_hours: "48 hrs/fortnight term-time",
         dependants_allowed: true,
