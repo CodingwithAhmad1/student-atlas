@@ -1,6 +1,6 @@
 # Student Atlas — Handbook
 
-_Last updated 2026-12-21. This is the single reference for how the project is
+_Last updated 2026-12-28. This is the single reference for how the project is
 built, how it stays accurate, what needs a person, and what to do before
 launch. Detailed references it points to: `frontend/src/data/CONTENT-GUIDE.md`
 (content model and editing tools) and `monitoring/README.md` (the watcher)._
@@ -254,7 +254,12 @@ The weekly review routine keeps this list current. Only alerts its policy
 allows it to carry over are listed (a manual trait column with no newer
 evidence anywhere).
 
-None (the 21 December 2026 review closed all 16 alerts).
+- `20261227-1153--travel-state-gov-visa-bulletin-stale`: the `usVisaBulletinBacklog`
+  column (last verified 2026-09-27) has no newer readable evidence:
+  travel.state.gov and web.archive.org answer HTTP 403 to the cloud, and the
+  USCIS filing-charts page gives no country dates. Carried over by the
+  28 December 2026 review; a browser check of the Visa Bulletin (item 3 under
+  "Checks only a real browser can do") would settle it.
 
 ### Follow-ups
 Improvements a code change could add, noted by the review routine. None of
@@ -269,11 +274,13 @@ them blocks anything.
   Vietnam's dual-nationality row was retired to "unknown" because
   pbgdpl.gov.vn returned 503 (no archived copy). Restored on 2026-11-16 from
   the 2025 consolidated Law on Vietnamese Nationality (Official Gazette text,
-  hosted on the Hai Phong city portal), art. 26.
+  hosted on the Hai Phong city portal), art. 26. On 2026-12-28 the Hai Phong
+  copy answered 503, so the citation now points to the same gazette PDF on
+  congbaocdn.chinhphu.vn.
   The routine now checks at setup whether snapshots load, skips step 4 when
   they do not, and flags each source it retired without an archive check.
   Still HTTP 403 from the cloud on 2026-10-05, 2026-10-12, 2026-10-19,
-  2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 and 2026-12-21.
+  2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14, 2026-12-21 and 2026-12-28.
 - 2026-10-04: `immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news`
   extracts only its title and description, although the HTML carries the
   news text (e.g. the planned ballot for Indonesian Work and Holiday visa
@@ -286,7 +293,8 @@ them blocks anything.
   reachable again auto-closes the alert as `dismissed` with no edits, even
   when `fix_source` had just recorded a URL change on it (Cameroon's
   `minjustice.cm/justitia-13-nationalite`). Keeping the recorded edits and
-  closing it as `approved` would make the Activity feed accurate.
+  closing it as `approved` would make the Activity feed accurate. (Again on
+  2026-12-28 for `cdn.haiphong.gov.vn/luat-quoc-tich-hop-nhat-2025`.)
 - 2026-10-19: the Egypt Supreme Council of Universities degree-recognition
   callouts (scientific supervision of the education missions; full-time
   study for practical fields) were retired because the whole scu.eg site
@@ -343,7 +351,8 @@ them blocks anything.
 - 2026-11-23: `fmino.gov.ng/ess-online-verification` rotates its "RELATED
   ARTICLES" list on every load, so it re-alerts after each review. A
   `stripSelectors` entry for that block in `source-overrides.ts` would stop
-  it (the cited facts are stable); it re-alerted again on 2026-11-29. The Turkish embassy host
+  it (the cited facts are stable); it re-alerted again on 2026-11-29 and
+  2026-12-24, and its list had moved again by the 2026-12-28 review. The Turkish embassy host
   vasington-be.mfa.gov.tr stopped answering; the deferral callouts now cite
   the Education Counsellor's FAQ on vasington.meb.gov.tr.
 - 2026-11-30: Cuba's dual-nationality row was retired to "unknown" with no
@@ -410,6 +419,14 @@ them blocks anything.
   indianembassynetherlands.gov.in, eoiprague.gov.in) show a live "Visitors:"
   counter, so they churn on every load; a normalisation rule would make them
   citable.
+- 2026-12-28: privatehealth.gov.au is offline for the holiday break (it says
+  until 5 January 2027), so the AU OSHC passages now cite the Home Affairs
+  Student visa (subclass 500) page and the two privatehealth.gov.au
+  citations were removed. The "approximately AUD $600 to $700 per year" OSHC
+  estimate, the insurer names (Medibank, Bupa, Allianz) and the TL;DR
+  "~AUD $3,100" total were dropped because Home Affairs does not state them;
+  a deliberate content edit could restore a cited cost once
+  privatehealth.gov.au answers.
 
 ### Done in the 2 October review (for the record)
 - **Australia, Student visa from 2 October 2026**: most applicants cannot
