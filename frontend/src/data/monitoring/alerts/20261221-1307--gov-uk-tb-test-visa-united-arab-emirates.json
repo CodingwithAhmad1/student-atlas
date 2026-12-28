@@ -15,10 +15,13 @@
   "newHash": "1216d68bf33e6f5ebbeec83ceb554f9f3693c2325d4e9eb4bfad9d0917179a0c",
   "diff": "Index: gov.uk/tb-test-visa/united-arab-emirates\n===================================================================\n--- gov.uk/tb-test-visa/united-arab-emirates\tprevious\n+++ gov.uk/tb-test-visa/united-arab-emirates\tcurrent\n@@ -113,7 +113,7 @@\n Tanzania\n Togo (get tested in another country)\n Thailand\n-Turkmenistan\n+Turkmenistan (get tested in another country)\n Tuvalu (get tested in another country)\n U\n Uganda\n",
   "diffTruncated": false,
-  "significance": null,
+  "significance": "minor",
   "summary": null,
-  "status": "pending",
-  "resolution": null,
-  "resolvedAt": null,
+  "status": "dismissed",
+  "resolution": {
+    "note": "GOV.UK now says people from Turkmenistan must get their TB test in another country; nothing the guide states for its covered nationalities changed.",
+    "edits": []
+  },
+  "resolvedAt": "2026-12-28T06:01:34.990Z",
   "error": null
 }
