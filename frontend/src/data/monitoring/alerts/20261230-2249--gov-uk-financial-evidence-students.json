@@ -1,0 +1,22 @@
+{
+  "id": "20261230-2249--gov-uk-financial-evidence-students",
+  "kind": "change",
+  "sourceId": "gov.uk/financial-evidence-students",
+  "relatedSourceIds": [],
+  "sourceLabel": "GOV.UK — Financial evidence for Student and Child Student route applicants",
+  "sourceUrl": "https://www.gov.uk/guidance/financial-evidence-for-student-and-child-student-route-applicants",
+  "country": "UK",
+  "category": "student",
+  "detectedAt": "2026-12-30T22:49:56.802Z",
+  "updatedAt": "2026-12-30T22:49:56.802Z",
+  "oldHash": "4354683e91ab872568f75b146019f6f2a792fc6f20d2d67a9855de464ca7dd05",
+  "newHash": "de0c42ae20a32ecb3b43f06f40ed0c266d58b9160b64f2b0a263b02709bbc1ba",
+  "diff": "Index: gov.uk/financial-evidence-students\n===================================================================\n--- gov.uk/financial-evidence-students\tprevious\n+++ gov.uk/financial-evidence-students\tcurrent\n@@ -5,7 +5,7 @@\n UK Visas and Immigration\n Published:\n 5 October 2020\n-31 December 2025\n+30 December 2026\n —\n See all updates\n Overview\n@@ -25,8 +25,8 @@\n Living costs\n If you board at a residential independent school, you need enough money to pay boarding fees for one academic year.\n For all other courses, you need:\n-£1,171 for each month of your course (up to a maximum of 9 months), if you’re studying outside London\n-£1,529 for each month of your course (up to a maximum of 9 months), if you’re studying in London\n+£1,203 for each month of your course (up to a maximum of 9 months), if you’re studying outside London\n+£1,570 for each month of your course (up to a maximum of 9 months), if you’re studying in London\n For each dependant you bring, you also need:\n £680 for each month of your visa (up to a maximum of 9 months), if you’re studying outside London\n £845 for each month of your visa (up to a maximum of 9 months), if you’re studying in London\n@@ -167,8 +167,10 @@\n United Arab Emirates\n USA\n Updates to this page\n-31 December 2025\n+30 December 2026\n Show all updates\n+30 December 2026\n+Updated the living costs in 'How much money you need - Student visa' section.\n 31 December 2025\n Updated the 'How much money you need - Student visa' section to reflect the changes in the living cost requirements.\n 2 January 2025\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
