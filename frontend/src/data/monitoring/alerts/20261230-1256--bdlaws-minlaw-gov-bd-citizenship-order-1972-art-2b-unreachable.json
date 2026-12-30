@@ -1,0 +1,22 @@
+{
+  "id": "20261230-1256--bdlaws-minlaw-gov-bd-citizenship-order-1972-art-2b-unreachable",
+  "kind": "unreachable",
+  "sourceId": "bdlaws.minlaw.gov.bd/citizenship-order-1972-art-2b",
+  "relatedSourceIds": [],
+  "sourceLabel": "Laws of Bangladesh (Legislative and Parliamentary Affairs Division) — The Bangladesh Citizenship (Temporary Provisions) Order, 1972, Article 2B",
+  "sourceUrl": "https://bdlaws.minlaw.gov.bd/act-423/section-18668.html",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-30T12:56:46.278Z",
+  "updatedAt": "2026-12-30T12:56:46.278Z",
+  "oldHash": "e695936d187fc3a9f4ad8856234cd0b66b0a351eec37842b330225debe45a052",
+  "newHash": "unreachable-2026-12-30",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://bdlaws.minlaw.gov.bd/act-423/section-18668.html: fetch failed). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "Network error fetching https://bdlaws.minlaw.gov.bd/act-423/section-18668.html: fetch failed"
+}
