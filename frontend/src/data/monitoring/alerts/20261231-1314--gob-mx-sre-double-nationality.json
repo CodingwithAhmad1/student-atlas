@@ -1,0 +1,22 @@
+{
+  "id": "20261231-1314--gob-mx-sre-double-nationality",
+  "kind": "change",
+  "sourceId": "gob.mx/sre-double-nationality",
+  "relatedSourceIds": [],
+  "sourceLabel": "Secretaría de Relaciones Exteriores (Government of Mexico) — Double Nationality",
+  "sourceUrl": "https://www.gob.mx/sre/documentos/double-nationality",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-31T13:14:53.433Z",
+  "updatedAt": "2026-12-31T13:14:53.433Z",
+  "oldHash": "d191248f2895f04b26d301be2a57a433655c67e5fb18bf23d6e2d2fb73842b38",
+  "newHash": "38c205dbf70e686d701ce5c033692a45c44f09529444d4207362a93df2df4de9",
+  "diff": "Index: gob.mx/sre-double-nationality\n===================================================================\n--- gob.mx/sre-double-nationality\tprevious\n+++ gob.mx/sre-double-nationality\tcurrent\n@@ -2,16 +2,16 @@\n Secretaría de Relaciones Exteriores\n Documentos\n Publicaciones Recientes\n-2026-12-08 20:44:00 -0600\n-Foreign Secretary Velasco Takes Part in ParlAmericas Climate Change and Sustainability Gathering\n-2026-12-08 19:50:00 -0600\n-El canciller Velasco participa en el Encuentro de ParlAmericas sobre Cambio Climático y Sostenibilidad\n-2026-12-07 21:43:00 -0600\n-El secretario Roberto Velasco y el embajador Ronald D. Johnson inauguran la segunda sesión del Grupo de Implementación Bilateral\n-2026-12-07 19:32:00 -0600\n-Secretary Roberto Velasco and U.S. Ambassador Ronald D. Johnson inaugurate the second session of the Bilateral Implementation Group\n-2026-12-04 16:17:00 -0600\n-Canciller Roberto Velasco participa en la Ceremonia de Traspaso de la Presidencia Pro Tempore de la Alianza del Pacífico al Perú\n+2026-12-30 20:43:00 -0600\n+México mantiene gestiones ante Rusia y Ucrania para localizar, proteger y facilitar el retorno de personas mexicanas\n+2026-12-30 20:40:00 -0600\n+Declaración conjunta de México, Brasil y Canadá sobre la situación en Cuba\n+2026-12-30 20:36:00 -0600\n+México rechaza el uso de la fuerza contra Cuba y llama al cese inmediato de las acciones militares\n+2026-12-29 19:50:00 -0600\n+Mexico Continues Efforts With Russia and Ukraine to Locate, Protect, and Help Bring Home Mexican Nationals\n+2026-12-28 11:46:00 -0600\n+Joint statement by Mexico, Brazil and Canada on the situation in Cuba\n Double Nationality\n If you have another nationality in addition to Mexican nationality, this information is for you.\n Secretaría de Relaciones Exteriores |\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

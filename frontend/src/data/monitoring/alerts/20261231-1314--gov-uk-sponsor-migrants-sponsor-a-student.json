@@ -1,0 +1,22 @@
+{
+  "id": "20261231-1314--gov-uk-sponsor-migrants-sponsor-a-student",
+  "kind": "change",
+  "sourceId": "gov.uk/sponsor-migrants/sponsor-a-student",
+  "relatedSourceIds": [],
+  "sourceLabel": "GOV.UK — Sponsor a Student",
+  "sourceUrl": "https://www.gov.uk/government/publications/student-sponsor-guidance",
+  "country": "UK",
+  "category": "student",
+  "detectedAt": "2026-12-31T13:14:53.433Z",
+  "updatedAt": "2026-12-31T13:14:53.433Z",
+  "oldHash": "129e0e810d7cade1a813985b1377c7d39586258702e502292d9f4602cb02d19a",
+  "newHash": "130d5526c65b53fb468d6f1a6f0138b53d7178b8d5d207f6e0d5a5de4db2d921",
+  "diff": "Index: gov.uk/sponsor-migrants/sponsor-a-student\n===================================================================\n--- gov.uk/sponsor-migrants/sponsor-a-student\tprevious\n+++ gov.uk/sponsor-migrants/sponsor-a-student\tcurrent\n@@ -5,14 +5,14 @@\n UK Visas and Immigration\n Published:\n 1 October 2013\n-6 November 2026\n+31 December 2026\n —\n See all updates\n Documents\n Applying for a Student sponsor licence (accessible)\n HTML\n Applying for a Student sponsor licence\n-PDF, 1.23 MB, 89 pages\n+PDF, 709 KB, 89 pages\n Sponsorship duties (accessible)\n HTML\n Sponsorship duties\n@@ -24,7 +24,7 @@\n Higher education regulatory reform (accessible)\n HTML\n Higher education regulatory reform\n-PDF, 280 KB, 14 pages\n+PDF, 268 KB, 15 pages\n Details\n This is the full policy guidance on sponsoring a student. Use this guide to find out how to:\n apply for (or renew) a university or college sponsor licence\n@@ -34,8 +34,10 @@\n We cannot answer any other questions through this form.\n Read our accessible documents policy.\n Updates to this page\n-6 November 2026\n+31 December 2026\n Show all updates\n+31 December 2026\n+Updated both the 'Applying for a Student sponsor licence' and the 'Higher education regulatory reform' guidance. A full list of changes can be found in each guide.\n 6 November 2026\n Added accessible HTML versions of Applying for a Student sponsor licence and Sponsorship duties.\n 9 October 2026\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20261231-1314--ofac-treasury-gov-sanctions-programs",
+  "kind": "change",
+  "sourceId": "ofac.treasury.gov/sanctions-programs",
+  "relatedSourceIds": [],
+  "sourceLabel": "U.S. Treasury OFAC — Sanctions Programs and Country Information",
+  "sourceUrl": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
+  "country": "INTL",
+  "category": "eligibility",
+  "detectedAt": "2026-12-31T13:14:53.433Z",
+  "updatedAt": "2026-12-31T13:14:53.433Z",
+  "oldHash": "91e5eb7d4c83ee7177d2bbf83523ec7080cfe974356824883cc73c902e1a3644",
+  "newHash": "56cd9bcffc97791ec567fc10bafada55419b23088eae6503d00c117dd5a6d224",
+  "diff": "Index: ofac.treasury.gov/sanctions-programs\n===================================================================\n--- ofac.treasury.gov/sanctions-programs\tprevious\n+++ ofac.treasury.gov/sanctions-programs\tcurrent\n@@ -77,7 +77,7 @@\n Russian Harmful Foreign Activities Sanctions\n Dec 18, 2026\n Somalia Sanctions\n-Dec 07, 2026\n+Dec 30, 2026\n South Sudan-Related Sanctions\n Dec 08, 2023\n Sudan and Darfur Sanctions\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
