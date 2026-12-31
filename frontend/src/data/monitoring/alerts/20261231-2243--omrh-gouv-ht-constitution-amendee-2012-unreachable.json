@@ -1,0 +1,22 @@
+{
+  "id": "20261231-2243--omrh-gouv-ht-constitution-amendee-2012-unreachable",
+  "kind": "unreachable",
+  "sourceId": "omrh.gouv.ht/constitution-amendee-2012",
+  "relatedSourceIds": [],
+  "sourceLabel": "OMRH (Office de Management et des Ressources Humaines) — Le Moniteur n°96 du 19 juin 2012, Loi constitutionnelle portant amendement de la Constitution de 1987 (in French)",
+  "sourceUrl": "https://omrh.gouv.ht/Media/Publications/1-Constitution/Constitution1987Amend%C3%A9eJuin2012.pdf",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2026-12-31T22:43:39.887Z",
+  "updatedAt": "2026-12-31T22:43:39.887Z",
+  "oldHash": "cc2b66bcb07868f2ae2ec3678c6e856d837b26961a2413052aac617be9ac5f7d",
+  "newHash": "unreachable-2026-12-31",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (HTTP 503 from https://omrh.gouv.ht/Media/Publications/1-Constitution/Constitution1987Amend%C3%A9eJuin2012.pdf). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "HTTP 503 from https://omrh.gouv.ht/Media/Publications/1-Constitution/Constitution1987Amend%C3%A9eJuin2012.pdf"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20261231-2243--yyegm-meb-gov-tr-sss",
+  "kind": "change",
+  "sourceId": "yyegm.meb.gov.tr/sss",
+  "relatedSourceIds": [],
+  "sourceLabel": "Ministry of National Education, General Directorate of Higher Education and Education Abroad — Sıkça Sorulan Sorular (in Turkish)",
+  "sourceUrl": "https://yyegm.meb.gov.tr/www/sss.php",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-31T22:43:39.887Z",
+  "updatedAt": "2026-12-31T22:43:39.887Z",
+  "oldHash": "2ae20505e69dda4ddbaee963e3c80f591fff015a59dcb2fbccd7df00ede16e5c",
+  "newHash": "9554f2da46f3814f8898bf5ffab399ad691a767481078d99049770069cf898eb",
+  "diff": "Index: yyegm.meb.gov.tr/sss\n===================================================================\n--- yyegm.meb.gov.tr/sss\tprevious\n+++ yyegm.meb.gov.tr/sss\tcurrent\n@@ -257,4 +257,4 @@\n Telefon:\n 1416 Bursları İş ve İşlemler 0312 413 45 56 Yurt Dışı Eğitim ve Teşkilat 0312 413 27 69\n Diğer İletişim Seçenekleri İçin Tıklayın\n-2026 © Türkiye Cumhuriyeti Millî Eğitim Bakanlığı.Tüm Hakları Saklıdır.\n\\ No newline at end of file\n+2027 © Türkiye Cumhuriyeti Millî Eğitim Bakanlığı.Tüm Hakları Saklıdır.\n\\ No newline at end of file\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

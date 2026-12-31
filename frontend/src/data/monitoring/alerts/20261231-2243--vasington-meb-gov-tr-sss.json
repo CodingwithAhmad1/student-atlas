@@ -1,0 +1,22 @@
+{
+  "id": "20261231-2243--vasington-meb-gov-tr-sss",
+  "kind": "change",
+  "sourceId": "vasington.meb.gov.tr/sss",
+  "relatedSourceIds": [],
+  "sourceLabel": "Ministry of National Education, Education Counsellor's Office in Washington — Frequently asked questions (in Turkish)",
+  "sourceUrl": "https://vasington.meb.gov.tr/www/sss.php?DIL=tr",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2026-12-31T22:43:39.887Z",
+  "updatedAt": "2026-12-31T22:43:39.887Z",
+  "oldHash": "91728f12150c29b0a086786396aecf0ad628cd9ad7227de43eb100beded0747a",
+  "newHash": "8ee5633cdecf1756d464f01bd3cfef1cdf236fb10ac124e5c49087b1c10077ac",
+  "diff": "Index: vasington.meb.gov.tr/sss\n===================================================================\n--- vasington.meb.gov.tr/sss\tprevious\n+++ vasington.meb.gov.tr/sss\tcurrent\n@@ -22,4 +22,4 @@\n Telefon:\n 1 202 6126810\n Diğer İletişim Seçenekleri İçin Tıklayın\n-2026 © Türkiye Cumhuriyeti Millî Eğitim Bakanlığı.Tüm Hakları Saklıdır.\n\\ No newline at end of file\n+2027 © Türkiye Cumhuriyeti Millî Eğitim Bakanlığı.Tüm Hakları Saklıdır.\n\\ No newline at end of file\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}
