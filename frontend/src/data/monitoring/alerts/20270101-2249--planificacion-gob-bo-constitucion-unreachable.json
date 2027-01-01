@@ -1,0 +1,22 @@
+{
+  "id": "20270101-2249--planificacion-gob-bo-constitucion-unreachable",
+  "kind": "unreachable",
+  "sourceId": "planificacion.gob.bo/constitucion",
+  "relatedSourceIds": [],
+  "sourceLabel": "Ministerio de Planificación del Desarrollo — Constitución Política del Estado (2009) (in Spanish)",
+  "sourceUrl": "https://www.planificacion.gob.bo/uploads/marco-legal/nueva_constitucion_politica_del_estado.pdf",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2027-01-01T22:49:00.798Z",
+  "updatedAt": "2027-01-01T22:49:00.798Z",
+  "oldHash": "80219de644e48745f62bae57d181d84d5f1825bccfc3ac491e5712cc07c93820",
+  "newHash": "unreachable-2027-01-01",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://www.planificacion.gob.bo/uploads/marco-legal/nueva_constitucion_politica_del_estado.pdf: fetch failed). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "Network error fetching https://www.planificacion.gob.bo/uploads/marco-legal/nueva_constitucion_politica_del_estado.pdf: fetch failed"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "20270101-2249--legislation-gov-uk-bna-1981-schedule-3-unreachable",
+  "kind": "unreachable",
+  "sourceId": "legislation.gov.uk/bna-1981-schedule-3",
+  "relatedSourceIds": [],
+  "sourceLabel": "legislation.gov.uk — British Nationality Act 1981, Schedule 3: Countries whose citizens are Commonwealth citizens",
+  "sourceUrl": "https://www.legislation.gov.uk/ukpga/1981/61/schedule/3",
+  "country": "UK",
+  "category": "citizenship",
+  "detectedAt": "2027-01-01T22:49:00.798Z",
+  "updatedAt": "2027-01-01T22:49:00.798Z",
+  "oldHash": "5422efceb66ebb3376611750dd2cb6dbfc222ebc5e8eb049d514281a054c20fa",
+  "newHash": "unreachable-2027-01-01",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (HTTP 503 from https://www.legislation.gov.uk/ukpga/1981/61/schedule/3). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "HTTP 503 from https://www.legislation.gov.uk/ukpga/1981/61/schedule/3"
+}

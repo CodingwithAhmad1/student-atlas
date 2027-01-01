@@ -1,0 +1,22 @@
+{
+  "id": "20270101-2249--justice-gov-tn-code-nationalite-unreachable",
+  "kind": "unreachable",
+  "sourceId": "justice.gov.tn/code-nationalite",
+  "relatedSourceIds": [],
+  "sourceLabel": "Ministère de la Justice (Tunisie) — Code de la nationalité tunisienne (in Arabic)",
+  "sourceUrl": "https://www.justice.gov.tn/fileadmin/medias/references_juridiques/codes_juridiques/NationaliteArabe.pdf",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2027-01-01T22:49:00.798Z",
+  "updatedAt": "2027-01-01T22:49:00.798Z",
+  "oldHash": "cffb694306668bf6cc237c630bbab48246ae6b4639968f7f4a3c97530a666ce7",
+  "newHash": "unreachable-2027-01-01",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (Network error fetching https://www.justice.gov.tn/fileadmin/medias/references_juridiques/codes_juridiques/NationaliteArabe.pdf: fetch failed). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "Network error fetching https://www.justice.gov.tn/fileadmin/medias/references_juridiques/codes_juridiques/NationaliteArabe.pdf: fetch failed"
+}
