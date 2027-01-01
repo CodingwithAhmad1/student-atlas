@@ -1,0 +1,22 @@
+{
+  "id": "20270101-1345--avkd-tj-dual-citizenship-status",
+  "kind": "change",
+  "sourceId": "avkd.tj/dual-citizenship-status",
+  "relatedSourceIds": [],
+  "sourceLabel": "Academy of the Ministry of Internal Affairs of Tajikistan (avkd.tj) — Некоторые особенности правового статуса лиц с двойным гражданством в Республике Таджикистан (in Russian)",
+  "sourceUrl": "https://avkd.tj/ru/novosti/3262-nekotorye-osobennosti-pravovogo-statusa-lits-s-dvoynym-grazhdanstvom-v-respublike-tadzhikistan.html",
+  "country": "INTL",
+  "category": "citizenship",
+  "detectedAt": "2027-01-01T13:45:38.675Z",
+  "updatedAt": "2027-01-01T13:45:38.675Z",
+  "oldHash": "29177eff19603cd2989764b9841dd1ab6749448048737405bba90c3943d65921",
+  "newHash": "e19e4020076f5138605f25c8b643ba2ba46102b8a0baf4b66411ebb3ec360eef",
+  "diff": "Index: avkd.tj/dual-citizenship-status\n===================================================================\n--- avkd.tj/dual-citizenship-status\tprevious\n+++ avkd.tj/dual-citizenship-status\tcurrent\n@@ -90,6 +90,6 @@\n 2023 год для Таджикистана, несмотря на беспрецедентное осложнение ситуации современного мира...\n Подробное\n Видео\n-- 2026 Академия Министерства внутренних дел Республики Таджикистан\n+- 2027 Академия Министерства внутренних дел Республики Таджикистан\n Адрес:\n Республика Таджикистан, г. Душанбе, улица Мастонгулова 3\n\\ No newline at end of file\n",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": null,
+  "status": "pending",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": null
+}

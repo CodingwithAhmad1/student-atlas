@@ -1,0 +1,22 @@
+{
+  "id": "20270101-1345--mma-go-kr-overseas-travel-permit-unreachable",
+  "kind": "unreachable",
+  "sourceId": "mma.go.kr/overseas-travel-permit",
+  "relatedSourceIds": [],
+  "sourceLabel": "병무청 — 허가 절차 안내 (in Korean)",
+  "sourceUrl": "https://www.mma.go.kr/contents.do?mc=usr0000186",
+  "country": "INTL",
+  "category": "general",
+  "detectedAt": "2027-01-01T13:45:38.675Z",
+  "updatedAt": "2027-01-01T13:45:38.675Z",
+  "oldHash": "8891dfa8f095a6a33827c1fad0dc86655b3ace6b319dd12037e0d75b1546e9c6",
+  "newHash": "unreachable-2027-01-01",
+  "diff": "",
+  "diffTruncated": false,
+  "significance": null,
+  "summary": "This source has been unreachable for 3 consecutive checks (HTTP 404 from https://www.mma.go.kr/contents.do?mc=usr0000186). The page may have moved — the citation URL needs a manual review.",
+  "status": "manual",
+  "resolution": null,
+  "resolvedAt": null,
+  "error": "HTTP 404 from https://www.mma.go.kr/contents.do?mc=usr0000186"
+}
